@@ -10,7 +10,7 @@ import streamlit as st
 
 from analysis import prepare, POSITIONS
 
-CUTOFF = {2025: 18, 2026: 13}
+CUTOFF = {2025: 13, 2026: 13}
 BASE = 'https://github.com/nflverse/nflverse-data/releases/download/stats_player/'
 ERRORS = (OSError, HTTPException, ValueError, KeyError, EOFError, TimeoutError)
 
@@ -23,7 +23,7 @@ def validate(rows, year):
         raise ValueError('Incomplete season coverage')
     if rows[['player','team','opponent_team']].isna().any().any():
         raise ValueError('Missing player or team')
-    if not rows[rows.position=='RB'].groupby('player_id').size().ge(9).any():
+    if not rows[rows.position=='RB'].groupby('player_id').size().ge(6).any():
         raise ValueError('Insufficient running back history')
 
 @st.cache_data(ttl=86400, show_spinner=False, max_entries=2)

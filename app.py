@@ -3,7 +3,6 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 from analysis import metrics
-from model import fit, FEATURES
 
 st.set_page_config(page_title="Fantasy Football Analytics",layout="wide")
 st.markdown("""<style>
@@ -15,10 +14,6 @@ h1,h2,h3{letter-spacing:-.035em}
 [data-testid="stHeader"]{background:transparent}
 </style>""",unsafe_allow_html=True)
 TEAL, GOLD='#40e3c4','#ffbb60'
-@st.cache_resource(max_entries=3, show_spinner=False)
-def trained_model(prior, now):
-    return fit(prior, now)
-
 try:
     with st.spinner('Loading weekly player stats from nflverse...'):
         prior, previous_info = load_season(2025)
@@ -31,7 +26,6 @@ sources = [(2025,prior,previous_info),(2026,now,current_info)]
 for season, _, info in sources:
     if info['source']=='Local CSV':
         st.warning(f"Using {season}.csv because the nflverse download failed validation or could not be reached ({info['reason']}).")
-model, stats = trained_model(prior,now)
 usage={'RB':'carries','WR':'targets','TE':'targets','QB':'attempts'}
 with st.sidebar:
     st.markdown('### :primary[Fantasy Football]')
@@ -65,7 +59,7 @@ u=usage[pos]
 unit='pass attempts' if pos=='QB' else u
 st.markdown(f'**:primary[{year} NFL]   /   WEEKS 1 TO 13   /   {pos}   /   {len(z)} PLAYERS**')
 st.title('Fantasy Football Analytics')
-compare,board,history,lab=st.tabs(['Head to head','Trend board','Year over year','Breakout model'])
+compare,board,history=st.tabs(['Head to head','Trend board','Year over year'])
 def plot(fig,height=320):
     fig.update_layout(height=height,margin=dict(t=24,b=48,l=65,r=24),font=dict(size=15,color='#e7f0ff'),
         paper_bgcolor='rgba(0,0,0,0)',plot_bgcolor='rgba(0,0,0,0)',legend=dict(orientation='h',title='',y=1.04,x=0))
@@ -125,31 +119,10 @@ with history:
     f=px.bar(years,x='season',y='Workload',color='Player',barmode='group',text_auto='.1f',category_orders={'season':['2025','2026'],'Player':z.loc[pair,'player'].tolist()},color_discrete_sequence=[TEAL,GOLD],labels={'Workload':unit.capitalize()+' per game','season':'Season'})
     plot(f)
     st.dataframe(years[['Player','season','Games','PPR','Workload']].rename(columns={'season':'Season','PPR':'PPR/game','Workload':unit.capitalize()+'/game'}).round(2),hide_index=True,width='stretch')
-with lab:
-    st.subheader('Can recent workload predict a breakout?')
-    st.write('For this experiment, a running back breaks out if his next three recorded games average at least 3 PPR points above his season average at the time.')
-    st.caption('Fixed experiment across all teams. Six games minimum and a three-game window, independent of sidebar settings.')
-    a,b,c=st.columns(3)
-    a.metric('2025 training windows',stats['train'])
-    b.metric('2026 test windows',stats['test'])
-    c.metric('Observed breakouts',stats['hits'])
-    st.write(f"Ranking AUC was **{stats['auc']:.3f}**. A random ranking scores 0.500. Probability error (Brier score, lower is better) was **{stats['brier']:.4f}** versus **{stats['baseline']:.4f}** for the fixed 2025 rate of {stats['rate']:.1%}.")
-    st.warning('The historical rate gave slightly better probability estimates. Treat these scores as exploratory.')
-    if year==2026 and pos=='RB':
-        sample=metrics(now,3,6)
-        for i in pair:
-            if i in sample.index:
-                p=model.predict_proba(sample.loc[[i],FEATURES])[0,1]
-                st.write(f"**{sample.loc[i,'player']}** scored {p:.1%} after Week {sample.loc[i,'week']}.")
-            else:
-                st.write(z.loc[i,'player']+' needs six games for a score.')
-    else:
-        st.info('Choose 2026 and RB for selected player scores.')
-    st.caption('Logistic regression uses season PPR, carries, targets, their recent changes and PPR standard deviation. Training uses 2025 regular season data. Testing ends at Week 13 of 2026. Windows overlap and require three later appearances for evaluation. Injuries and matchups are outside the model.')
 with st.expander('Source and preparation'):
     st.write('[nflverse Player Summary Stats](https://github.com/nflverse/nflverse-data/releases/tag/stats_player)')
     for season, rows, info in sources:
         description = (f"{info['raw']:,} rows and {info['fields']} fields before filtering" if info['raw'] else "Local filtered snapshot")
         st.markdown(f"**[{season} weekly CSV]({url(season)})**  {description}. Through Week {CUTOFF[season]}, the four positions have {len(rows):,} records for {rows.player_id.nunique():,} players.")
-    st.caption('The comparison uses Week 13 for both years. Model training includes all 18 regular season weeks of 2025. Downloads are cached for 24 hours. Local fallback retries on the first interaction after five minutes.')
+    st.caption('The comparison uses Week 13 for both years. Downloads are cached for 24 hours. Local fallback retries on the first interaction after five minutes.')
     st.write('Python and pandas validate numeric fields, identifiers and unique player weeks, then sort by player and week. PPR gives one point per reception. A missing row does not establish whether a player appeared, so only recorded rows count.')

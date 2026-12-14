@@ -15,6 +15,7 @@ def test_demo():
     assert abs(rb.loc[rb.player=='Blake Corum','recent_ppr'].item()-20.8)<1e-8
     app=AppTest.from_file(str(path/'app.py'),default_timeout=90).run()
     assert not app.exception
+    assert [t.label for t in app.tabs] == ['Head to head','Trend board','Year over year']
     for pos in ['QB','WR','TE','RB']:
         app.selectbox[0].set_value(pos).run()
         assert not app.exception
