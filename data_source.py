@@ -28,7 +28,7 @@ def complete_rows(raw, year, games):
     if not set(FIELDS).issubset(raw.columns):
         raise ValueError("Missing weekly player columns")
     regular = games[(games.season==year) & (games.game_type=='REG')]
-    stats = raw[(raw.season==year) & (raw.season_type=='REG') & raw.position.isin(POSITIONS)]
+    stats = prepare(raw, None, year, regular)
     end = 0
     for week, slate in regular.groupby('week', sort=True):
         if week != end+1 or slate[['home_score','away_score']].isna().any().any():
@@ -41,7 +41,8 @@ def complete_rows(raw, year, games):
         end = int(week)
     if not end:
         raise ValueError('No complete regular season weeks available')
-    rows = prepare(raw, end, year)
+    rows = stats.loc[stats.week<=end].copy()
+    rows.attrs["audit"]["Beyond last complete week"] = len(stats)-len(rows)
     validate(rows, end)
     return rows
 
@@ -59,21 +60,22 @@ def download(year):
     with urlopen(url(year), timeout=15) as response:
         raw = pd.read_csv(BytesIO(response.read()), low_memory=False)
     rows = complete_rows(raw, year, schedule())
-    return rows, dict(source='nflverse', raw=len(raw), fields=len(raw.columns),
+    return rows, dict(audit=rows.attrs['audit'], source='nflverse', raw=len(raw), fields=len(raw.columns),
                       fetched=datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC'))
 
 def snapshot(year):
     raw = pd.read_csv(Path(__file__).with_name(f'{year}.csv'))
     raw = raw.rename(columns={'ppr':'fantasy_points_ppr','player':'player_display_name'})
-    end = int(raw.week.max())
+    end = int(pd.to_numeric(raw.week,errors="coerce").where(lambda w:w.between(1,18)).max())
     rows = prepare(raw, end, year)
     validate(rows, end)
-    return rows, dict(source='Local CSV', raw=None, fields=None, fetched=None)
+    return rows, dict(audit=rows.attrs['audit'], source='Local CSV', raw=None, fields=None, fetched=None)
 
 @st.cache_data(ttl=300, show_spinner=False, max_entries=2)
 def load_season(year):
     try:
-        return download(year)
+        rows, info = download(year)
+        return rows, info
     except ERRORS as exc:
         try:
             rows, info = snapshot(year)

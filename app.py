@@ -65,13 +65,17 @@ u=usage[pos]
 unit='pass attempts' if pos=='QB' else u
 st.markdown(f'**:primary[{year} NFL]   /   WEEKS 1 TO {end}   /   {pos}   /   {len(z)} PLAYERS**')
 st.title('Fantasy Football Analytics')
-compare,board,history=st.tabs(['Head to head','Trend board','Year over year'])
+compare,board,history,prep=st.tabs(['Head to head','Trend board','Year over year','Data preparation'])
 def plot(fig,height=320):
     fig.update_layout(height=height,margin=dict(t=24,b=48,l=65,r=24),font=dict(size=15,color='#e7f0ff'),
         paper_bgcolor='rgba(0,0,0,0)',plot_bgcolor='rgba(0,0,0,0)',legend=dict(orientation='h',title='',y=1.04,x=0))
     fig.update_yaxes(gridcolor='#233851',zerolinecolor='#627791')
     fig.update_xaxes(gridcolor='#233851',zerolinecolor='#627791')
     st.plotly_chart(fig,theme=None,width='stretch',config={'displayModeBar':False})
+def number(value):
+    return f'{value:.1f}' if pd.notna(value) else 'N/A'
+def delta(value, label):
+    return f'{value:+.1f} {label}' if pd.notna(value) else None
 with compare:
     for col,i,color in zip(st.columns(len(pair)),pair,['primary','orange']):
         r=z.loc[i]
@@ -79,9 +83,9 @@ with compare:
             st.markdown(f'### :{color}[{r.player}]')
             st.caption(f'{r.team}  /  {r.games} games  /  Last record in Week {r.week}')
             a,b,c=st.columns(3)
-            a.metric('Season PPR',f'{r.ppr:.1f}')
-            b.metric(f'Last {window} PPR',f'{r.recent_ppr:.1f}',f'{r.change_ppr:+.1f} pts')
-            c.metric('Recent '+unit,f'{r["recent_"+u]:.1f}',f'{r["change_"+u]:+.1f} vs season')
+            a.metric('Season PPR',number(r.ppr))
+            b.metric(f'Last {window} PPR',number(r.recent_ppr),delta(r.change_ppr,'pts'))
+            c.metric('Recent '+unit,number(r['recent_'+u]),delta(r['change_'+u],'vs season'))
     st.caption('All averages are per recorded game. Changes compare the recent games with the full season to date.')
     measure=st.radio('Weekly measure',['PPR points',unit.capitalize(),'Targets' if u!='targets' else 'Carries'],horizontal=True,label_visibility='collapsed')
     field={'PPR points':'ppr',unit.capitalize():u,'Targets':'targets','Carries':'carries'}[measure]
@@ -105,6 +109,7 @@ with board:
     z['Trend']='Mixed or flat'
     for sign,label in [(1,'Both up'),(-1,'Both down')]:
         z.loc[(sign*z.change_ppr>1e-8)&(sign*z['change_'+u]>1e-8),'Trend']=label
+    z.loc[z[['change_ppr','change_'+u]].isna().any(axis=1),'Trend']='Incomplete'
     fig=px.scatter(z,x='change_'+u,y='change_ppr',color='Trend',hover_name='player',hover_data=['team','week','games'],color_discrete_map={'Both up':TEAL,'Both down':GOLD,'Mixed or flat':'#98aeca'},labels={'change_'+u:'Change in '+unit+' per game','change_ppr':'Change in PPR per game'})
     fig.update_traces(marker_size=12)
     plot(fig,340)
@@ -118,17 +123,42 @@ with history:
     st.subheader(f'Same players through Week {end}')
     st.caption(f'The selected season determines eligibility. Both years include recorded games through Week {end}.')
     both=pd.concat([prior,now])
-    years=both[both.player_id.isin(pair)].groupby(['player_id','season']).agg(Player=('player','last'),Games=('week','size'),PPR=('ppr','mean'),Workload=(u,'mean')).reset_index()
+    years=both[both.player_id.isin(pair)].groupby(['player_id','season']).agg(Player=('player','last'),Games=('week','size'),PPR=('ppr',lambda x:x.mean(skipna=False)),Workload=(u,lambda x:x.mean(skipna=False))).reset_index()
     years['season']=years.season.astype(str)
     if len(years)<2*len(pair):
         st.info('One or more players have no matching records in the other season.')
     f=px.bar(years,x='season',y='Workload',color='Player',barmode='group',text_auto='.1f',category_orders={'season':['2025','2026'],'Player':z.loc[pair,'player'].tolist()},color_discrete_sequence=[TEAL,GOLD],labels={'Workload':unit.capitalize()+' per game','season':'Season'})
     plot(f)
     st.dataframe(years[['Player','season','Games','PPR','Workload']].rename(columns={'season':'Season','PPR':'PPR/game','Workload':unit.capitalize()+'/game'}).round(2),hide_index=True,width='stretch')
-with st.expander('Source and preparation'):
-    st.write('[nflverse Player Summary Stats](https://github.com/nflverse/nflverse-data/releases/tag/stats_player)')
-    for season, rows, info in sources:
-        description = (f"{info['raw']:,} rows and {info['fields']} fields before filtering" if info['raw'] else "Local filtered snapshot")
-        st.markdown(f"**[{season} weekly CSV]({url(season)})**  {description}. Through Week {int(rows.week.max())}, the four positions have {len(rows):,} records for {rows.player_id.nunique():,} players.")
-    st.caption(f'Both years use Week {end}. The [nflverse schedule]({SCHEDULE}) must show scores for every game and both teams must have player records. Downloads are cached for one hour. Local snapshots retry after five minutes on the next interaction.')
-    st.write('Python and pandas validate numeric fields, identifiers and unique player weeks, then sort by player and week. PPR gives one point per reception. A missing row does not establish whether a player appeared, so only recorded rows count.')
+with prep:
+    full, info = next((r,i) for y,r,i in sources if y==year)
+    audit = info['audit']
+    st.subheader(f'{year} data preparation')
+    st.caption(f"Input from {info['source']}  /  [nflverse weekly player stats]({url(year)})  /  One record per player per week")
+    a,b,c,e=st.columns(4)
+    a.metric('Input rows',f"{audit['input']:,}")
+    b.metric('Input columns',audit['variables'])
+    c.metric('Rows with any blank',f"{audit['any_na']:,}")
+    e.metric('Fields used',len(full.columns))
+    st.markdown('#### Which records count?')
+    st.write(f"Through Week {end}, **{len(d):,} player weeks** cover **{d.player_id.nunique():,} players** at QB, RB, WR and TE in the regular season. "
+             f"**{len(metrics(d,window,minimum)):,} players** meet the {minimum}-game minimum before position and team filters.")
+    st.markdown('#### Quality checks')
+    st.caption('Checks cover all regular season weeks in the input at these four positions. Blanks in unused columns do not disqualify a player.')
+    a,b,c,e=st.columns(4)
+    a.metric('Repeated copies',audit['Repeated copy']+audit.get('Merged duplicate',0))
+    b.metric('Conflicting rows',audit.get('Conflicting player week',0))
+    c.metric('Labels filled',audit['opponents']+audit['names'])
+    e.metric('Unknown stat values',sum(audit['unknown'].values()))
+    st.write('I trim text, standardize team and position codes, convert statistics to numbers and check each player ID and week. I keep valid extremes, including negative PPR scores. Unknown statistics stay blank and only the affected measures are unavailable.')
+    with st.expander('Review fields and record counts'):
+        st.write('Fields after renaming: '+', '.join(full.columns))
+        st.write(f"Rows in scope before cleaning: {audit['scope']:,}. Rows through the last complete week: {len(full):,}.")
+        st.dataframe(pd.DataFrame([{'Check':k,'Rows':audit.get(k,0)} for k in
+            ['Invalid week or missing player ID','Unverified matchup','Missing team or opponent','Repeated copy','Merged duplicate','Conflicting player week','Beyond last complete week']]),hide_index=True)
+        st.dataframe(pd.DataFrame(list(audit['unknown'].items()),columns=['Statistic','Unknown values']),hide_index=True)
+        st.write('I combine duplicate records only when the known values agree. I use a consistent name for the same ID or show the ID. A missing opponent can be filled from the schedule.')
+        if full.attrs['review']:
+            st.download_button('Download rows for review',full.attrs['review'],f'{year}_review.csv')
+        st.download_button('Download selected weeks',d.to_csv(index=False),f'{year}_through_{end}.csv')
+    st.caption(f'Live downloads use the [nflverse schedule]({SCHEDULE}) to check scores and team coverage. Both seasons use the same end week. Downloads are cached for one hour. Local backups contain only the selected fields and positions.')
