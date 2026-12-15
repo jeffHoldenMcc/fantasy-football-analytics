@@ -1,4 +1,4 @@
-from data_source import load_season, refresh, url, CUTOFF
+from data_source import load_season, refresh, url, SCHEDULE
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -30,11 +30,17 @@ usage={'RB':'carries','WR':'targets','TE':'targets','QB':'attempts'}
 with st.sidebar:
     st.markdown('### :primary[Fantasy Football]')
     st.caption('NFL regular season / Full PPR')
-    year=st.radio('Season through Week 13',[2026,2025],horizontal=True)
+    latest = int(min(now.week.max(), prior.week.max()))
+    choice = st.selectbox('Through week', ['Latest complete week'] + list(range(latest, 5, -1)),
+                          format_func=lambda value: f'Latest complete week ({latest})' if isinstance(value,str) else f'Week {value}')
+    end = latest if isinstance(choice,str) else choice
+    year=st.radio('Season',[2026,2025],horizontal=True)
+    now = now[now.week<=end]
+    prior = prior[prior.week<=end]
     pos=st.selectbox('Position',list(usage))
     window=st.slider('Recent games',2,5,3)
     minimum=st.slider('Minimum games',max(3,window+1),12,6)
-    d=now if year==2026 else prior[prior.week<=13]
+    d=now if year==2026 else prior
     z=metrics(d,window,minimum).query('position==@pos').sort_values('player')
     team=st.selectbox('Latest team',['All teams']+sorted(z.team.unique()))
     if team!='All teams':
@@ -57,7 +63,7 @@ with st.sidebar:
     st.button('Refresh data', on_click=refresh, help='Request both files again and reset the shared download cache.')
 u=usage[pos]
 unit='pass attempts' if pos=='QB' else u
-st.markdown(f'**:primary[{year} NFL]   /   WEEKS 1 TO 13   /   {pos}   /   {len(z)} PLAYERS**')
+st.markdown(f'**:primary[{year} NFL]   /   WEEKS 1 TO {end}   /   {pos}   /   {len(z)} PLAYERS**')
 st.title('Fantasy Football Analytics')
 compare,board,history=st.tabs(['Head to head','Trend board','Year over year'])
 def plot(fig,height=320):
@@ -83,7 +89,7 @@ with compare:
     fig=px.line(records,x='week',y=field,color='player',markers=True,hover_data=['opponent_team'],
         category_orders={'player':z.loc[pair,'player'].tolist()},color_discrete_sequence=[TEAL,GOLD],labels={'week':'NFL week',field:measure})
     fig.update_traces(line_width=3,marker_size=9)
-    fig.update_xaxes(dtick=1,range=[0.7,13.3])
+    fig.update_xaxes(dtick=1,range=[0.7,end+0.3])
     fig.update_yaxes(rangemode='tozero')
     plot(fig)
     st.caption('Dots mark recorded games. Lines connect observations across skipped weeks.')
@@ -109,9 +115,9 @@ with board:
     st.dataframe(table,hide_index=True,width='stretch')
     st.download_button('Download rankings',table.to_csv(index=False),f'{year}_{pos}_trends.csv')
 with history:
-    st.subheader('Same players through Week 13')
-    st.caption('The selected season determines eligibility. This comparison includes every recorded game through Week 13 in each year.')
-    both=pd.concat([prior[prior.week<=13],now])
+    st.subheader(f'Same players through Week {end}')
+    st.caption(f'The selected season determines eligibility. Both years include recorded games through Week {end}.')
+    both=pd.concat([prior,now])
     years=both[both.player_id.isin(pair)].groupby(['player_id','season']).agg(Player=('player','last'),Games=('week','size'),PPR=('ppr','mean'),Workload=(u,'mean')).reset_index()
     years['season']=years.season.astype(str)
     if len(years)<2*len(pair):
@@ -123,6 +129,6 @@ with st.expander('Source and preparation'):
     st.write('[nflverse Player Summary Stats](https://github.com/nflverse/nflverse-data/releases/tag/stats_player)')
     for season, rows, info in sources:
         description = (f"{info['raw']:,} rows and {info['fields']} fields before filtering" if info['raw'] else "Local filtered snapshot")
-        st.markdown(f"**[{season} weekly CSV]({url(season)})**  {description}. Through Week {CUTOFF[season]}, the four positions have {len(rows):,} records for {rows.player_id.nunique():,} players.")
-    st.caption('The comparison uses Week 13 for both years. Downloads are cached for 24 hours. Local fallback retries on the first interaction after five minutes.')
+        st.markdown(f"**[{season} weekly CSV]({url(season)})**  {description}. Through Week {int(rows.week.max())}, the four positions have {len(rows):,} records for {rows.player_id.nunique():,} players.")
+    st.caption(f'Both years use Week {end}. The [nflverse schedule]({SCHEDULE}) must show scores for every game and both teams must have player records. Downloads are cached for one hour. Local snapshots retry after five minutes on the next interaction.')
     st.write('Python and pandas validate numeric fields, identifiers and unique player weeks, then sort by player and week. PPR gives one point per reception. A missing row does not establish whether a player appeared, so only recorded rows count.')

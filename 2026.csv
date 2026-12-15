@@ -25,8 +25,10 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0026498,Matthew Stafford,LA,ARI,10,19.76,0,2,26,3,0,0
 2026,REG,QB,00-0026498,Matthew Stafford,LA,GB,12,3.6,0,1,23,0,0,0
 2026,REG,QB,00-0026498,Matthew Stafford,LA,KC,13,10.24,0,3,22,1,0,0
+2026,REG,QB,00-0026498,Matthew Stafford,LA,SF,14,5.04,0,1,34,0,0,0
 2026,REG,QB,00-0027973,Andy Dalton,PHI,CHI,3,-2.0,0,0,1,0,0,0
 2026,REG,QB,00-0027973,Andy Dalton,ATL,DET,13,10.42,0,3,40,1,0,0
+2026,REG,QB,00-0027973,Andy Dalton,ATL,CLE,14,18.0,0,0,41,2,0,0
 2026,REG,QB,00-0028118,Tyrod Taylor,GB,CHI,5,-0.2,0,2,0,0,0,0
 2026,REG,QB,00-0028118,Tyrod Taylor,GB,MIN,10,0.12,0,0,2,0,0,0
 2026,REG,QB,00-0028986,Case Keenum,CHI,PHI,3,24.48,0,4,34,2,1,0
@@ -44,10 +46,12 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0029604,Kirk Cousins,MIN,SF,11,7.4,0,1,38,0,0,0
 2026,REG,QB,00-0029604,Kirk Cousins,MIN,ATL,12,9.24,0,5,29,1,0,0
 2026,REG,QB,00-0029604,Kirk Cousins,MIN,CAR,13,21.68,0,6,42,2,0,0
+2026,REG,QB,00-0029604,Kirk Cousins,MIN,NE,14,4.54,0,2,38,0,0,0
 2026,REG,TE,00-0030061,Zach Ertz,PHI,CHI,3,1.9,2,0,0,0,0,0
 2026,REG,TE,00-0030061,Zach Ertz,PHI,LA,4,3.3,4,0,0,0,0,0
 2026,REG,TE,00-0030061,Zach Ertz,PHI,JAX,5,0.0,2,0,0,0,0,0
 2026,REG,TE,00-0030061,Zach Ertz,PHI,DAL,12,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0030061,Zach Ertz,PHI,IND,14,8.0,6,0,0,0,0,0
 2026,REG,WR,00-0030279,Keenan Allen,IND,BAL,1,9.2,6,0,0,0,0,0
 2026,REG,WR,00-0030279,Keenan Allen,IND,KC,2,1.5,5,0,0,0,0,0
 2026,REG,WR,00-0030279,Keenan Allen,IND,HOU,3,18.3,9,0,0,0,0,1
@@ -60,6 +64,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0030279,Keenan Allen,SF,MIN,11,6.8,4,0,0,0,0,0
 2026,REG,WR,00-0030279,Keenan Allen,SF,SEA,12,3.3,3,0,0,0,0,0
 2026,REG,WR,00-0030279,Keenan Allen,SF,NYG,13,22.9,7,0,0,0,0,1
+2026,REG,WR,00-0030279,Keenan Allen,SF,LA,14,5.9,3,0,0,0,0,0
 2026,REG,TE,00-0030506,Travis Kelce,KC,DEN,1,10.1,5,0,0,0,0,0
 2026,REG,TE,00-0030506,Travis Kelce,KC,IND,2,25.1,11,0,0,0,0,1
 2026,REG,TE,00-0030506,Travis Kelce,KC,MIA,3,13.9,2,0,0,0,0,1
@@ -72,6 +77,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0030506,Travis Kelce,KC,ARI,11,25.4,7,0,0,0,0,2
 2026,REG,TE,00-0030506,Travis Kelce,KC,BUF,12,11.1,7,0,0,0,0,0
 2026,REG,TE,00-0030506,Travis Kelce,KC,LA,13,6.4,7,0,0,0,0,0
+2026,REG,TE,00-0030506,Travis Kelce,KC,CIN,14,23.0,10,0,0,0,0,1
 2026,REG,QB,00-0030565,Geno Smith,NYJ,TEN,1,9.3,0,6,24,0,0,0
 2026,REG,QB,00-0030565,Geno Smith,NYJ,GB,2,15.58,0,5,41,1,0,0
 2026,REG,QB,00-0030565,Geno Smith,NYJ,DET,3,26.04,0,2,37,3,0,0
@@ -84,6 +90,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0030565,Geno Smith,NYJ,BUF,10,5.92,0,0,21,0,0,0
 2026,REG,QB,00-0030565,Geno Smith,NYJ,LAC,11,19.44,0,1,21,3,0,0
 2026,REG,QB,00-0030565,Geno Smith,NYJ,MIA,12,13.52,0,2,22,1,0,0
+2026,REG,QB,00-0030565,Geno Smith,NYJ,DEN,14,13.44,0,3,39,1,0,0
 2026,REG,WR,00-0031235,Odell Beckham Jr.,NYG,TEN,3,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0031236,Brandin Cooks,SF,DEN,4,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0031236,Brandin Cooks,SF,SEA,5,7.7,2,0,0,0,0,1
@@ -105,6 +112,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0031408,Mike Evans,SF,MIN,11,22.9,7,0,0,0,0,1
 2026,REG,WR,00-0031408,Mike Evans,SF,SEA,12,5.9,8,0,0,0,0,0
 2026,REG,WR,00-0031408,Mike Evans,SF,NYG,13,9.4,6,0,0,0,0,0
+2026,REG,WR,00-0031408,Mike Evans,SF,LA,14,2.8,3,0,0,0,0,0
 2026,REG,TE,00-0031484,Chris Manhertz,NYG,ARI,4,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0031484,Chris Manhertz,NYG,NO,6,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0031484,Chris Manhertz,NYG,WAS,10,0.0,0,0,0,0,0,0
@@ -121,6 +129,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0031503,Jameis Winston,NYG,JAX,11,6.5,0,3,1,0,1,0
 2026,REG,QB,00-0031503,Jameis Winston,NYG,IND,12,6.2,0,2,0,0,1,0
 2026,REG,QB,00-0031503,Jameis Winston,NYG,SF,13,6.3,0,2,0,0,1,0
+2026,REG,QB,00-0031503,Jameis Winston,NYG,SEA,14,-1.9,0,1,1,0,0,0
 2026,REG,WR,00-0031588,Stefon Diggs,WAS,PHI,1,15.5,9,0,0,0,0,1
 2026,REG,WR,00-0031588,Stefon Diggs,WAS,DAL,2,21.7,6,0,0,0,0,2
 2026,REG,WR,00-0031588,Stefon Diggs,WAS,SEA,3,7.3,7,0,0,0,0,0
@@ -132,6 +141,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0031588,Stefon Diggs,WAS,CIN,11,8.5,6,0,0,0,0,0
 2026,REG,WR,00-0031588,Stefon Diggs,WAS,ARI,12,13.6,7,0,0,0,0,0
 2026,REG,WR,00-0031588,Stefon Diggs,WAS,TEN,13,6.0,5,0,0,0,0,0
+2026,REG,WR,00-0031588,Stefon Diggs,WAS,HOU,14,8.8,5,0,0,0,0,0
 2026,REG,TE,00-0031610,Darren Waller,CAR,CHI,1,4.8,2,0,0,0,0,0
 2026,REG,TE,00-0031610,Darren Waller,CAR,ATL,2,18.3,3,0,0,0,0,2
 2026,REG,TE,00-0031610,Darren Waller,CAR,CLE,3,10.1,8,0,0,0,0,0
@@ -162,6 +172,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0032104,Ameer Abdullah,JAX,NYG,11,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0032104,Ameer Abdullah,JAX,TEN,12,8.5,2,8,0,0,0,0
 2026,REG,RB,00-0032104,Ameer Abdullah,JAX,CHI,13,8.9,2,12,0,0,0,0
+2026,REG,RB,00-0032104,Ameer Abdullah,JAX,PIT,14,0.0,0,0,0,0,0,0
 2026,REG,QB,00-0032268,Marcus Mariota,WAS,DAL,2,8.74,0,1,16,1,0,0
 2026,REG,QB,00-0032268,Marcus Mariota,WAS,SEA,3,20.42,0,5,31,3,0,0
 2026,REG,QB,00-0032268,Marcus Mariota,WAS,IND,4,5.34,0,1,4,0,0,0
@@ -178,6 +189,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0032392,Austin Hooper,ATL,TB,8,1.9,1,0,0,0,0,0
 2026,REG,TE,00-0032392,Austin Hooper,ATL,KC,10,1.8,1,0,0,0,0,0
 2026,REG,TE,00-0032392,Austin Hooper,ATL,DET,13,1.6,1,0,0,0,0,0
+2026,REG,TE,00-0032392,Austin Hooper,ATL,CLE,14,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0032398,Chris Moore,BAL,IND,1,6.3,2,0,0,0,0,0
 2026,REG,WR,00-0032398,Chris Moore,BAL,NO,2,1.6,3,0,0,0,0,0
 2026,REG,WR,00-0032398,Chris Moore,BAL,DAL,3,7.4,1,0,0,0,0,1
@@ -194,6 +206,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0032464,Kalif Raymond,CHI,NO,11,2.4,4,0,0,0,0,0
 2026,REG,WR,00-0032464,Kalif Raymond,CHI,DET,12,5.0,5,0,0,0,0,0
 2026,REG,WR,00-0032464,Kalif Raymond,CHI,JAX,13,2.8,4,0,0,0,0,0
+2026,REG,WR,00-0032464,Kalif Raymond,CHI,MIA,14,15.5,7,1,0,0,0,1
 2026,REG,RB,00-0032764,Derrick Henry,BAL,IND,1,35.3,1,24,0,0,3,0
 2026,REG,RB,00-0032764,Derrick Henry,BAL,NO,2,17.7,3,16,0,0,1,0
 2026,REG,RB,00-0032764,Derrick Henry,BAL,DAL,3,21.9,1,26,0,0,2,0
@@ -206,9 +219,11 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0032764,Derrick Henry,BAL,LAC,10,19.0,5,10,0,0,2,0
 2026,REG,RB,00-0032764,Derrick Henry,BAL,CAR,11,19.1,5,13,0,0,1,0
 2026,REG,RB,00-0032764,Derrick Henry,BAL,HOU,12,9.6,3,20,0,0,0,0
+2026,REG,RB,00-0032764,Derrick Henry,BAL,TB,14,8.6,1,15,0,0,1,0
 2026,REG,WR,00-0032775,Demarcus Robinson,SF,LA,1,13.0,3,0,0,0,0,1
 2026,REG,WR,00-0032775,Demarcus Robinson,SF,MIA,2,6.4,3,0,0,0,0,0
 2026,REG,WR,00-0032775,Demarcus Robinson,SF,LV,9,5.2,4,0,0,0,0,0
+2026,REG,WR,00-0032775,Demarcus Robinson,SF,LA,14,2.6,1,0,0,0,0,0
 2026,REG,QB,00-0032950,Carson Wentz,MIN,GB,1,19.22,0,5,19,3,0,0
 2026,REG,QB,00-0032950,Carson Wentz,MIN,CHI,2,6.32,0,3,20,0,0,0
 2026,REG,QB,00-0032950,Carson Wentz,MIN,BUF,9,-2.76,0,1,25,0,0,0
@@ -225,6 +240,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0032951,Laquon Treadwell,IND,MIA,10,11.4,3,0,0,0,0,1
 2026,REG,WR,00-0032951,Laquon Treadwell,IND,HOU,11,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0032951,Laquon Treadwell,IND,NYG,12,2.2,3,0,0,0,0,0
+2026,REG,WR,00-0032951,Laquon Treadwell,IND,PHI,14,10.6,7,0,0,0,0,0
 2026,REG,QB,00-0033077,Dak Prescott,DAL,NYG,1,14.4,0,2,34,2,0,0
 2026,REG,QB,00-0033077,Dak Prescott,DAL,WAS,2,29.76,0,4,31,4,0,0
 2026,REG,QB,00-0033077,Dak Prescott,DAL,BAL,3,18.94,0,4,40,1,0,0
@@ -250,6 +266,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0033090,Hunter Henry,NE,DET,10,4.2,3,0,0,0,0,0
 2026,REG,TE,00-0033090,Hunter Henry,NE,LAC,12,8.8,5,0,0,0,0,0
 2026,REG,TE,00-0033090,Hunter Henry,NE,BUF,13,11.3,2,0,0,0,0,1
+2026,REG,TE,00-0033090,Hunter Henry,NE,MIN,14,7.3,6,0,0,0,0,0
 2026,REG,QB,00-0033106,Jared Goff,DET,NO,1,16.44,0,2,39,2,0,0
 2026,REG,QB,00-0033106,Jared Goff,DET,BUF,2,29.78,0,3,38,4,0,0
 2026,REG,QB,00-0033106,Jared Goff,DET,NYJ,3,19.36,0,4,32,2,0,0
@@ -262,6 +279,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0033106,Jared Goff,DET,TB,11,20.36,0,5,28,2,0,0
 2026,REG,QB,00-0033106,Jared Goff,DET,CHI,12,15.82,0,3,36,1,0,0
 2026,REG,QB,00-0033106,Jared Goff,DET,ATL,13,15.32,0,6,29,1,0,0
+2026,REG,QB,00-0033106,Jared Goff,DET,TEN,14,25.84,0,6,33,2,1,0
 2026,REG,TE,00-0033110,Tyler Higbee,LA,SF,1,1.2,2,0,0,0,0,0
 2026,REG,TE,00-0033110,Tyler Higbee,LA,DEN,3,20.2,11,0,0,0,0,1
 2026,REG,TE,00-0033110,Tyler Higbee,LA,PHI,4,11.7,6,0,0,0,0,0
@@ -273,6 +291,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0033110,Tyler Higbee,LA,ARI,10,10.7,4,0,0,0,0,1
 2026,REG,TE,00-0033110,Tyler Higbee,LA,GB,12,2.4,3,0,0,0,0,0
 2026,REG,TE,00-0033110,Tyler Higbee,LA,KC,13,5.3,3,0,0,0,0,0
+2026,REG,TE,00-0033110,Tyler Higbee,LA,SF,14,6.7,9,0,0,0,0,0
 2026,REG,QB,00-0033119,Jacoby Brissett,ARI,LAC,1,16.48,0,6,37,1,0,0
 2026,REG,QB,00-0033119,Jacoby Brissett,ARI,SEA,2,6.5,0,1,28,1,0,0
 2026,REG,QB,00-0033119,Jacoby Brissett,ARI,SF,3,25.6,0,4,52,2,1,0
@@ -284,6 +303,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0033119,Jacoby Brissett,BAL,LAC,10,11.8,0,2,49,0,0,0
 2026,REG,QB,00-0033119,Jacoby Brissett,BAL,CAR,11,13.74,0,2,37,1,0,0
 2026,REG,QB,00-0033119,Jacoby Brissett,BAL,HOU,12,14.44,0,4,27,1,0,0
+2026,REG,QB,00-0033119,Jacoby Brissett,BAL,TB,14,21.52,0,2,28,3,0,0
 2026,REG,TE,00-0033217,Mo Alie-Cox,IND,HOU,3,2.6,1,0,0,0,0,0
 2026,REG,TE,00-0033217,Mo Alie-Cox,IND,PIT,5,3.4,2,0,0,0,0,0
 2026,REG,TE,00-0033217,Mo Alie-Cox,IND,TEN,6,7.1,1,0,0,0,0,1
@@ -293,6 +313,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0033246,Johnny Mundt,PHI,LA,4,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0033246,Johnny Mundt,PHI,JAX,5,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0033246,Johnny Mundt,PHI,CAR,6,1.4,1,0,0,0,0,0
+2026,REG,TE,00-0033246,Johnny Mundt,PHI,IND,14,3.1,2,0,0,0,0,0
 2026,REG,RB,00-0033280,Christian McCaffrey,SF,LA,1,13.8,8,10,0,0,0,0
 2026,REG,RB,00-0033280,Christian McCaffrey,SF,MIA,2,22.6,4,10,0,0,2,0
 2026,REG,RB,00-0033280,Christian McCaffrey,SF,ARI,3,21.6,5,15,0,0,1,0
@@ -305,6 +326,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0033280,Christian McCaffrey,SF,MIN,11,14.2,3,12,0,0,1,0
 2026,REG,RB,00-0033280,Christian McCaffrey,SF,SEA,12,19.1,6,13,0,0,0,1
 2026,REG,RB,00-0033280,Christian McCaffrey,SF,NYG,13,24.8,8,15,0,0,0,1
+2026,REG,RB,00-0033280,Christian McCaffrey,SF,LA,14,13.6,4,16,0,0,0,0
 2026,REG,TE,00-0033288,George Kittle,SF,LA,1,3.2,5,0,0,0,0,0
 2026,REG,TE,00-0033288,George Kittle,SF,MIA,2,18.0,4,0,0,0,0,1
 2026,REG,TE,00-0033288,George Kittle,SF,ARI,3,26.2,7,0,0,0,0,2
@@ -317,6 +339,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0033288,George Kittle,SF,MIN,11,18.4,3,0,0,0,0,2
 2026,REG,TE,00-0033288,George Kittle,SF,SEA,12,13.5,8,0,0,0,0,1
 2026,REG,TE,00-0033288,George Kittle,SF,NYG,13,14.8,5,0,0,0,0,1
+2026,REG,TE,00-0033288,George Kittle,SF,LA,14,11.0,4,0,0,0,0,1
 2026,REG,RB,00-0033293,Aaron Jones,MIN,GB,1,10.0,1,12,0,0,1,0
 2026,REG,RB,00-0033293,Aaron Jones,MIN,CHI,2,10.5,0,23,0,0,0,0
 2026,REG,RB,00-0033293,Aaron Jones,MIN,TB,3,14.2,6,17,0,0,0,0
@@ -329,6 +352,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0033293,Aaron Jones,MIN,SF,11,11.3,1,8,0,0,1,0
 2026,REG,RB,00-0033293,Aaron Jones,MIN,ATL,12,14.0,3,9,0,0,1,0
 2026,REG,RB,00-0033293,Aaron Jones,MIN,CAR,13,16.8,3,11,0,0,0,1
+2026,REG,RB,00-0033293,Aaron Jones,MIN,NE,14,9.7,4,10,0,0,0,0
 2026,REG,WR,00-0033307,Kendrick Bourne,ARI,LAC,1,15.5,8,0,0,0,0,0
 2026,REG,WR,00-0033307,Kendrick Bourne,ARI,SEA,2,3.1,3,0,0,0,0,0
 2026,REG,WR,00-0033307,Kendrick Bourne,ARI,SF,3,4.2,3,0,0,0,0,0
@@ -345,7 +369,9 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0033376,Patrick Ricard,NYG,ARI,4,1.1,2,0,0,0,0,0
 2026,REG,RB,00-0033376,Patrick Ricard,NYG,IND,12,1.5,1,0,0,0,0,0
 2026,REG,RB,00-0033376,Patrick Ricard,NYG,SF,13,1.5,1,0,0,0,0,0
+2026,REG,RB,00-0033376,Patrick Ricard,NYG,SEA,14,0.0,0,1,0,0,0,0
 2026,REG,TE,00-0033439,Pharaoh Brown,IND,TEN,6,1.7,1,0,0,0,0,0
+2026,REG,TE,00-0033439,Pharaoh Brown,IND,PHI,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0033526,Samaje Perine,CIN,TB,1,8.0,3,5,0,0,0,0
 2026,REG,RB,00-0033526,Samaje Perine,CIN,HOU,2,3.2,1,2,0,0,0,0
 2026,REG,RB,00-0033526,Samaje Perine,CIN,PIT,3,2.4,3,3,0,0,0,0
@@ -358,6 +384,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0033526,Samaje Perine,CIN,WAS,11,13.7,4,6,0,0,0,0
 2026,REG,RB,00-0033526,Samaje Perine,CIN,NO,12,6.4,0,14,0,0,0,0
 2026,REG,RB,00-0033526,Samaje Perine,CIN,CLE,13,5.7,0,7,0,0,1,0
+2026,REG,RB,00-0033526,Samaje Perine,CIN,KC,14,3.1,1,6,0,0,0,0
 2026,REG,QB,00-0033537,Deshaun Watson,CLE,JAX,1,14.0,0,6,22,1,0,0
 2026,REG,QB,00-0033537,Deshaun Watson,CLE,TB,2,19.72,0,7,30,2,0,0
 2026,REG,QB,00-0033537,Deshaun Watson,CLE,CAR,3,20.26,0,11,30,2,0,0
@@ -376,6 +403,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0033555,Mack Hollins,NE,DET,10,9.8,6,0,0,0,0,0
 2026,REG,WR,00-0033555,Mack Hollins,NE,LAC,12,12.2,3,0,0,0,0,1
 2026,REG,WR,00-0033555,Mack Hollins,NE,BUF,13,9.2,5,0,0,0,0,0
+2026,REG,WR,00-0033555,Mack Hollins,NE,MIN,14,3.4,9,0,0,0,0,0
 2026,REG,TE,00-0033576,Eric Saubert,SEA,NE,1,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0033576,Eric Saubert,SEA,ARI,2,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0033576,Eric Saubert,SEA,WAS,3,8.3,2,0,0,0,0,1
@@ -385,6 +413,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0033576,Eric Saubert,SEA,KC,7,2.7,1,0,0,0,0,0
 2026,REG,TE,00-0033576,Eric Saubert,SEA,ARI,9,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0033576,Eric Saubert,SEA,SF,12,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0033576,Eric Saubert,SEA,NYG,14,2.0,1,0,0,0,0,0
 2026,REG,WR,00-0033589,David Moore,CAR,CLE,3,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0033589,David Moore,CAR,DET,4,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0033589,David Moore,CAR,PHI,6,3.7,1,0,0,0,0,0
@@ -402,6 +431,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0033699,Austin Ekeler,WAS,CIN,11,6.4,3,7,0,0,0,0
 2026,REG,RB,00-0033699,Austin Ekeler,WAS,ARI,12,5.9,4,6,0,0,0,0
 2026,REG,RB,00-0033699,Austin Ekeler,WAS,TEN,13,5.2,3,2,0,0,0,0
+2026,REG,RB,00-0033699,Austin Ekeler,WAS,HOU,14,9.8,1,5,0,0,1,0
 2026,REG,TE,00-0033757,Robert Tonyan,PIT,CIN,3,1.2,1,0,0,0,0,0
 2026,REG,TE,00-0033757,Robert Tonyan,PIT,CIN,10,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0033757,Robert Tonyan,PIT,HOU,13,1.5,1,0,0,0,0,0
@@ -412,6 +442,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0033858,Jonnu Smith,GB,ATL,3,3.6,3,0,0,0,0,0
 2026,REG,TE,00-0033858,Jonnu Smith,GB,TB,4,2.9,1,0,0,0,0,0
 2026,REG,TE,00-0033858,Jonnu Smith,GB,DET,7,1.9,1,0,0,0,0,0
+2026,REG,TE,00-0033858,Jonnu Smith,GB,BUF,14,0.0,1,0,0,0,0,0
 2026,REG,QB,00-0033873,Patrick Mahomes,KC,DEN,1,21.66,0,7,27,2,1,0
 2026,REG,QB,00-0033873,Patrick Mahomes,KC,IND,2,28.98,0,2,47,3,0,0
 2026,REG,QB,00-0033873,Patrick Mahomes,KC,MIA,3,15.94,0,1,24,2,0,0
@@ -424,6 +455,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0033873,Patrick Mahomes,KC,ARI,11,24.96,0,0,39,3,0,0
 2026,REG,QB,00-0033873,Patrick Mahomes,KC,BUF,12,7.16,0,3,29,0,0,0
 2026,REG,QB,00-0033873,Patrick Mahomes,KC,LA,13,13.2,0,5,43,0,0,0
+2026,REG,QB,00-0033873,Patrick Mahomes,KC,CIN,14,13.92,0,4,34,2,0,0
 2026,REG,TE,00-0033881,Evan Engram,DEN,KC,1,14.3,5,0,0,0,0,1
 2026,REG,TE,00-0033881,Evan Engram,DEN,JAX,2,2.7,1,0,0,0,0,0
 2026,REG,TE,00-0033881,Evan Engram,DEN,LA,3,0.0,2,0,0,0,0,0
@@ -436,11 +468,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0033881,Evan Engram,DEN,LV,11,13.4,8,0,0,0,0,0
 2026,REG,TE,00-0033881,Evan Engram,DEN,PIT,12,0.0,2,0,0,0,0,0
 2026,REG,TE,00-0033881,Evan Engram,DEN,MIA,13,6.1,0,1,0,0,1,0
+2026,REG,TE,00-0033881,Evan Engram,DEN,NYJ,14,3.7,2,0,0,0,0,0
 2026,REG,TE,00-0033885,David Njoku,LAC,ARI,1,10.8,5,0,0,0,0,0
 2026,REG,TE,00-0033885,David Njoku,LAC,LV,2,1.9,3,0,0,0,0,0
 2026,REG,TE,00-0033885,David Njoku,LAC,NYJ,11,4.1,4,0,0,0,0,0
 2026,REG,TE,00-0033885,David Njoku,LAC,NE,12,0.0,2,0,0,0,0,0
 2026,REG,TE,00-0033885,David Njoku,LAC,TB,13,8.8,5,0,0,0,0,0
+2026,REG,TE,00-0033885,David Njoku,LAC,LV,14,4.4,3,0,0,0,0,0
 2026,REG,WR,00-0033891,Zay Jones,ARI,LA,10,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0033891,Zay Jones,ARI,KC,11,2.8,2,1,0,0,0,0
 2026,REG,WR,00-0033891,Zay Jones,ARI,WAS,12,1.6,2,0,0,0,0,0
@@ -455,6 +489,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0033906,Alvin Kamara,NO,CHI,11,7.2,2,1,0,0,0,1
 2026,REG,RB,00-0033906,Alvin Kamara,NO,CIN,12,2.3,2,0,0,0,0,0
 2026,REG,RB,00-0033906,Alvin Kamara,NO,GB,13,1.5,1,1,0,0,0,0
+2026,REG,RB,00-0033906,Alvin Kamara,NO,CAR,14,1.5,1,0,0,0,0,0
 2026,REG,WR,00-0033908,Cooper Kupp,SEA,NE,1,5.5,3,0,0,0,0,0
 2026,REG,WR,00-0033908,Cooper Kupp,SEA,ARI,2,4.0,2,0,0,0,0,0
 2026,REG,WR,00-0033908,Cooper Kupp,SEA,WAS,3,14.6,5,0,0,0,0,1
@@ -467,6 +502,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0033908,Cooper Kupp,SEA,LV,10,10.4,1,0,0,0,0,1
 2026,REG,WR,00-0033908,Cooper Kupp,SEA,SF,12,13.8,5,0,0,0,0,1
 2026,REG,WR,00-0033908,Cooper Kupp,SEA,DAL,13,2.2,1,0,0,0,0,0
+2026,REG,WR,00-0033908,Cooper Kupp,SEA,NYG,14,7.2,1,0,0,0,0,1
 2026,REG,WR,00-0033921,Chris Godwin Jr.,TB,CIN,1,8.3,4,1,0,0,0,0
 2026,REG,WR,00-0033921,Chris Godwin Jr.,TB,CLE,2,8.8,3,1,0,0,0,0
 2026,REG,WR,00-0033921,Chris Godwin Jr.,TB,MIN,3,5.5,4,0,0,0,0,0
@@ -502,6 +538,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0034348,Courtland Sutton,DEN,CAR,9,15.5,9,0,0,0,0,1
 2026,REG,WR,00-0034348,Courtland Sutton,DEN,LV,11,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0034348,Courtland Sutton,DEN,PIT,12,1.4,8,0,0,0,0,0
+2026,REG,WR,00-0034348,Courtland Sutton,DEN,NYJ,14,5.5,6,0,0,0,0,0
 2026,REG,TE,00-0034351,Dallas Goedert,PHI,WAS,1,23.7,5,0,0,0,0,2
 2026,REG,TE,00-0034351,Dallas Goedert,PHI,TEN,2,1.4,2,0,0,0,0,0
 2026,REG,TE,00-0034351,Dallas Goedert,PHI,JAX,5,9.8,9,0,0,0,0,0
@@ -517,6 +554,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0034365,Ian Thomas,LV,LA,7,1.8,1,0,0,0,0,0
 2026,REG,TE,00-0034365,Ian Thomas,LV,SEA,10,2.3,1,0,0,0,0,0
 2026,REG,TE,00-0034365,Ian Thomas,LV,DEN,11,8.9,1,0,0,0,0,1
+2026,REG,TE,00-0034365,Ian Thomas,LV,LAC,14,3.3,3,0,0,0,0,0
 2026,REG,TE,00-0034383,Dalton Schultz,HOU,BUF,1,7.5,8,0,0,0,0,0
 2026,REG,TE,00-0034383,Dalton Schultz,HOU,CIN,2,26.0,14,0,0,0,0,0
 2026,REG,TE,00-0034383,Dalton Schultz,HOU,IND,3,6.0,3,0,0,0,0,0
@@ -529,6 +567,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0034383,Dalton Schultz,HOU,IND,11,2.1,1,0,0,0,0,0
 2026,REG,TE,00-0034383,Dalton Schultz,HOU,BAL,12,11.6,5,0,0,0,0,1
 2026,REG,TE,00-0034383,Dalton Schultz,HOU,PIT,13,1.5,2,0,0,0,0,0
+2026,REG,TE,00-0034383,Dalton Schultz,HOU,WAS,14,6.1,7,0,0,0,0,0
 2026,REG,WR,00-0034386,Justin Watson,KC,SEA,7,1.7,1,0,0,0,0,0
 2026,REG,WR,00-0034419,Braxton Berrios,NYG,DAL,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0034419,Braxton Berrios,NYG,LA,2,0.0,0,0,0,0,0,0
@@ -555,11 +594,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0034753,Mark Andrews,BAL,LAC,10,16.2,8,0,0,0,0,0
 2026,REG,TE,00-0034753,Mark Andrews,BAL,CAR,11,3.4,3,0,0,0,0,0
 2026,REG,TE,00-0034753,Mark Andrews,BAL,HOU,12,4.0,3,0,0,0,0,0
+2026,REG,TE,00-0034753,Mark Andrews,BAL,TB,14,1.9,2,0,0,0,0,0
 2026,REG,QB,00-0034771,Mason Rudolph,PIT,NE,2,0.3,0,1,1,0,0,0
 2026,REG,QB,00-0034771,Mason Rudolph,PIT,IND,5,-0.2,0,2,0,0,0,0
 2026,REG,QB,00-0034771,Mason Rudolph,PIT,CIN,10,0.98,0,1,3,0,0,0
 2026,REG,QB,00-0034771,Mason Rudolph,PIT,DEN,12,9.68,0,0,15,1,0,0
 2026,REG,QB,00-0034771,Mason Rudolph,PIT,HOU,13,13.64,0,5,29,1,0,0
+2026,REG,QB,00-0034771,Mason Rudolph,PIT,JAX,14,7.84,0,2,30,0,0,0
 2026,REG,QB,00-0034796,Lamar Jackson,BAL,IND,1,24.96,0,7,25,1,1,0
 2026,REG,QB,00-0034796,Lamar Jackson,BAL,NO,2,14.8,0,4,31,1,0,0
 2026,REG,QB,00-0034796,Lamar Jackson,BAL,DAL,3,20.44,0,6,20,2,0,0
@@ -578,6 +619,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0034827,DJ Moore,BUF,MIA,11,23.1,10,0,0,0,0,1
 2026,REG,WR,00-0034827,DJ Moore,BUF,KC,12,3.5,6,0,0,0,0,0
 2026,REG,WR,00-0034827,DJ Moore,BUF,NE,13,7.5,5,0,0,0,0,0
+2026,REG,WR,00-0034827,DJ Moore,BUF,GB,14,20.0,8,1,0,0,0,1
 2026,REG,TE,00-0034829,Mike Gesicki,CIN,TB,1,18.8,7,0,0,0,0,1
 2026,REG,TE,00-0034829,Mike Gesicki,CIN,PIT,3,12.7,3,0,0,0,0,1
 2026,REG,TE,00-0034829,Mike Gesicki,CIN,JAX,4,13.0,5,0,0,0,0,1
@@ -589,6 +631,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0034829,Mike Gesicki,CIN,WAS,11,12.7,6,0,0,0,0,0
 2026,REG,TE,00-0034829,Mike Gesicki,CIN,NO,12,2.1,2,0,0,0,0,0
 2026,REG,TE,00-0034829,Mike Gesicki,CIN,CLE,13,2.2,1,0,0,0,0,0
+2026,REG,TE,00-0034829,Mike Gesicki,CIN,KC,14,5.9,4,0,0,0,0,0
 2026,REG,WR,00-0034837,Calvin Ridley,TEN,PHI,2,5.5,2,0,0,0,0,0
 2026,REG,WR,00-0034837,Calvin Ridley,TEN,NYG,3,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0034837,Calvin Ridley,TEN,BAL,4,2.3,2,0,0,0,0,0
@@ -597,6 +640,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0034837,Calvin Ridley,TEN,CIN,8,2.0,3,0,0,0,0,0
 2026,REG,WR,00-0034837,Calvin Ridley,TEN,DAL,11,17.8,6,0,0,0,0,1
 2026,REG,WR,00-0034837,Calvin Ridley,TEN,JAX,12,1.9,1,0,0,0,0,0
+2026,REG,WR,00-0034837,Calvin Ridley,TEN,DET,14,0.0,1,0,0,0,0,0
 2026,REG,RB,00-0034844,Saquon Barkley,PHI,WAS,1,9.0,2,15,0,0,0,0
 2026,REG,RB,00-0034844,Saquon Barkley,PHI,TEN,2,3.0,2,4,0,0,0,0
 2026,REG,RB,00-0034844,Saquon Barkley,PHI,CHI,3,9.0,2,15,0,0,0,0
@@ -607,6 +651,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0034844,Saquon Barkley,PHI,PIT,11,13.5,0,17,0,0,1,0
 2026,REG,RB,00-0034844,Saquon Barkley,PHI,DAL,12,0.7,0,5,0,0,0,0
 2026,REG,RB,00-0034844,Saquon Barkley,PHI,ARI,13,23.8,1,13,0,0,2,0
+2026,REG,RB,00-0034844,Saquon Barkley,PHI,IND,14,6.1,1,10,0,0,0,0
 2026,REG,WR,00-0034854,KhaDarel Hodge,SF,LA,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0034854,KhaDarel Hodge,SF,MIA,2,2.8,1,0,0,0,0,0
 2026,REG,WR,00-0034854,KhaDarel Hodge,SF,ARI,3,0.0,0,0,0,0,0,0
@@ -620,6 +665,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0034855,Baker Mayfield,TB,DET,11,19.08,0,6,33,2,0,0
 2026,REG,QB,00-0034855,Baker Mayfield,TB,CAR,12,14.92,0,2,46,1,0,0
 2026,REG,QB,00-0034855,Baker Mayfield,TB,LAC,13,19.36,0,7,27,1,1,0
+2026,REG,QB,00-0034855,Baker Mayfield,TB,BAL,14,28.24,0,0,47,4,0,0
 2026,REG,QB,00-0034857,Josh Allen,BUF,HOU,1,35.66,0,6,29,2,2,0
 2026,REG,QB,00-0034857,Josh Allen,BUF,DET,2,40.82,0,14,31,3,2,0
 2026,REG,QB,00-0034857,Josh Allen,BUF,LAC,3,17.46,1,8,26,0,2,0
@@ -632,6 +678,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0034857,Josh Allen,BUF,MIA,11,12.16,0,0,45,1,0,0
 2026,REG,QB,00-0034857,Josh Allen,BUF,KC,12,3.54,0,7,21,0,0,0
 2026,REG,QB,00-0034857,Josh Allen,BUF,NE,13,21.68,0,8,31,2,0,0
+2026,REG,QB,00-0034857,Josh Allen,BUF,GB,14,35.14,0,10,34,4,1,0
 2026,REG,QB,00-0034869,Sam Darnold,SEA,NE,1,0.52,0,0,2,0,0,0
 2026,REG,QB,00-0034869,Sam Darnold,SEA,WAS,3,27.66,0,1,45,4,0,0
 2026,REG,QB,00-0034869,Sam Darnold,SEA,LAC,4,13.32,0,3,22,2,0,0
@@ -641,6 +688,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0034869,Sam Darnold,SEA,CHI,8,17.52,0,2,34,2,0,0
 2026,REG,QB,00-0034869,Sam Darnold,SEA,SF,12,15.04,0,2,27,2,0,0
 2026,REG,QB,00-0034869,Sam Darnold,SEA,DAL,13,6.28,0,1,14,0,0,0
+2026,REG,QB,00-0034869,Sam Darnold,SEA,NYG,14,29.36,0,0,18,5,0,0
 2026,REG,WR,00-0034960,Jakobi Meyers,JAX,CLE,1,12.2,2,1,0,0,0,1
 2026,REG,WR,00-0034960,Jakobi Meyers,JAX,DEN,2,3.8,1,0,0,0,0,0
 2026,REG,WR,00-0034960,Jakobi Meyers,JAX,NE,3,19.4,8,0,0,0,0,1
@@ -653,6 +701,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0034960,Jakobi Meyers,JAX,NYG,11,12.5,10,0,0,0,0,0
 2026,REG,WR,00-0034960,Jakobi Meyers,JAX,TEN,12,12.0,8,0,0,0,0,0
 2026,REG,WR,00-0034960,Jakobi Meyers,JAX,CHI,13,17.3,15,0,0,0,0,0
+2026,REG,WR,00-0034960,Jakobi Meyers,JAX,PIT,14,23.8,12,0,0,0,0,1
 2026,REG,RB,00-0034975,Justice Hill,BAL,IND,1,3.8,1,6,0,0,0,0
 2026,REG,RB,00-0034975,Justice Hill,BAL,NO,2,3.8,2,2,0,0,0,0
 2026,REG,RB,00-0034975,Justice Hill,BAL,DAL,3,3.3,0,5,0,0,0,0
@@ -665,6 +714,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0034975,Justice Hill,BAL,LAC,10,8.8,7,3,0,0,0,0
 2026,REG,RB,00-0034975,Justice Hill,BAL,CAR,11,17.6,5,6,0,0,1,0
 2026,REG,RB,00-0034975,Justice Hill,BAL,HOU,12,14.5,3,8,0,0,1,0
+2026,REG,RB,00-0034975,Justice Hill,BAL,TB,14,12.9,3,4,0,0,0,0
 2026,REG,TE,00-0034981,Foster Moreau,HOU,BUF,1,3.5,2,0,0,0,0,0
 2026,REG,TE,00-0034981,Foster Moreau,HOU,CIN,2,5.4,2,0,0,0,0,0
 2026,REG,TE,00-0034981,Foster Moreau,HOU,IND,3,8.7,4,0,0,0,0,1
@@ -681,9 +731,11 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0035021,Ashton Dulin,IND,MIA,10,4.0,2,0,0,0,0,0
 2026,REG,WR,00-0035021,Ashton Dulin,IND,HOU,11,5.0,4,0,0,0,0,0
 2026,REG,WR,00-0035021,Ashton Dulin,IND,NYG,12,0.0,1,0,0,0,0,0
+2026,REG,WR,00-0035021,Ashton Dulin,IND,PHI,14,3.8,2,1,0,0,0,0
 2026,REG,TE,00-0035039,Stephen Carlson,CHI,TB,9,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0035039,Stephen Carlson,CHI,DET,12,5.0,4,0,0,0,0,0
 2026,REG,TE,00-0035039,Stephen Carlson,CHI,JAX,13,3.0,4,0,0,0,0,0
+2026,REG,TE,00-0035039,Stephen Carlson,CHI,MIA,14,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0035208,Olamide Zaccheaus,ATL,PIT,1,1.5,1,0,0,0,0,0
 2026,REG,WR,00-0035208,Olamide Zaccheaus,ATL,CAR,2,1.3,3,0,0,0,0,0
 2026,REG,WR,00-0035208,Olamide Zaccheaus,ATL,GB,3,2.9,2,0,0,0,0,0
@@ -712,6 +764,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0035229,T.J. Hockenson,MIN,SF,11,11.5,7,0,0,0,0,0
 2026,REG,TE,00-0035229,T.J. Hockenson,MIN,ATL,12,18.3,6,0,0,0,0,1
 2026,REG,TE,00-0035229,T.J. Hockenson,MIN,CAR,13,10.8,4,0,0,0,0,0
+2026,REG,TE,00-0035229,T.J. Hockenson,MIN,NE,14,9.8,8,0,0,0,0,0
 2026,REG,TE,00-0035249,Josh Oliver,MIN,GB,1,4.2,4,0,0,0,0,0
 2026,REG,TE,00-0035249,Josh Oliver,MIN,CHI,2,3.4,1,0,0,0,0,0
 2026,REG,TE,00-0035249,Josh Oliver,MIN,TB,3,0.0,0,0,0,0,0,0
@@ -724,6 +777,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0035250,Devin Singletary,NYG,JAX,11,2.0,1,1,0,0,0,0
 2026,REG,RB,00-0035250,Devin Singletary,NYG,IND,12,2.9,1,8,0,0,0,0
 2026,REG,RB,00-0035250,Devin Singletary,NYG,SF,13,11.2,2,8,0,0,0,1
+2026,REG,RB,00-0035250,Devin Singletary,NYG,SEA,14,1.3,0,4,0,0,0,0
 2026,REG,RB,00-0035261,Tony Pollard,TEN,NYJ,1,4.4,2,7,0,0,0,0
 2026,REG,RB,00-0035261,Tony Pollard,TEN,PHI,2,7.5,1,14,0,0,0,0
 2026,REG,RB,00-0035261,Tony Pollard,TEN,NYG,3,13.6,4,17,0,0,0,0
@@ -736,6 +790,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0035261,Tony Pollard,TEN,DAL,11,11.0,1,21,0,0,0,0
 2026,REG,RB,00-0035261,Tony Pollard,TEN,JAX,12,14.2,5,20,0,0,0,0
 2026,REG,RB,00-0035261,Tony Pollard,TEN,WAS,13,11.7,2,37,0,0,0,0
+2026,REG,RB,00-0035261,Tony Pollard,TEN,DET,14,24.8,5,18,0,0,1,1
 2026,REG,QB,00-0035264,Jarrett Stidham,DEN,MIA,13,0.36,0,2,2,0,0,0
 2026,REG,QB,00-0035289,Gardner Minshew,ARI,DAL,8,19.52,0,0,23,3,0,0
 2026,REG,QB,00-0035289,Gardner Minshew,ARI,SEA,9,7.04,0,1,30,0,0,0
@@ -757,6 +812,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0035500,Greg Dortch,BUF,MIA,11,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0035500,Greg Dortch,BUF,KC,12,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0035500,Greg Dortch,BUF,NE,13,0.7,0,1,0,0,0,0
+2026,REG,WR,00-0035500,Greg Dortch,BUF,GB,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0035537,Ty Johnson,BUF,LAC,3,9.0,4,0,0,0,0,0
 2026,REG,RB,00-0035537,Ty Johnson,BUF,NE,4,3.2,2,1,0,0,0,0
 2026,REG,RB,00-0035537,Ty Johnson,BUF,LA,5,11.2,4,0,0,0,0,0
@@ -767,6 +823,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0035537,Ty Johnson,BUF,MIA,11,12.7,8,1,0,0,0,0
 2026,REG,RB,00-0035537,Ty Johnson,BUF,KC,12,3.2,2,0,0,0,0,0
 2026,REG,RB,00-0035537,Ty Johnson,BUF,NE,13,2.7,2,2,0,0,0,0
+2026,REG,RB,00-0035537,Ty Johnson,BUF,GB,14,1.1,1,1,0,0,0,0
 2026,REG,WR,00-0035544,Tom Kennedy,DET,NO,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0035544,Tom Kennedy,DET,BUF,2,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0035544,Tom Kennedy,DET,NYJ,3,0.0,0,0,0,0,0,0
@@ -804,6 +861,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0035640,DK Metcalf,PIT,PHI,11,1.2,4,0,0,0,0,0
 2026,REG,WR,00-0035640,DK Metcalf,PIT,DEN,12,12.6,4,0,0,0,0,1
 2026,REG,WR,00-0035640,DK Metcalf,PIT,HOU,13,9.9,7,0,0,0,0,0
+2026,REG,WR,00-0035640,DK Metcalf,PIT,JAX,14,12.1,6,0,0,0,0,0
 2026,REG,TE,00-0035644,Noah Fant,NO,DET,1,13.3,8,0,0,0,0,1
 2026,REG,TE,00-0035644,Noah Fant,NO,BAL,2,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0035644,Noah Fant,NO,LV,3,19.3,4,0,0,0,0,2
@@ -815,6 +873,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0035644,Noah Fant,NO,CHI,11,3.9,5,0,0,0,0,0
 2026,REG,TE,00-0035644,Noah Fant,NO,CIN,12,1.9,4,0,0,0,0,0
 2026,REG,TE,00-0035644,Noah Fant,NO,GB,13,11.0,4,0,0,0,0,1
+2026,REG,TE,00-0035644,Noah Fant,NO,CAR,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0035659,Terry McLaurin,WAS,PHI,1,3.4,4,0,0,0,0,0
 2026,REG,WR,00-0035659,Terry McLaurin,WAS,DAL,2,7.0,9,0,0,0,0,0
 2026,REG,WR,00-0035659,Terry McLaurin,WAS,SEA,3,19.7,9,0,0,0,0,1
@@ -848,10 +907,12 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0035689,Dawson Knox,BUF,MIA,11,5.1,3,0,0,0,0,0
 2026,REG,TE,00-0035689,Dawson Knox,BUF,KC,12,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0035689,Dawson Knox,BUF,NE,13,3.0,3,0,0,0,0,0
+2026,REG,TE,00-0035689,Dawson Knox,BUF,GB,14,2.6,2,0,0,0,0,0
 2026,REG,RB,00-0035700,Josh Jacobs,GB,DET,7,20.1,7,11,0,0,0,1
 2026,REG,RB,00-0035700,Josh Jacobs,GB,CAR,8,23.2,6,21,0,0,1,1
 2026,REG,RB,00-0035700,Josh Jacobs,GB,NE,9,0.5,0,4,0,0,0,0
 2026,REG,RB,00-0035700,Josh Jacobs,GB,NO,13,10.7,4,18,0,0,0,0
+2026,REG,RB,00-0035700,Josh Jacobs,GB,BUF,14,18.1,3,19,0,0,1,0
 2026,REG,QB,00-0035704,Drew Lock,SEA,NE,1,12.78,0,2,22,1,0,0
 2026,REG,QB,00-0035704,Drew Lock,SEA,ARI,2,21.4,0,0,26,3,0,0
 2026,REG,QB,00-0035704,Drew Lock,SEA,ARI,9,12.6,0,5,28,1,0,0
@@ -875,6 +936,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0035719,Deebo Samuel Sr.,SF,DAL,10,25.9,3,3,0,0,1,1
 2026,REG,WR,00-0035719,Deebo Samuel Sr.,SF,MIN,11,7.7,4,2,0,0,0,0
 2026,REG,WR,00-0035719,Deebo Samuel Sr.,SF,SEA,12,16.9,8,5,0,0,0,0
+2026,REG,WR,00-0035719,Deebo Samuel Sr.,SF,LA,14,14.2,8,1,0,0,0,0
 2026,REG,WR,00-0035891,Cody White,LV,MIA,1,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0035891,Cody White,LV,LAC,2,16.4,2,0,0,0,0,2
 2026,REG,WR,00-0035891,Cody White,LV,NO,3,7.4,3,0,0,0,0,1
@@ -885,6 +947,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0035891,Cody White,LV,SEA,10,3.2,1,0,0,0,0,0
 2026,REG,WR,00-0035891,Cody White,LV,DEN,11,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0035891,Cody White,MIN,CAR,13,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0035891,Cody White,MIN,NE,14,0.0,1,0,0,0,0,0
 2026,REG,QB,00-0035993,Tyler Huntley,BAL,TEN,4,4.12,0,4,9,0,0,0
 2026,REG,QB,00-0035993,Tyler Huntley,BAL,ATL,5,24.04,0,6,32,2,1,0
 2026,REG,QB,00-0035993,Tyler Huntley,BAL,CLE,6,13.4,0,5,31,1,0,0
@@ -893,6 +956,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0036020,Salvon Ahmed,CHI,TB,9,2.5,0,5,0,0,0,0
 2026,REG,RB,00-0036020,Salvon Ahmed,CHI,NO,11,3.3,0,6,0,0,0,0
 2026,REG,RB,00-0036020,Salvon Ahmed,CHI,DET,12,8.7,2,3,0,0,0,0
+2026,REG,RB,00-0036020,Salvon Ahmed,CHI,MIA,14,3.0,1,4,0,0,0,0
 2026,REG,TE,00-0036040,Juwan Johnson,NO,DET,1,14.4,7,0,0,0,0,1
 2026,REG,TE,00-0036040,Juwan Johnson,NO,BAL,2,10.6,4,0,0,0,0,0
 2026,REG,TE,00-0036040,Juwan Johnson,NO,LV,3,23.3,8,0,0,0,0,2
@@ -904,6 +968,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0036040,Juwan Johnson,NO,CAR,10,4.8,3,0,0,0,0,0
 2026,REG,TE,00-0036040,Juwan Johnson,NO,CHI,11,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0036040,Juwan Johnson,NO,GB,13,1.3,2,0,0,0,0,0
+2026,REG,TE,00-0036040,Juwan Johnson,NO,CAR,14,13.0,8,0,0,0,0,0
 2026,REG,RB,00-0036139,Rico Dowdle,PIT,ATL,1,4.1,5,8,0,0,0,0
 2026,REG,RB,00-0036139,Rico Dowdle,PIT,NE,2,6.4,2,7,0,0,0,0
 2026,REG,RB,00-0036139,Rico Dowdle,PIT,TB,6,7.9,4,7,0,0,0,0
@@ -913,6 +978,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0036139,Rico Dowdle,PIT,PHI,11,7.4,5,5,0,0,0,0
 2026,REG,RB,00-0036139,Rico Dowdle,PIT,DEN,12,6.4,1,11,0,0,0,0
 2026,REG,RB,00-0036139,Rico Dowdle,PIT,HOU,13,0.3,1,2,0,0,0,0
+2026,REG,RB,00-0036139,Rico Dowdle,PIT,JAX,14,4.5,3,6,0,0,0,0
 2026,REG,RB,00-0036158,J.K. Dobbins,DEN,KC,1,3.6,0,8,0,0,0,0
 2026,REG,RB,00-0036158,J.K. Dobbins,DEN,JAX,2,3.6,0,10,0,0,0,0
 2026,REG,RB,00-0036158,J.K. Dobbins,DEN,LA,3,6.3,2,17,0,0,0,0
@@ -923,12 +989,14 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0036158,J.K. Dobbins,DEN,KC,8,1.3,0,7,0,0,0,0
 2026,REG,RB,00-0036158,J.K. Dobbins,DEN,CAR,9,3.2,1,4,0,0,0,0
 2026,REG,RB,00-0036158,J.K. Dobbins,DEN,LV,11,0.0,0,1,0,0,0,0
+2026,REG,RB,00-0036158,J.K. Dobbins,JAX,PIT,14,10.7,0,9,0,0,1,0
 2026,REG,WR,00-0036182,Nick Westbrook-Ikhine,IND,WAS,4,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036182,Nick Westbrook-Ikhine,IND,PIT,5,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0036182,Nick Westbrook-Ikhine,IND,MIA,10,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0036182,Nick Westbrook-Ikhine,IND,NYG,12,0.0,1,0,0,0,0,0
 2026,REG,RB,00-0036187,Reggie Gilliam,NE,PIT,2,1.4,2,0,0,0,0,0
 2026,REG,RB,00-0036187,Reggie Gilliam,NE,DET,10,1.6,1,0,0,0,0,0
+2026,REG,RB,00-0036187,Reggie Gilliam,NE,MIN,14,0.0,0,0,0,0,0,0
 2026,REG,QB,00-0036212,Tua Tagovailoa,ATL,BAL,5,-0.64,0,0,3,0,0,0
 2026,REG,RB,00-0036223,Jonathan Taylor,IND,BAL,1,25.1,4,19,0,0,2,0
 2026,REG,RB,00-0036223,Jonathan Taylor,IND,KC,2,29.2,4,24,0,0,2,0
@@ -942,6 +1010,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0036223,Jonathan Taylor,IND,MIA,10,12.3,4,16,0,0,0,0
 2026,REG,RB,00-0036223,Jonathan Taylor,IND,HOU,11,6.7,5,11,0,0,0,0
 2026,REG,RB,00-0036223,Jonathan Taylor,IND,NYG,12,32.9,4,21,0,0,2,0
+2026,REG,RB,00-0036223,Jonathan Taylor,IND,PHI,14,23.5,4,31,0,0,0,1
 2026,REG,TE,00-0036244,Colby Parkinson,LA,SF,1,1.6,2,0,0,0,0,0
 2026,REG,TE,00-0036244,Colby Parkinson,LA,NYG,2,3.5,2,0,0,0,0,0
 2026,REG,TE,00-0036244,Colby Parkinson,LA,DEN,3,0.0,1,0,0,0,0,0
@@ -952,11 +1021,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0036244,Colby Parkinson,LA,ARI,10,3.1,2,0,0,0,0,0
 2026,REG,TE,00-0036244,Colby Parkinson,LA,GB,12,1.9,2,0,0,0,0,0
 2026,REG,TE,00-0036244,Colby Parkinson,LA,KC,13,6.9,4,0,0,0,0,0
+2026,REG,TE,00-0036244,Colby Parkinson,LA,SF,14,8.3,6,0,0,0,0,0
 2026,REG,WR,00-0036252,Michael Pittman,PIT,ATL,1,8.8,3,0,0,0,0,0
 2026,REG,WR,00-0036252,Michael Pittman,PIT,CIN,3,3.6,5,0,0,0,0,0
 2026,REG,WR,00-0036252,Michael Pittman,PIT,CLE,4,3.5,4,0,0,0,0,0
 2026,REG,WR,00-0036252,Michael Pittman,PIT,DEN,12,1.7,2,0,0,0,0,0
 2026,REG,WR,00-0036252,Michael Pittman,PIT,HOU,13,4.9,2,0,0,0,0,0
+2026,REG,WR,00-0036252,Michael Pittman,PIT,JAX,14,1.7,1,0,0,0,0,0
 2026,REG,WR,00-0036259,Jauan Jennings,MIN,GB,1,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0036259,Jauan Jennings,MIN,TB,3,1.1,2,0,0,0,0,0
 2026,REG,WR,00-0036259,Jauan Jennings,MIN,MIA,4,1.8,1,0,0,0,0,0
@@ -977,6 +1048,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0036264,Jordan Love,GB,MIN,10,10.8,0,1,27,1,0,0
 2026,REG,QB,00-0036264,Jordan Love,GB,LA,12,8.62,0,1,29,1,0,0
 2026,REG,QB,00-0036264,Jordan Love,GB,NO,13,23.76,0,0,31,3,0,0
+2026,REG,QB,00-0036264,Jordan Love,GB,BUF,14,29.28,0,2,35,3,1,0
 2026,REG,RB,00-0036265,AJ Dillon,CAR,CHI,1,2.8,0,5,0,0,0,0
 2026,REG,RB,00-0036265,AJ Dillon,CAR,ATL,2,-0.3,0,3,0,0,0,0
 2026,REG,RB,00-0036265,AJ Dillon,CAR,CLE,3,2.4,1,4,0,0,0,0
@@ -984,6 +1056,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0036265,AJ Dillon,PHI,ARI,13,2.6,2,0,0,0,0,0
 2026,REG,WR,00-0036271,Quez Watkins,IND,HOU,11,3.6,3,0,0,0,0,0
 2026,REG,WR,00-0036271,Quez Watkins,IND,NYG,12,0.0,1,0,0,0,0,0
+2026,REG,WR,00-0036271,Quez Watkins,IND,PHI,14,11.1,2,0,0,0,0,1
 2026,REG,RB,00-0036275,D'Andre Swift,CHI,CAR,1,32.4,1,18,0,0,3,0
 2026,REG,RB,00-0036275,D'Andre Swift,CHI,MIN,2,12.9,5,16,0,0,0,0
 2026,REG,RB,00-0036275,D'Andre Swift,CHI,PHI,3,10.8,3,20,0,0,0,0
@@ -1015,6 +1088,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036309,Darnell Mooney,NYG,JAX,11,0.0,5,0,0,0,0,0
 2026,REG,WR,00-0036309,Darnell Mooney,NYG,IND,12,1.2,1,1,0,0,0,0
 2026,REG,WR,00-0036309,Darnell Mooney,NYG,SF,13,13.6,5,0,0,0,0,0
+2026,REG,WR,00-0036309,Darnell Mooney,NYG,SEA,14,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0036322,Justin Jefferson,MIN,GB,1,31.2,9,0,0,0,0,2
 2026,REG,WR,00-0036322,Justin Jefferson,MIN,CHI,2,8.5,6,0,0,0,0,0
 2026,REG,WR,00-0036322,Justin Jefferson,MIN,TB,3,5.2,2,0,0,0,0,0
@@ -1026,6 +1100,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036322,Justin Jefferson,MIN,SF,11,13.7,9,1,0,0,0,0
 2026,REG,WR,00-0036322,Justin Jefferson,MIN,ATL,12,15.4,13,0,0,0,0,0
 2026,REG,WR,00-0036322,Justin Jefferson,MIN,CAR,13,40.9,19,0,0,0,0,1
+2026,REG,WR,00-0036322,Justin Jefferson,MIN,NE,14,15.3,14,0,0,0,0,0
 2026,REG,WR,00-0036331,Devin Duvernay,ARI,LAC,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036331,Devin Duvernay,ARI,SEA,2,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036331,Devin Duvernay,ARI,SF,3,0.0,0,0,0,0,0,0
@@ -1039,6 +1114,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036331,Devin Duvernay,ARI,KC,11,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036331,Devin Duvernay,ARI,WAS,12,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036345,K.J. Osborn,TEN,WAS,13,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0036345,K.J. Osborn,TEN,DET,14,0.0,0,0,0,0,0,0
 2026,REG,QB,00-0036355,Justin Herbert,LAC,ARI,1,13.26,0,5,27,1,0,0
 2026,REG,QB,00-0036355,Justin Herbert,LAC,LV,2,7.88,0,3,27,1,0,0
 2026,REG,QB,00-0036355,Justin Herbert,LAC,BUF,3,12.74,0,4,34,1,0,0
@@ -1050,6 +1126,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0036355,Justin Herbert,LAC,BAL,10,16.26,0,7,18,0,1,0
 2026,REG,QB,00-0036355,Justin Herbert,LAC,NYJ,11,22.44,0,8,21,2,1,0
 2026,REG,QB,00-0036355,Justin Herbert,LAC,TB,13,4.96,0,3,28,0,0,0
+2026,REG,QB,00-0036355,Justin Herbert,LAC,LV,14,32.58,0,9,26,3,1,0
 2026,REG,WR,00-0036358,CeeDee Lamb,DAL,NYG,1,15.4,8,1,0,0,0,1
 2026,REG,WR,00-0036358,CeeDee Lamb,DAL,WAS,2,35.3,9,0,0,0,0,2
 2026,REG,WR,00-0036358,CeeDee Lamb,DAL,BAL,3,20.2,8,0,0,0,0,0
@@ -1065,6 +1142,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036358,CeeDee Lamb,DAL,SEA,13,20.9,9,0,0,0,0,1
 2026,REG,WR,00-0036387,Jalen Reagor,MIA,IND,10,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0036387,Jalen Reagor,MIA,DEN,13,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0036387,Jalen Reagor,MIA,CHI,14,1.6,2,0,0,0,0,0
 2026,REG,QB,00-0036389,Jalen Hurts,PHI,WAS,1,24.72,0,7,25,3,0,0
 2026,REG,QB,00-0036389,Jalen Hurts,PHI,TEN,2,16.16,0,5,37,2,0,0
 2026,REG,QB,00-0036389,Jalen Hurts,PHI,CHI,3,12.62,0,4,25,0,1,0
@@ -1081,6 +1159,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036407,Jerry Jeudy,CLE,HOU,10,9.4,4,0,0,0,0,0
 2026,REG,WR,00-0036407,Jerry Jeudy,CLE,LV,12,18.0,8,0,0,0,0,1
 2026,REG,WR,00-0036407,Jerry Jeudy,CLE,CIN,13,9.2,2,0,0,0,0,1
+2026,REG,WR,00-0036407,Jerry Jeudy,CLE,ATL,14,3.5,4,0,0,0,0,0
 2026,REG,WR,00-0036410,Tee Higgins,CIN,TB,1,8.9,6,0,0,0,0,0
 2026,REG,WR,00-0036410,Tee Higgins,CIN,HOU,2,14.5,10,0,0,0,0,0
 2026,REG,WR,00-0036410,Tee Higgins,CIN,PIT,3,21.0,7,0,0,0,0,1
@@ -1091,10 +1170,12 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036410,Tee Higgins,CIN,ATL,9,20.2,6,0,0,0,0,2
 2026,REG,WR,00-0036410,Tee Higgins,CIN,PIT,10,11.6,6,0,0,0,0,0
 2026,REG,WR,00-0036410,Tee Higgins,CIN,WAS,11,12.3,3,0,0,0,0,1
+2026,REG,WR,00-0036410,Tee Higgins,CIN,KC,14,7.6,6,0,0,0,0,0
 2026,REG,WR,00-0036415,Van Jefferson,WAS,PHI,8,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0036415,Van Jefferson,WAS,LA,9,16.8,7,0,0,0,0,1
 2026,REG,WR,00-0036415,Van Jefferson,WAS,CIN,11,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0036415,Van Jefferson,WAS,TEN,13,3.7,4,0,0,0,0,0
+2026,REG,WR,00-0036415,Van Jefferson,WAS,HOU,14,1.4,1,0,0,0,0,0
 2026,REG,TE,00-0036422,Adam Trautman,DEN,KC,1,3.0,3,0,0,0,0,0
 2026,REG,TE,00-0036422,Adam Trautman,DEN,SF,4,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0036422,Adam Trautman,DEN,ARI,7,0.0,1,0,0,0,0,0
@@ -1103,6 +1184,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0036422,Adam Trautman,DEN,LV,11,7.1,1,0,0,0,0,1
 2026,REG,TE,00-0036422,Adam Trautman,DEN,PIT,12,3.7,2,0,0,0,0,0
 2026,REG,TE,00-0036422,Adam Trautman,DEN,MIA,13,0.0,1,0,0,0,0,0
+2026,REG,TE,00-0036422,Adam Trautman,DEN,NYJ,14,5.9,3,0,0,0,0,0
 2026,REG,RB,00-0036425,DeeJay Dallas,MIN,GB,1,1.1,1,0,0,0,0,0
 2026,REG,RB,00-0036425,DeeJay Dallas,MIN,CHI,2,3.0,1,2,0,0,0,0
 2026,REG,RB,00-0036425,DeeJay Dallas,MIN,TB,3,0.2,0,1,0,0,0,0
@@ -1115,6 +1197,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0036425,DeeJay Dallas,MIN,SF,11,2.0,1,0,0,0,0,0
 2026,REG,RB,00-0036425,DeeJay Dallas,MIN,ATL,12,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0036425,DeeJay Dallas,MIN,CAR,13,1.9,1,0,0,0,0,0
+2026,REG,RB,00-0036425,DeeJay Dallas,MIN,NE,14,2.2,1,0,0,0,0,0
 2026,REG,TE,00-0036429,Charlie Woerner,ATL,CAR,2,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0036429,Charlie Woerner,ATL,NO,4,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0036429,Charlie Woerner,ATL,BAL,5,2.3,2,0,0,0,0,0
@@ -1124,6 +1207,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0036429,Charlie Woerner,ATL,KC,10,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0036429,Charlie Woerner,ATL,MIN,12,4.1,2,1,0,0,0,0
 2026,REG,TE,00-0036429,Charlie Woerner,ATL,DET,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0036429,Charlie Woerner,ATL,CLE,14,2.5,1,0,0,0,0,0
 2026,REG,QB,00-0036442,Joe Burrow,CIN,TB,1,14.16,0,5,35,1,0,0
 2026,REG,QB,00-0036442,Joe Burrow,CIN,HOU,2,16.18,0,1,31,2,0,0
 2026,REG,QB,00-0036442,Joe Burrow,CIN,PIT,3,22.58,0,2,37,3,0,0
@@ -1136,6 +1220,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0036442,Joe Burrow,CIN,WAS,11,19.9,0,2,40,2,0,0
 2026,REG,QB,00-0036442,Joe Burrow,CIN,NO,12,19.14,0,8,19,1,1,0
 2026,REG,QB,00-0036442,Joe Burrow,CIN,CLE,13,10.24,0,1,46,0,0,0
+2026,REG,QB,00-0036442,Joe Burrow,CIN,KC,14,14.68,0,6,31,0,1,0
 2026,REG,WR,00-0036463,Chris Blair,ATL,PIT,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036463,Chris Blair,ATL,CAR,2,1.6,3,0,0,0,0,0
 2026,REG,WR,00-0036463,Chris Blair,ATL,GB,3,2.0,0,0,0,0,0,0
@@ -1168,6 +1253,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036554,Nico Collins,HOU,IND,11,14.8,5,0,0,0,0,1
 2026,REG,WR,00-0036554,Nico Collins,HOU,BAL,12,16.2,8,0,0,0,0,0
 2026,REG,WR,00-0036554,Nico Collins,HOU,PIT,13,4.5,7,0,0,0,0,0
+2026,REG,WR,00-0036554,Nico Collins,HOU,WAS,14,15.3,9,0,0,0,0,0
 2026,REG,RB,00-0036555,Chuba Hubbard,CAR,CHI,1,23.7,3,10,0,0,1,1
 2026,REG,RB,00-0036555,Chuba Hubbard,CAR,ATL,2,14.4,2,12,0,0,0,1
 2026,REG,RB,00-0036555,Chuba Hubbard,CAR,CLE,3,15.0,4,19,0,0,0,0
@@ -1180,6 +1266,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0036555,Chuba Hubbard,CAR,BAL,11,26.0,0,27,0,0,2,0
 2026,REG,RB,00-0036555,Chuba Hubbard,CAR,TB,12,44.0,5,25,0,0,3,0
 2026,REG,RB,00-0036555,Chuba Hubbard,CAR,MIN,13,13.2,6,11,0,0,0,0
+2026,REG,RB,00-0036555,Chuba Hubbard,CAR,NO,14,39.5,2,31,0,0,3,0
 2026,REG,TE,00-0036556,Brevin Jordan,HOU,DAL,4,2.3,1,0,0,0,0,0
 2026,REG,TE,00-0036556,Brevin Jordan,HOU,TEN,5,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0036556,Brevin Jordan,HOU,JAX,6,0.9,1,0,0,0,0,0
@@ -1208,6 +1295,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036613,Jaylen Waddle,DEN,LV,11,9.1,6,0,0,0,0,0
 2026,REG,WR,00-0036613,Jaylen Waddle,DEN,PIT,12,10.3,8,0,0,0,0,0
 2026,REG,WR,00-0036613,Jaylen Waddle,DEN,MIA,13,10.6,5,2,0,0,0,0
+2026,REG,WR,00-0036613,Jaylen Waddle,DEN,NYJ,14,9.7,4,0,0,0,0,0
 2026,REG,WR,00-0036626,Dyami Brown,WAS,PHI,1,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0036626,Dyami Brown,WAS,DAL,2,4.1,6,0,1,0,0,0
 2026,REG,WR,00-0036626,Dyami Brown,WAS,SEA,3,0.0,1,0,0,0,0,0
@@ -1224,6 +1312,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0036628,John Bates,WAS,NYG,10,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0036628,John Bates,WAS,CIN,11,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0036628,John Bates,WAS,TEN,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0036628,John Bates,WAS,HOU,14,7.5,1,0,0,0,0,1
 2026,REG,WR,00-0036630,Tylan Wallace,CLE,CAR,3,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036630,Tylan Wallace,CLE,BAL,6,2.2,1,0,0,0,0,0
 2026,REG,WR,00-0036630,Tylan Wallace,CLE,PIT,8,1.3,1,0,0,0,0,0
@@ -1231,6 +1320,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036630,Tylan Wallace,CLE,HOU,10,2.9,2,0,0,0,0,0
 2026,REG,WR,00-0036630,Tylan Wallace,CLE,LV,12,7.2,6,0,0,0,0,0
 2026,REG,WR,00-0036630,Tylan Wallace,CLE,CIN,13,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0036630,Tylan Wallace,CLE,ATL,14,1.5,1,0,0,0,0,0
 2026,REG,TE,00-0036637,Noah Gray,KC,DEN,1,1.5,1,0,0,0,0,0
 2026,REG,TE,00-0036637,Noah Gray,KC,IND,2,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0036637,Noah Gray,KC,MIA,3,6.9,3,0,0,0,0,0
@@ -1243,6 +1333,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0036637,Noah Gray,KC,ARI,11,5.1,5,0,0,0,0,0
 2026,REG,TE,00-0036637,Noah Gray,KC,BUF,12,5.3,3,0,0,0,0,0
 2026,REG,TE,00-0036637,Noah Gray,KC,LA,13,4.1,3,0,0,0,0,0
+2026,REG,TE,00-0036637,Noah Gray,KC,CIN,14,5.4,2,0,0,0,0,0
 2026,REG,WR,00-0036646,Simi Fehoko,ARI,LAC,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036646,Simi Fehoko,ARI,SF,3,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036646,Simi Fehoko,ARI,NYG,4,0.0,0,0,0,0,0,0
@@ -1254,6 +1345,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036646,Simi Fehoko,ARI,KC,11,7.9,5,3,0,0,0,1
 2026,REG,WR,00-0036646,Simi Fehoko,ARI,WAS,12,8.9,7,0,0,0,0,0
 2026,REG,WR,00-0036646,Simi Fehoko,ARI,PHI,13,1.6,1,0,0,0,0,0
+2026,REG,TE,00-0036741,Jack Stoll,LA,SF,14,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0036754,Brock Wright,DET,NO,1,1.5,1,0,0,0,0,0
 2026,REG,TE,00-0036754,Brock Wright,DET,BUF,2,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0036754,Brock Wright,DET,NYJ,3,2.7,2,0,0,0,0,0
@@ -1273,13 +1365,16 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0036825,Feleipe Franks,CAR,PHI,6,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0036825,Feleipe Franks,CAR,NO,10,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0036825,Feleipe Franks,CAR,BAL,11,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0036825,Feleipe Franks,CAR,NO,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036841,Austin Trammell,JAX,TEN,12,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0036841,Austin Trammell,JAX,PIT,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0036842,Kene Nwangwu,NYJ,CHI,4,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0036842,Kene Nwangwu,NYJ,CLE,5,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0036842,Kene Nwangwu,NYJ,NE,6,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0036842,Kene Nwangwu,NYJ,KC,9,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0036842,Kene Nwangwu,NYJ,BUF,10,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0036842,Kene Nwangwu,NYJ,LAC,11,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0036842,Kene Nwangwu,NYJ,DEN,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0036849,Tutu Atwell,LA,NYG,2,2.9,2,0,0,0,0,0
 2026,REG,WR,00-0036849,Tutu Atwell,LA,PHI,4,1.8,1,0,0,0,0,0
 2026,REG,WR,00-0036849,Tutu Atwell,LA,BUF,5,1.4,1,0,0,0,0,0
@@ -1287,6 +1382,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036849,Tutu Atwell,LA,WAS,9,3.6,5,0,0,0,0,0
 2026,REG,WR,00-0036849,Tutu Atwell,LA,ARI,10,4.1,2,0,0,0,0,0
 2026,REG,WR,00-0036849,Tutu Atwell,LA,KC,13,2.1,1,0,0,0,0,0
+2026,REG,WR,00-0036849,Tutu Atwell,LA,SF,14,7.8,5,0,0,0,0,0
 2026,REG,WR,00-0036862,Ben Skowronek,PIT,NE,2,1.2,1,0,0,0,0,0
 2026,REG,WR,00-0036862,Ben Skowronek,PIT,CIN,3,9.3,1,0,0,0,0,1
 2026,REG,WR,00-0036862,Ben Skowronek,PIT,CLE,4,1.7,2,0,0,0,0,0
@@ -1304,7 +1400,9 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0036875,Rhamondre Stevenson,NE,DET,10,1.5,1,6,0,0,0,0
 2026,REG,RB,00-0036875,Rhamondre Stevenson,NE,LAC,12,42.0,5,18,0,0,3,1
 2026,REG,RB,00-0036875,Rhamondre Stevenson,NE,BUF,13,15.6,5,17,0,0,0,0
+2026,REG,RB,00-0036875,Rhamondre Stevenson,NE,MIN,14,7.5,5,13,0,0,0,0
 2026,REG,TE,00-0036876,Kylen Granson,TEN,HOU,5,0.0,1,0,0,0,0,0
+2026,REG,TE,00-0036876,Kylen Granson,TEN,DET,14,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0036887,Luke Farrell,SF,LA,1,3.9,2,0,0,0,0,0
 2026,REG,TE,00-0036887,Luke Farrell,SF,MIA,2,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0036887,Luke Farrell,SF,ARI,3,0.0,1,0,0,0,0,0
@@ -1333,6 +1431,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0036894,Pat Freiermuth,PIT,PHI,11,9.0,5,1,0,0,0,0
 2026,REG,TE,00-0036894,Pat Freiermuth,PIT,DEN,12,1.1,1,0,0,0,0,0
 2026,REG,TE,00-0036894,Pat Freiermuth,PIT,HOU,13,12.8,6,0,0,0,0,1
+2026,REG,TE,00-0036894,Pat Freiermuth,PIT,JAX,14,9.2,4,0,0,0,0,0
 2026,REG,QB,00-0036898,Davis Mills,HOU,LAC,9,0.08,0,2,2,0,0,0
 2026,REG,WR,00-0036900,Ja'Marr Chase,CIN,TB,1,3.2,4,0,0,0,0,0
 2026,REG,WR,00-0036900,Ja'Marr Chase,CIN,HOU,2,26.5,9,0,0,0,0,2
@@ -1346,11 +1445,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036900,Ja'Marr Chase,CIN,WAS,11,8.1,9,0,0,0,0,0
 2026,REG,WR,00-0036900,Ja'Marr Chase,CIN,NO,12,2.5,5,0,0,0,0,0
 2026,REG,WR,00-0036900,Ja'Marr Chase,CIN,CLE,13,29.2,23,0,0,0,0,0
+2026,REG,WR,00-0036900,Ja'Marr Chase,CIN,KC,14,15.0,8,0,0,0,0,0
 2026,REG,RB,00-0036906,Khalil Herbert,ATL,SF,7,3.8,1,2,0,0,0,0
 2026,REG,RB,00-0036906,Khalil Herbert,ATL,TB,8,2.5,1,4,0,0,0,0
 2026,REG,RB,00-0036906,Khalil Herbert,ATL,CIN,9,2.9,3,1,0,0,0,0
 2026,REG,RB,00-0036906,Khalil Herbert,ATL,KC,10,2.7,3,0,0,0,0,0
 2026,REG,RB,00-0036906,Khalil Herbert,ATL,DET,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0036906,Khalil Herbert,ATL,CLE,14,5.9,4,0,0,0,0,0
 2026,REG,WR,00-0036912,DeVonta Smith,PHI,WAS,1,8.3,6,0,0,0,0,0
 2026,REG,WR,00-0036912,DeVonta Smith,PHI,TEN,2,27.7,13,0,0,0,0,1
 2026,REG,WR,00-0036912,DeVonta Smith,PHI,CHI,3,12.5,8,0,0,0,0,0
@@ -1358,6 +1459,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036912,DeVonta Smith,PHI,PIT,11,9.1,12,0,0,0,0,0
 2026,REG,WR,00-0036912,DeVonta Smith,PHI,DAL,12,43.0,14,0,0,0,0,2
 2026,REG,WR,00-0036912,DeVonta Smith,PHI,ARI,13,16.0,8,0,0,0,0,1
+2026,REG,WR,00-0036912,DeVonta Smith,PHI,IND,14,0.0,4,0,0,0,0,0
 2026,REG,RB,00-0036919,Kenny Gainwell,TB,CIN,1,2.8,1,5,0,0,0,0
 2026,REG,RB,00-0036919,Kenny Gainwell,TB,CLE,2,4.5,4,2,0,0,0,0
 2026,REG,RB,00-0036919,Kenny Gainwell,TB,MIN,3,3.0,5,3,0,0,0,0
@@ -1386,6 +1488,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0036963,Amon-Ra St. Brown,DET,TB,11,14.7,6,0,0,0,0,1
 2026,REG,WR,00-0036963,Amon-Ra St. Brown,DET,CHI,12,21.6,10,0,0,0,0,0
 2026,REG,WR,00-0036963,Amon-Ra St. Brown,DET,ATL,13,12.1,9,0,0,0,0,0
+2026,REG,WR,00-0036963,Amon-Ra St. Brown,DET,TEN,14,25.2,13,0,0,0,0,1
 2026,REG,TE,00-0036970,Kyle Pitts,ATL,PIT,1,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0036970,Kyle Pitts,ATL,CAR,2,2.5,3,0,0,0,0,0
 2026,REG,TE,00-0036970,Kyle Pitts,ATL,GB,3,1.5,2,0,0,0,0,0
@@ -1398,6 +1501,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0036970,Kyle Pitts,ATL,KC,10,7.0,5,0,0,0,0,0
 2026,REG,TE,00-0036970,Kyle Pitts,ATL,MIN,12,4.9,5,0,0,0,0,0
 2026,REG,TE,00-0036970,Kyle Pitts,ATL,DET,13,7.4,6,0,0,0,0,0
+2026,REG,TE,00-0036970,Kyle Pitts,ATL,CLE,14,6.8,7,0,0,0,0,0
 2026,REG,QB,00-0036971,Trevor Lawrence,JAX,CLE,1,26.1,0,2,23,4,0,0
 2026,REG,QB,00-0036971,Trevor Lawrence,JAX,DEN,2,6.16,0,2,29,0,0,0
 2026,REG,QB,00-0036971,Trevor Lawrence,JAX,NE,3,19.78,0,4,29,3,0,0
@@ -1410,6 +1514,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0036971,Trevor Lawrence,JAX,NYG,11,12.74,0,3,47,1,0,0
 2026,REG,QB,00-0036971,Trevor Lawrence,JAX,TEN,12,16.42,0,2,31,0,1,0
 2026,REG,QB,00-0036971,Trevor Lawrence,JAX,CHI,13,10.56,0,5,38,0,1,0
+2026,REG,QB,00-0036971,Trevor Lawrence,JAX,PIT,14,7.2,0,7,28,1,0,0
 2026,REG,QB,00-0036972,Mac Jones,SF,MIA,2,-0.2,0,2,0,0,0,0
 2026,REG,QB,00-0036972,Mac Jones,SF,LV,9,-0.3,0,3,0,0,0,0
 2026,REG,QB,00-0036972,Mac Jones,SF,MIN,11,0.1,0,3,1,0,0,0
@@ -1421,10 +1526,12 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0036973,Travis Etienne,NO,CHI,11,7.6,1,14,0,0,0,0
 2026,REG,RB,00-0036973,Travis Etienne,NO,CIN,12,11.9,5,15,0,0,0,0
 2026,REG,RB,00-0036973,Travis Etienne,NO,GB,13,13.4,1,17,0,0,0,0
+2026,REG,RB,00-0036973,Travis Etienne,NO,CAR,14,14.9,3,10,0,0,1,0
 2026,REG,WR,00-0036980,Elijah Moore,PHI,CAR,6,1.4,2,0,0,0,0,0
 2026,REG,WR,00-0036980,Elijah Moore,PHI,DAL,7,3.6,2,0,0,0,0,0
 2026,REG,WR,00-0036980,Elijah Moore,PHI,NYG,9,0.7,2,0,0,0,0,0
 2026,REG,WR,00-0036980,Elijah Moore,PHI,DAL,12,8.7,5,0,0,0,0,0
+2026,REG,WR,00-0036980,Elijah Moore,PHI,IND,14,-0.4,0,1,0,0,0,0
 2026,REG,WR,00-0036988,Josh Palmer,BUF,HOU,1,10.4,2,0,0,0,0,1
 2026,REG,WR,00-0036988,Josh Palmer,BUF,DET,2,11.3,3,0,0,0,0,1
 2026,REG,WR,00-0036988,Josh Palmer,BUF,NE,4,1.3,4,0,0,0,0,0
@@ -1463,6 +1570,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0037005,Tommy Tremble,CAR,BAL,11,2.8,1,0,0,0,0,0
 2026,REG,TE,00-0037005,Tommy Tremble,CAR,TB,12,1.5,2,0,0,0,0,0
 2026,REG,TE,00-0037005,Tommy Tremble,CAR,MIN,13,8.0,5,0,0,0,0,0
+2026,REG,TE,00-0037005,Tommy Tremble,CAR,NO,14,25.7,7,0,0,0,0,2
 2026,REG,QB,00-0037077,Sam Howell,DAL,SEA,13,0.8,0,0,3,0,0,0
 2026,REG,RB,00-0037085,Tyler Badie,DEN,JAX,2,4.9,3,1,0,0,0,0
 2026,REG,RB,00-0037085,Tyler Badie,DEN,LA,3,2.4,1,1,0,0,0,0
@@ -1471,8 +1579,10 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0037085,Tyler Badie,DEN,SEA,6,0.6,0,1,0,0,0,0
 2026,REG,RB,00-0037085,Tyler Badie,DEN,PIT,12,1.1,0,1,0,0,0,0
 2026,REG,RB,00-0037085,Tyler Badie,DEN,MIA,13,2.4,0,8,0,0,0,0
+2026,REG,RB,00-0037085,Tyler Badie,DEN,NYJ,14,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0037086,Grant Calcaterra,PHI,NYG,9,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0037086,Grant Calcaterra,PHI,ARI,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0037086,Grant Calcaterra,PHI,IND,14,1.6,1,0,0,0,0,0
 2026,REG,WR,00-0037091,Bo Melton,GB,MIN,1,2.0,1,0,0,0,0,0
 2026,REG,WR,00-0037091,Bo Melton,GB,NYJ,2,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0037091,Bo Melton,GB,ATL,3,0.0,1,0,0,0,0,0
@@ -1485,6 +1595,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037091,Bo Melton,GB,MIN,10,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037091,Bo Melton,GB,LA,12,4.3,3,1,0,0,0,0
 2026,REG,WR,00-0037091,Bo Melton,GB,NO,13,8.5,3,0,0,0,0,1
+2026,REG,WR,00-0037091,Bo Melton,GB,BUF,14,2.5,0,1,0,0,0,0
 2026,REG,WR,00-0037093,Dareke Young,LV,MIA,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037093,Dareke Young,LV,LAC,2,3.7,1,0,0,0,0,0
 2026,REG,WR,00-0037093,Dareke Young,LV,NO,3,0.0,0,0,0,0,0,0
@@ -1494,6 +1605,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037093,Dareke Young,LV,SF,9,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037093,Dareke Young,LV,SEA,10,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037093,Dareke Young,LV,CLE,12,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0037093,Dareke Young,LV,LAC,14,0.0,1,0,0,0,0,0
 2026,REG,RB,00-0037120,Tyler Goodson,DAL,BAL,3,2.7,1,6,0,0,0,0
 2026,REG,RB,00-0037120,Tyler Goodson,DAL,HOU,4,1.2,1,3,0,0,0,0
 2026,REG,RB,00-0037120,Tyler Goodson,DAL,GB,6,1.9,3,2,0,0,0,0
@@ -1510,11 +1622,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037132,Britain Covey,PHI,PIT,11,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037132,Britain Covey,PHI,DAL,12,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037132,Britain Covey,PHI,ARI,13,1.3,1,0,0,0,0,0
+2026,REG,WR,00-0037132,Britain Covey,PHI,IND,14,3.2,2,0,0,0,0,0
 2026,REG,WR,00-0037156,Irvin Charles,SEA,DEN,6,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037156,Irvin Charles,SEA,KC,7,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037156,Irvin Charles,SEA,CHI,8,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037156,Irvin Charles,SEA,LV,10,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037156,Irvin Charles,SEA,SF,12,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0037156,Irvin Charles,SEA,NYG,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0037157,Bam Knight,ARI,SEA,2,2.4,0,2,0,0,0,0
 2026,REG,RB,00-0037157,Bam Knight,ARI,DET,5,0.8,0,1,0,0,0,0
 2026,REG,RB,00-0037157,Bam Knight,ARI,LA,6,11.8,2,15,0,0,0,0
@@ -1523,6 +1637,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0037157,Bam Knight,ARI,LA,10,1.9,2,5,0,0,0,0
 2026,REG,RB,00-0037157,Bam Knight,ARI,KC,11,5.5,1,7,0,0,0,0
 2026,REG,RB,00-0037157,Bam Knight,ARI,WAS,12,5.4,0,8,0,0,0,0
+2026,REG,RB,00-0037197,Isiah Pacheco,DET,TEN,14,8.7,1,15,0,0,0,0
 2026,REG,RB,00-0037228,Jaylen Warren,PIT,ATL,1,10.3,6,10,0,0,0,0
 2026,REG,RB,00-0037228,Jaylen Warren,PIT,NE,2,9.7,4,11,0,0,0,0
 2026,REG,RB,00-0037228,Jaylen Warren,PIT,CIN,3,20.6,4,17,0,0,0,0
@@ -1535,6 +1650,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0037228,Jaylen Warren,PIT,PHI,11,4.9,3,9,0,0,0,0
 2026,REG,RB,00-0037228,Jaylen Warren,PIT,DEN,12,5.6,2,20,0,0,0,0
 2026,REG,RB,00-0037228,Jaylen Warren,PIT,HOU,13,11.7,3,18,0,0,0,0
+2026,REG,RB,00-0037228,Jaylen Warren,PIT,JAX,14,9.4,5,13,0,0,0,0
 2026,REG,WR,00-0037231,Kevin Austin Jr.,NO,BAL,2,1.7,1,0,0,0,0,0
 2026,REG,WR,00-0037238,Drake London,ATL,PIT,1,5.5,4,1,0,0,0,0
 2026,REG,WR,00-0037238,Drake London,ATL,CAR,2,8.9,5,1,0,0,0,0
@@ -1548,6 +1664,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037238,Drake London,ATL,KC,10,16.9,12,0,0,0,0,0
 2026,REG,WR,00-0037238,Drake London,ATL,MIN,12,16.8,10,0,0,0,0,0
 2026,REG,WR,00-0037238,Drake London,ATL,DET,13,22.8,11,0,0,0,0,1
+2026,REG,WR,00-0037238,Drake London,ATL,CLE,14,26.6,12,0,0,0,0,1
 2026,REG,WR,00-0037239,Chris Olave,NO,DET,1,28.2,13,0,0,0,0,0
 2026,REG,WR,00-0037239,Chris Olave,NO,BAL,2,22.6,10,0,0,0,0,1
 2026,REG,WR,00-0037239,Chris Olave,NO,LV,3,19.7,13,0,0,0,0,0
@@ -1560,6 +1677,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037239,Chris Olave,NO,CHI,11,19.2,15,0,0,0,0,0
 2026,REG,WR,00-0037239,Chris Olave,NO,CIN,12,19.9,11,0,0,0,0,0
 2026,REG,WR,00-0037239,Chris Olave,NO,GB,13,1.9,7,0,0,0,0,0
+2026,REG,WR,00-0037239,Chris Olave,NO,CAR,14,27.6,11,0,0,0,0,1
 2026,REG,WR,00-0037240,Jameson Williams,DET,NO,1,8.5,9,0,0,0,0,0
 2026,REG,WR,00-0037240,Jameson Williams,DET,BUF,2,5.3,4,0,0,0,0,0
 2026,REG,WR,00-0037240,Jameson Williams,DET,NYJ,3,8.9,4,0,0,0,0,0
@@ -1572,6 +1690,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037240,Jameson Williams,DET,TB,11,19.3,4,0,0,0,0,1
 2026,REG,WR,00-0037240,Jameson Williams,DET,CHI,12,14.0,9,1,0,0,0,0
 2026,REG,WR,00-0037240,Jameson Williams,DET,ATL,13,3.4,2,1,0,0,0,0
+2026,REG,WR,00-0037240,Jameson Williams,DET,TEN,14,31.5,10,1,0,0,1,1
 2026,REG,WR,00-0037247,George Pickens,DAL,NYG,1,5.8,6,0,0,0,0,0
 2026,REG,WR,00-0037247,George Pickens,DAL,WAS,2,10.0,8,0,0,0,0,0
 2026,REG,WR,00-0037247,George Pickens,DAL,BAL,3,15.2,11,0,0,0,0,0
@@ -1596,6 +1715,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0037248,James Cook,BUF,MIA,11,17.2,2,22,0,0,1,0
 2026,REG,RB,00-0037248,James Cook,BUF,KC,12,19.5,1,32,0,0,1,0
 2026,REG,RB,00-0037248,James Cook,BUF,NE,13,14.3,2,15,0,0,1,0
+2026,REG,RB,00-0037248,James Cook,BUF,GB,14,26.7,3,14,0,0,1,1
 2026,REG,TE,00-0037252,Greg Dulcich,MIA,LV,1,3.8,2,0,0,0,0,0
 2026,REG,TE,00-0037252,Greg Dulcich,MIA,SF,2,3.7,3,0,0,0,0,0
 2026,REG,TE,00-0037252,Greg Dulcich,MIA,KC,3,10.5,7,0,0,0,0,0
@@ -1607,6 +1727,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0037252,Greg Dulcich,MIA,BUF,11,3.2,7,0,0,0,0,0
 2026,REG,TE,00-0037252,Greg Dulcich,MIA,NYJ,12,17.8,8,0,0,0,0,1
 2026,REG,TE,00-0037252,Greg Dulcich,MIA,DEN,13,4.0,2,0,0,0,0,0
+2026,REG,TE,00-0037252,Greg Dulcich,MIA,CHI,14,7.4,5,0,0,0,0,0
 2026,REG,RB,00-0037256,Rachaad White,WAS,PHI,1,4.7,2,7,0,0,0,0
 2026,REG,RB,00-0037256,Rachaad White,WAS,DAL,2,14.3,6,7,0,0,0,0
 2026,REG,RB,00-0037256,Rachaad White,WAS,SEA,3,11.1,1,8,0,0,0,1
@@ -1618,6 +1739,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0037256,Rachaad White,WAS,CIN,11,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0037256,Rachaad White,WAS,ARI,12,2.6,2,4,0,0,0,0
 2026,REG,RB,00-0037256,Rachaad White,WAS,TEN,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0037256,Rachaad White,WAS,HOU,14,3.5,1,5,0,0,0,0
 2026,REG,RB,00-0037258,Dameon Pierce,PHI,JAX,5,3.2,5,11,0,0,0,0
 2026,REG,RB,00-0037258,Dameon Pierce,PHI,CAR,6,15.0,5,12,0,0,1,0
 2026,REG,RB,00-0037258,Dameon Pierce,PHI,DAL,7,11.8,1,14,0,0,1,0
@@ -1633,6 +1755,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037261,Khalil Shakir,BUF,MIA,11,15.3,9,2,0,0,0,0
 2026,REG,WR,00-0037261,Khalil Shakir,BUF,KC,12,6.3,6,0,0,0,0,0
 2026,REG,WR,00-0037261,Khalil Shakir,BUF,NE,13,20.0,7,0,0,0,0,1
+2026,REG,WR,00-0037261,Khalil Shakir,BUF,GB,14,21.3,9,1,0,0,0,1
 2026,REG,RB,00-0037263,Tyler Allgeier,ARI,LAC,1,9.0,2,17,0,0,0,0
 2026,REG,RB,00-0037263,Tyler Allgeier,ARI,SEA,2,3.9,2,5,0,0,0,0
 2026,REG,RB,00-0037263,Tyler Allgeier,ARI,SF,3,4.9,4,2,0,0,0,0
@@ -1660,6 +1783,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037291,Jalen Nailor,LV,SF,9,2.9,4,0,0,0,0,0
 2026,REG,WR,00-0037291,Jalen Nailor,LV,SEA,10,0.9,4,0,0,0,0,0
 2026,REG,WR,00-0037291,Jalen Nailor,LV,DEN,11,2.6,5,0,0,0,0,0
+2026,REG,WR,00-0037291,Jalen Nailor,LV,LAC,14,1.7,4,0,0,0,0,0
 2026,REG,TE,00-0037292,Andrew Ogletree,IND,BAL,1,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0037292,Andrew Ogletree,IND,KC,2,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0037292,Andrew Ogletree,IND,WAS,4,0.0,0,0,0,0,0,0
@@ -1669,6 +1793,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0037292,Andrew Ogletree,IND,MIA,10,1.5,2,0,0,0,0,0
 2026,REG,TE,00-0037292,Andrew Ogletree,IND,HOU,11,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0037292,Andrew Ogletree,IND,NYG,12,0.0,1,0,0,0,0,0
+2026,REG,TE,00-0037292,Andrew Ogletree,IND,PHI,14,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0037311,Ko Kieft,TB,MIN,3,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0037311,Ko Kieft,TB,PIT,6,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0037311,Ko Kieft,TB,CAR,7,0.0,0,0,0,0,0,0
@@ -1685,11 +1810,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0037340,Zaire Mitchell-Paden,CLE,HOU,10,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0037340,Zaire Mitchell-Paden,CLE,LV,12,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0037340,Zaire Mitchell-Paden,CLE,CIN,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0037340,Zaire Mitchell-Paden,CLE,ATL,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037380,Kaden Davis,CHI,CAR,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037382,Brandon Johnson,PIT,CLE,8,1.9,1,0,0,0,0,0
 2026,REG,RB,00-0037410,Jashaun Corbin,DAL,TEN,11,4.7,1,5,0,0,0,0
 2026,REG,RB,00-0037410,Jashaun Corbin,DAL,PHI,12,2.1,0,5,0,0,0,0
 2026,REG,WR,00-0037487,Deven Thompkins,LV,NE,5,1.8,1,0,0,0,0,0
+2026,REG,WR,00-0037487,Deven Thompkins,LV,LAC,14,4.3,2,0,0,0,0,0
 2026,REG,WR,00-0037524,Tay Martin,DET,NO,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037524,Tay Martin,DET,BUF,2,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037524,Tay Martin,DET,CAR,4,0.0,0,0,0,0,0,0
@@ -1699,6 +1826,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037524,Tay Martin,DET,NE,10,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037524,Tay Martin,DET,CHI,12,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037524,Tay Martin,DET,ATL,13,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0037524,Tay Martin,DET,TEN,14,2.0,1,0,0,0,0,0
 2026,REG,RB,00-0037525,Jordan Mason,MIN,GB,1,11.9,0,15,0,0,1,0
 2026,REG,RB,00-0037525,Jordan Mason,MIN,IND,7,6.8,2,15,0,0,0,0
 2026,REG,RB,00-0037525,Jordan Mason,MIN,DET,8,2.0,0,8,0,0,0,0
@@ -1707,6 +1835,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0037525,Jordan Mason,MIN,SF,11,4.7,1,11,0,0,0,0
 2026,REG,RB,00-0037525,Jordan Mason,MIN,ATL,12,13.5,1,12,0,0,1,0
 2026,REG,RB,00-0037525,Jordan Mason,MIN,CAR,13,11.5,2,14,0,0,1,0
+2026,REG,RB,00-0037525,Jordan Mason,MIN,NE,14,11.0,1,12,0,0,1,0
 2026,REG,WR,00-0037545,Rashid Shaheed,SEA,NE,1,1.4,3,0,0,0,0,0
 2026,REG,WR,00-0037545,Rashid Shaheed,SEA,ARI,2,6.9,6,1,0,0,0,0
 2026,REG,WR,00-0037545,Rashid Shaheed,SEA,WAS,3,3.4,3,0,0,0,0,0
@@ -1717,10 +1846,12 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037545,Rashid Shaheed,SEA,LV,10,1.8,2,0,0,0,0,0
 2026,REG,WR,00-0037545,Rashid Shaheed,SEA,SF,12,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0037545,Rashid Shaheed,SEA,DAL,13,4.2,3,0,0,0,0,0
+2026,REG,WR,00-0037545,Rashid Shaheed,SEA,NYG,14,3.7,2,0,0,0,0,0
 2026,REG,RB,00-0037557,Ronnie Rivers,LA,SF,1,3.4,1,5,0,0,0,0
 2026,REG,RB,00-0037557,Ronnie Rivers,LA,WAS,9,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0037557,Ronnie Rivers,LA,ARI,10,8.1,0,15,0,0,0,0
 2026,REG,RB,00-0037557,Ronnie Rivers,LA,GB,12,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0037557,Ronnie Rivers,LA,SF,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0037594,Julius Chestnut,TEN,PHI,2,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0037594,Julius Chestnut,TEN,NYG,3,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0037594,Julius Chestnut,TEN,BAL,4,0.0,0,0,0,0,0,0
@@ -1730,6 +1861,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0037594,Julius Chestnut,TEN,DAL,11,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0037594,Julius Chestnut,TEN,JAX,12,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0037594,Julius Chestnut,TEN,WAS,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0037594,Julius Chestnut,TEN,DET,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037614,John Metchie III,CAR,ATL,2,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0037614,John Metchie III,CAR,CLE,3,9.9,5,0,0,0,0,1
 2026,REG,WR,00-0037614,John Metchie III,CAR,DET,4,6.7,5,0,0,0,0,0
@@ -1750,6 +1882,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037666,Jalen Tolbert,MIA,BUF,11,2.7,1,0,0,0,0,0
 2026,REG,WR,00-0037666,Jalen Tolbert,MIA,NYJ,12,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0037666,Jalen Tolbert,MIA,DEN,13,2.2,2,0,0,0,0,0
+2026,REG,WR,00-0037666,Jalen Tolbert,MIA,CHI,14,9.6,6,0,0,0,0,0
 2026,REG,WR,00-0037740,Garrett Wilson,NYJ,TEN,1,13.9,7,0,0,0,0,0
 2026,REG,WR,00-0037740,Garrett Wilson,NYJ,GB,2,16.7,7,0,0,0,0,1
 2026,REG,WR,00-0037740,Garrett Wilson,NYJ,DET,3,26.7,13,0,0,0,0,1
@@ -1761,6 +1894,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037740,Garrett Wilson,NYJ,BUF,10,15.6,14,0,0,0,0,0
 2026,REG,WR,00-0037740,Garrett Wilson,NYJ,LAC,11,6.9,5,0,0,0,0,0
 2026,REG,WR,00-0037740,Garrett Wilson,NYJ,MIA,12,11.4,5,0,0,0,0,0
+2026,REG,WR,00-0037740,Garrett Wilson,NYJ,DEN,14,9.6,8,0,0,0,0,0
 2026,REG,WR,00-0037741,Jahan Dotson,ATL,PIT,1,2.9,3,0,0,0,0,0
 2026,REG,WR,00-0037741,Jahan Dotson,ATL,CAR,2,3.1,4,0,0,0,0,0
 2026,REG,WR,00-0037741,Jahan Dotson,ATL,GB,3,2.1,3,0,0,0,0,0
@@ -1771,6 +1905,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037741,Jahan Dotson,ATL,TB,8,11.5,5,0,0,0,0,0
 2026,REG,WR,00-0037741,Jahan Dotson,ATL,CIN,9,3.6,2,0,0,0,0,0
 2026,REG,WR,00-0037741,Jahan Dotson,ATL,KC,10,9.3,6,0,0,0,0,0
+2026,REG,WR,00-0037741,Jahan Dotson,ATL,CLE,14,1.7,4,0,0,0,0,0
 2026,REG,WR,00-0037742,Treylon Burks,WAS,DAL,2,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0037742,Treylon Burks,WAS,SEA,3,9.3,2,0,0,0,0,1
 2026,REG,WR,00-0037742,Treylon Burks,WAS,IND,4,11.7,3,0,0,0,0,1
@@ -1781,6 +1916,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037742,Treylon Burks,WAS,CIN,11,5.0,3,0,0,0,0,0
 2026,REG,WR,00-0037742,Treylon Burks,WAS,ARI,12,2.8,2,0,0,0,0,0
 2026,REG,WR,00-0037742,Treylon Burks,WAS,TEN,13,9.6,3,0,0,0,0,0
+2026,REG,WR,00-0037742,Treylon Burks,WAS,HOU,14,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0037744,Trey McBride,ARI,LAC,1,24.5,13,0,0,0,0,1
 2026,REG,TE,00-0037744,Trey McBride,ARI,SEA,2,18.1,10,0,0,0,0,1
 2026,REG,TE,00-0037744,Trey McBride,ARI,SF,3,16.5,11,0,0,0,0,0
@@ -1798,6 +1934,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0037745,Velus Jones Jr.,SEA,DEN,6,2.9,1,4,0,0,0,0
 2026,REG,RB,00-0037745,Velus Jones Jr.,SEA,KC,7,0.8,0,5,0,0,0,0
 2026,REG,RB,00-0037745,Velus Jones Jr.,SEA,DAL,13,1.8,1,0,0,0,0,0
+2026,REG,RB,00-0037745,Velus Jones Jr.,SEA,NYG,14,-0.1,0,2,0,0,0,0
 2026,REG,RB,00-0037746,Brian Robinson,ATL,PIT,1,3.1,0,9,0,0,0,0
 2026,REG,RB,00-0037746,Brian Robinson,ATL,CAR,2,8.7,2,11,0,0,0,0
 2026,REG,RB,00-0037746,Brian Robinson,ATL,GB,3,11.0,0,10,0,0,1,0
@@ -1824,6 +1961,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0037805,Jeremy Ruckert,NYJ,DET,3,14.9,5,0,0,0,0,1
 2026,REG,TE,00-0037805,Jeremy Ruckert,NYJ,MIA,7,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0037805,Jeremy Ruckert,NYJ,BUF,10,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0037805,Jeremy Ruckert,NYJ,DEN,14,1.1,2,0,0,0,0,0
 2026,REG,TE,00-0037809,Chig Okonkwo,WAS,PHI,1,3.6,3,0,0,0,0,0
 2026,REG,TE,00-0037809,Chig Okonkwo,WAS,IND,4,2.5,4,0,0,0,0,0
 2026,REG,TE,00-0037809,Chig Okonkwo,WAS,NYG,5,10.0,6,0,0,0,0,0
@@ -1834,6 +1972,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0037809,Chig Okonkwo,WAS,CIN,11,10.6,5,0,0,0,0,0
 2026,REG,TE,00-0037809,Chig Okonkwo,WAS,ARI,12,6.8,7,0,0,0,0,0
 2026,REG,TE,00-0037809,Chig Okonkwo,WAS,TEN,13,3.2,6,0,0,0,0,0
+2026,REG,TE,00-0037809,Chig Okonkwo,WAS,HOU,14,4.2,6,0,0,0,0,0
 2026,REG,WR,00-0037816,Romeo Doubs,NE,SEA,1,0.0,3,0,0,0,0,0
 2026,REG,WR,00-0037816,Romeo Doubs,NE,PIT,2,12.6,4,0,0,0,0,0
 2026,REG,WR,00-0037816,Romeo Doubs,NE,JAX,3,7.9,4,0,0,0,0,0
@@ -1841,6 +1980,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0037816,Romeo Doubs,NE,LV,5,2.6,3,0,0,0,0,0
 2026,REG,WR,00-0037816,Romeo Doubs,NE,NYJ,6,11.2,1,0,0,0,0,1
 2026,REG,WR,00-0037816,Romeo Doubs,NE,BUF,13,3.9,2,0,0,0,0,0
+2026,REG,WR,00-0037816,Romeo Doubs,NE,MIN,14,9.4,7,0,0,0,0,0
 2026,REG,QB,00-0037834,Brock Purdy,SF,LA,1,21.1,0,5,34,3,0,0
 2026,REG,QB,00-0037834,Brock Purdy,SF,MIA,2,28.48,0,3,22,2,1,0
 2026,REG,QB,00-0037834,Brock Purdy,SF,ARI,3,31.28,0,2,27,4,0,0
@@ -1852,6 +1992,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0037834,Brock Purdy,SF,DAL,10,31.66,0,2,28,3,0,0
 2026,REG,QB,00-0037834,Brock Purdy,SF,MIN,11,22.2,0,0,26,3,0,0
 2026,REG,QB,00-0037834,Brock Purdy,SF,NYG,13,29.32,0,5,34,4,0,0
+2026,REG,QB,00-0037834,Brock Purdy,SF,LA,14,19.48,0,8,28,2,0,0
 2026,REG,TE,00-0037838,Isaiah Likely,NYG,DAL,1,27.8,8,0,0,0,0,2
 2026,REG,TE,00-0037838,Isaiah Likely,NYG,LA,2,8.3,10,0,0,0,0,0
 2026,REG,TE,00-0037838,Isaiah Likely,NYG,TEN,3,3.3,5,0,0,0,0,0
@@ -1864,6 +2005,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0037838,Isaiah Likely,NYG,JAX,11,4.5,3,0,0,0,0,0
 2026,REG,TE,00-0037838,Isaiah Likely,NYG,IND,12,4.0,2,0,0,0,0,0
 2026,REG,TE,00-0037838,Isaiah Likely,NYG,SF,13,18.7,11,0,0,0,0,1
+2026,REG,TE,00-0037838,Isaiah Likely,NYG,SEA,14,19.6,12,0,0,0,0,1
 2026,REG,RB,00-0037840,Kyren Williams,LA,SF,1,15.5,3,11,0,0,1,0
 2026,REG,RB,00-0037840,Kyren Williams,LA,NYG,2,15.7,2,12,0,0,0,1
 2026,REG,RB,00-0037840,Kyren Williams,LA,DEN,3,21.8,7,15,0,0,0,0
@@ -1876,6 +2018,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0037840,Kyren Williams,LA,ARI,10,5.2,5,12,0,0,0,0
 2026,REG,RB,00-0037840,Kyren Williams,LA,GB,12,16.5,5,12,0,0,1,0
 2026,REG,RB,00-0037840,Kyren Williams,LA,KC,13,2.5,2,4,0,0,0,0
+2026,REG,RB,00-0037840,Kyren Williams,LA,SF,14,3.5,0,6,0,0,0,0
 2026,REG,RB,00-0038040,Zamir White,NO,CLE,9,0.5,0,1,0,0,0,0
 2026,REG,TE,00-0038041,Jake Ferguson,DAL,NYG,1,2.6,2,0,0,0,0,0
 2026,REG,TE,00-0038041,Jake Ferguson,DAL,WAS,2,20.3,4,0,0,0,0,2
@@ -1895,6 +2038,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0038046,Charlie Kolar,LAC,NYJ,11,1.8,1,0,0,0,0,0
 2026,REG,TE,00-0038046,Charlie Kolar,LAC,NE,12,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0038046,Charlie Kolar,LAC,TB,13,1.6,1,0,0,0,0,0
+2026,REG,TE,00-0038046,Charlie Kolar,LAC,LV,14,1.8,2,0,0,0,0,0
 2026,REG,WR,00-0038090,Skyy Moore,GB,MIN,1,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0038090,Skyy Moore,GB,NYJ,2,2.6,3,0,0,0,0,0
 2026,REG,WR,00-0038090,Skyy Moore,GB,ATL,3,6.1,7,0,0,0,0,0
@@ -1926,6 +2070,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0038115,Daniel Bellinger,TEN,DAL,11,1.5,1,0,0,0,0,0
 2026,REG,TE,00-0038115,Daniel Bellinger,TEN,JAX,12,0.9,2,0,0,0,0,0
 2026,REG,TE,00-0038115,Daniel Bellinger,TEN,WAS,13,5.3,4,0,0,0,0,0
+2026,REG,TE,00-0038115,Daniel Bellinger,TEN,DET,14,1.3,2,0,0,0,0,0
 2026,REG,WR,00-0038117,Wan'Dale Robinson,TEN,NYJ,1,8.8,6,0,0,0,0,0
 2026,REG,WR,00-0038117,Wan'Dale Robinson,TEN,PHI,2,1.9,1,0,0,0,0,0
 2026,REG,WR,00-0038117,Wan'Dale Robinson,TEN,NYG,3,18.7,11,0,0,0,0,1
@@ -1942,6 +2087,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038120,Breece Hall,NYJ,BUF,10,14.8,4,11,0,0,0,0
 2026,REG,RB,00-0038120,Breece Hall,NYJ,LAC,11,19.0,3,20,0,0,0,1
 2026,REG,RB,00-0038120,Breece Hall,NYJ,MIA,12,2.3,2,11,0,0,0,0
+2026,REG,RB,00-0038120,Breece Hall,NYJ,DEN,14,8.6,7,11,0,0,0,0
 2026,REG,WR,00-0038124,Christian Watson,GB,MIN,1,32.7,8,0,0,0,0,2
 2026,REG,WR,00-0038124,Christian Watson,GB,NYJ,2,14.1,11,0,0,0,0,1
 2026,REG,WR,00-0038124,Christian Watson,GB,ATL,3,22.6,10,0,0,0,0,1
@@ -1954,6 +2100,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038124,Christian Watson,GB,MIN,10,6.7,5,0,0,0,0,0
 2026,REG,WR,00-0038124,Christian Watson,GB,LA,12,16.5,4,0,0,0,0,1
 2026,REG,WR,00-0038124,Christian Watson,GB,NO,13,20.3,7,0,0,0,0,1
+2026,REG,WR,00-0038124,Christian Watson,GB,BUF,14,16.8,11,0,0,0,0,1
 2026,REG,QB,00-0038128,Malik Willis,MIA,LV,1,16.7,0,6,27,0,1,0
 2026,REG,QB,00-0038128,Malik Willis,MIA,SF,2,12.48,0,2,23,1,0,0
 2026,REG,QB,00-0038128,Malik Willis,MIA,KC,3,10.0,0,9,36,0,0,0
@@ -1973,6 +2120,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0038129,Cade Otton,TB,DET,11,1.8,3,0,0,0,0,0
 2026,REG,TE,00-0038129,Cade Otton,TB,CAR,12,11.0,8,0,0,0,0,0
 2026,REG,TE,00-0038129,Cade Otton,TB,LAC,13,9.8,4,0,0,0,0,0
+2026,REG,TE,00-0038129,Cade Otton,TB,BAL,14,21.5,9,0,0,0,0,1
 2026,REG,RB,00-0038134,Kenneth Walker III,KC,DEN,1,34.1,6,23,0,0,1,1
 2026,REG,RB,00-0038134,Kenneth Walker III,KC,IND,2,23.8,10,24,0,0,0,0
 2026,REG,RB,00-0038134,Kenneth Walker III,KC,MIA,3,21.3,2,18,0,0,1,1
@@ -1982,12 +2130,14 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038134,Kenneth Walker III,KC,DEN,8,12.4,5,21,0,0,0,0
 2026,REG,RB,00-0038134,Kenneth Walker III,KC,NYJ,9,36.3,4,18,0,0,1,2
 2026,REG,RB,00-0038134,Kenneth Walker III,KC,LA,13,19.0,3,20,0,0,1,0
+2026,REG,RB,00-0038134,Kenneth Walker III,KC,CIN,14,10.5,4,19,0,0,0,0
 2026,REG,WR,00-0038359,Xavier Smith,LA,SF,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038359,Xavier Smith,LA,NYG,2,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0038359,Xavier Smith,LA,DEN,3,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038359,Xavier Smith,LA,ARI,10,12.0,2,0,0,0,0,1
 2026,REG,WR,00-0038359,Xavier Smith,LA,GB,12,2.5,1,2,0,0,0,0
 2026,REG,WR,00-0038359,Xavier Smith,LA,KC,13,0.3,1,1,0,0,0,0
+2026,REG,WR,00-0038359,Xavier Smith,LA,SF,14,3.2,2,0,0,0,0,0
 2026,REG,RB,00-0038389,Israel Abanikanda,DAL,SF,10,2.0,1,2,0,0,0,0
 2026,REG,WR,00-0038393,Dontayvion Wicks,PHI,WAS,1,15.3,4,0,0,0,0,1
 2026,REG,WR,00-0038393,Dontayvion Wicks,PHI,TEN,2,12.4,6,0,0,0,0,0
@@ -2003,6 +2153,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0038400,Tanner McKee,PHI,CAR,6,12.6,0,1,45,1,0,0
 2026,REG,QB,00-0038400,Tanner McKee,PHI,DAL,7,10.54,0,1,35,1,0,0
 2026,REG,QB,00-0038400,Tanner McKee,PHI,WAS,8,6.98,0,4,34,0,0,0
+2026,REG,QB,00-0038400,Tanner McKee,PHI,IND,14,1.88,0,0,8,0,0,0
 2026,REG,RB,00-0038409,Lew Nichols III,PIT,CIN,3,0.0,0,1,0,0,0,0
 2026,REG,RB,00-0038409,Lew Nichols III,PIT,CLE,4,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038409,Lew Nichols III,PIT,IND,5,0.6,0,1,0,0,0,0
@@ -2012,6 +2163,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038409,Lew Nichols III,PIT,PHI,11,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038409,Lew Nichols III,PIT,DEN,12,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038409,Lew Nichols III,PIT,HOU,13,0.3,0,2,0,0,0,0
+2026,REG,RB,00-0038409,Lew Nichols III,PIT,JAX,14,0.0,0,0,0,0,0,0
 2026,REG,QB,00-0038416,Tyson Bagent,CHI,MIN,2,2.16,0,0,9,0,0,0
 2026,REG,QB,00-0038416,Tyson Bagent,CHI,NYJ,4,8.82,0,4,34,0,0,0
 2026,REG,QB,00-0038416,Tyson Bagent,CHI,GB,5,1.18,0,3,21,0,0,0
@@ -2030,11 +2182,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038454,Keaton Mitchell,LAC,BAL,10,0.4,1,3,0,0,0,0
 2026,REG,RB,00-0038454,Keaton Mitchell,LAC,NYJ,11,1.6,1,0,0,0,0,0
 2026,REG,RB,00-0038454,Keaton Mitchell,LAC,TB,13,1.8,4,3,0,0,0,0
+2026,REG,RB,00-0038454,Keaton Mitchell,LAC,LV,14,0.0,0,1,0,0,0,0
 2026,REG,QB,00-0038476,Tommy DeVito,NE,JAX,3,1.4,0,1,5,0,0,0
 2026,REG,QB,00-0038476,Tommy DeVito,NE,GB,9,0.84,0,0,3,0,0,0
 2026,REG,QB,00-0038476,Tommy DeVito,NE,DET,10,7.14,0,4,24,1,0,0
 2026,REG,QB,00-0038476,Tommy DeVito,NE,LAC,12,14.72,0,2,22,2,0,0
 2026,REG,QB,00-0038476,Tommy DeVito,NE,BUF,13,21.7,0,6,25,2,0,0
+2026,REG,QB,00-0038476,Tommy DeVito,NE,MIN,14,2.82,0,3,33,0,0,0
 2026,REG,RB,00-0038488,Brady Russell,SEA,NE,1,4.0,2,0,0,0,0,0
 2026,REG,RB,00-0038488,Brady Russell,SEA,WAS,3,3.0,1,0,0,0,0,0
 2026,REG,RB,00-0038488,Brady Russell,SEA,LAC,4,0.0,0,0,0,0,0,0
@@ -2043,11 +2197,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038488,Brady Russell,SEA,KC,7,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038488,Brady Russell,SEA,CHI,8,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038488,Brady Russell,SEA,DAL,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0038488,Brady Russell,SEA,NYG,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038489,Ben VanSumeren,KC,DEN,1,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038489,Ben VanSumeren,KC,MIA,3,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038496,Xavier Gipson,NYG,JAX,11,1.6,1,0,0,0,0,0
 2026,REG,WR,00-0038496,Xavier Gipson,NYG,IND,12,16.9,0,1,0,0,1,0
 2026,REG,WR,00-0038496,Xavier Gipson,NYG,SF,13,2.2,1,1,0,0,0,0
+2026,REG,WR,00-0038496,Xavier Gipson,NYG,SEA,14,3.1,1,1,0,0,0,0
 2026,REG,TE,00-0038498,E.J. Jenkins,PHI,CHI,3,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038498,E.J. Jenkins,PHI,LA,4,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038498,E.J. Jenkins,PHI,CAR,6,0.0,0,0,0,0,0,0
@@ -2062,6 +2218,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038519,Nikko Remigio,HOU,CLE,10,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038519,Nikko Remigio,HOU,IND,11,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038519,Nikko Remigio,HOU,BAL,12,1.2,1,0,0,0,0,0
+2026,REG,WR,00-0038519,Nikko Remigio,HOU,WAS,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038542,Bijan Robinson,ATL,PIT,1,31.3,10,21,0,0,0,1
 2026,REG,RB,00-0038542,Bijan Robinson,ATL,CAR,2,11.1,4,16,0,0,0,0
 2026,REG,RB,00-0038542,Bijan Robinson,ATL,GB,3,35.3,2,29,0,0,2,0
@@ -2074,6 +2231,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038542,Bijan Robinson,ATL,KC,10,17.7,5,16,0,0,1,0
 2026,REG,RB,00-0038542,Bijan Robinson,ATL,MIN,12,26.3,2,27,0,0,1,0
 2026,REG,RB,00-0038542,Bijan Robinson,ATL,DET,13,15.2,11,15,0,0,0,0
+2026,REG,RB,00-0038542,Bijan Robinson,ATL,CLE,14,14.4,4,8,0,0,0,1
 2026,REG,WR,00-0038543,Jaxon Smith-Njigba,SEA,NE,1,26.2,11,0,0,0,0,1
 2026,REG,WR,00-0038543,Jaxon Smith-Njigba,SEA,ARI,2,42.5,11,0,0,0,0,3
 2026,REG,WR,00-0038543,Jaxon Smith-Njigba,SEA,WAS,3,35.36,14,0,1,0,0,2
@@ -2086,6 +2244,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038543,Jaxon Smith-Njigba,SEA,LV,10,31.1,10,0,0,0,0,1
 2026,REG,WR,00-0038543,Jaxon Smith-Njigba,SEA,SF,12,26.8,8,0,1,0,0,1
 2026,REG,WR,00-0038543,Jaxon Smith-Njigba,SEA,DAL,13,5.2,3,0,0,0,0,0
+2026,REG,WR,00-0038543,Jaxon Smith-Njigba,SEA,NYG,14,42.1,9,0,0,0,0,3
 2026,REG,WR,00-0038544,Quentin Johnston,LAC,ARI,1,3.7,6,0,0,0,0,0
 2026,REG,WR,00-0038544,Quentin Johnston,LAC,LV,2,2.4,5,1,0,0,0,0
 2026,REG,WR,00-0038544,Quentin Johnston,LAC,BUF,3,7.0,6,0,0,0,0,0
@@ -2097,6 +2256,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038544,Quentin Johnston,LAC,NYJ,11,2.0,2,1,0,0,0,0
 2026,REG,WR,00-0038544,Quentin Johnston,LAC,NE,12,3.2,3,0,0,0,0,0
 2026,REG,WR,00-0038544,Quentin Johnston,LAC,TB,13,3.9,4,0,0,0,0,0
+2026,REG,WR,00-0038544,Quentin Johnston,LAC,LV,14,24.6,8,0,0,0,0,1
 2026,REG,TE,00-0038547,Luke Schoonmaker,DAL,NYG,1,2.2,1,0,0,0,0,0
 2026,REG,TE,00-0038547,Luke Schoonmaker,DAL,BAL,3,1.9,1,0,0,0,0,0
 2026,REG,TE,00-0038547,Luke Schoonmaker,DAL,TB,5,1.9,1,0,0,0,0,0
@@ -2114,6 +2274,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038555,Tank Bigsby,PHI,TEN,2,11.8,2,13,0,0,1,0
 2026,REG,RB,00-0038555,Tank Bigsby,PHI,CHI,3,-0.5,1,0,0,0,0,0
 2026,REG,RB,00-0038555,Tank Bigsby,PHI,LA,4,5.5,1,14,0,0,0,0
+2026,REG,RB,00-0038555,Tank Bigsby,PHI,IND,14,0.5,0,2,0,0,0,0
 2026,REG,TE,00-0038558,Darnell Washington,PIT,ATL,1,3.8,2,0,0,0,0,0
 2026,REG,TE,00-0038558,Darnell Washington,PIT,NE,2,1.7,2,0,0,0,0,0
 2026,REG,TE,00-0038558,Darnell Washington,PIT,CIN,3,9.7,4,0,0,0,0,0
@@ -2125,6 +2286,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0038558,Darnell Washington,PIT,CIN,10,1.5,3,0,0,0,0,0
 2026,REG,TE,00-0038558,Darnell Washington,PIT,PHI,11,5.2,3,0,0,0,0,0
 2026,REG,TE,00-0038558,Darnell Washington,PIT,HOU,13,6.4,2,0,0,0,0,0
+2026,REG,TE,00-0038558,Darnell Washington,PIT,JAX,14,1.6,2,0,0,0,0,0
 2026,REG,WR,00-0038559,Michael Wilson,ARI,LAC,1,10.6,7,0,0,0,0,0
 2026,REG,WR,00-0038559,Michael Wilson,ARI,SEA,2,3.8,7,0,0,0,0,0
 2026,REG,WR,00-0038559,Michael Wilson,ARI,SF,3,25.9,17,0,0,0,0,1
@@ -2146,12 +2308,14 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038563,Tre Tucker,LV,SEA,10,1.9,2,0,0,0,0,0
 2026,REG,WR,00-0038563,Tre Tucker,LV,DEN,11,7.0,10,0,0,0,0,0
 2026,REG,WR,00-0038563,Tre Tucker,LV,CLE,12,3.4,2,0,0,0,0,0
+2026,REG,WR,00-0038563,Tre Tucker,LV,LAC,14,19.7,7,0,0,0,0,1
 2026,REG,TE,00-0038564,Cameron Latu,NE,PIT,2,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038564,Cameron Latu,NE,JAX,3,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038564,Cameron Latu,NE,BUF,4,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038564,Cameron Latu,NE,LV,5,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038564,Cameron Latu,NE,NYJ,6,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038564,Cameron Latu,NE,BUF,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0038564,Cameron Latu,NE,MIN,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038573,Derius Davis,LAC,ARI,1,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0038573,Derius Davis,LAC,LV,2,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0038573,Derius Davis,LAC,BUF,3,0.0,0,0,0,0,0,0
@@ -2163,12 +2327,14 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038573,Derius Davis,LAC,BAL,10,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038573,Derius Davis,LAC,NYJ,11,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038573,Derius Davis,LAC,NE,12,-0.3,0,1,0,0,0,0
+2026,REG,WR,00-0038573,Derius Davis,LAC,LV,14,2.4,1,0,0,0,0,0
 2026,REG,WR,00-0038576,Charlie Jones,NYG,ARI,4,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038576,Charlie Jones,NYG,WAS,5,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038576,Charlie Jones,NYG,NO,6,8.6,3,0,0,0,0,0
 2026,REG,WR,00-0038576,Charlie Jones,NYG,HOU,7,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038576,Charlie Jones,NYG,PHI,9,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038576,Charlie Jones,NYG,WAS,10,0.0,0,0,0,0,0,0
+2026,REG,QB,00-0038579,Aidan O'Connell,LV,LAC,14,7.68,0,0,12,1,0,0
 2026,REG,RB,00-0038597,Chase Brown,CIN,TB,1,18.8,6,16,0,0,1,0
 2026,REG,RB,00-0038597,Chase Brown,CIN,HOU,2,11.2,5,20,0,0,0,0
 2026,REG,RB,00-0038597,Chase Brown,CIN,PIT,3,8.9,2,13,0,0,0,0
@@ -2181,6 +2347,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038597,Chase Brown,CIN,WAS,11,8.6,8,6,0,0,0,0
 2026,REG,RB,00-0038597,Chase Brown,CIN,NO,12,4.0,2,12,0,0,0,0
 2026,REG,RB,00-0038597,Chase Brown,CIN,CLE,13,10.3,5,4,0,0,0,0
+2026,REG,RB,00-0038597,Chase Brown,CIN,KC,14,21.0,5,17,0,0,1,0
 2026,REG,WR,00-0038606,Parker Washington,JAX,CLE,1,19.3,6,0,0,0,0,1
 2026,REG,WR,00-0038606,Parker Washington,JAX,DEN,2,16.8,12,0,0,0,0,0
 2026,REG,WR,00-0038606,Parker Washington,JAX,NE,3,13.0,5,0,0,0,0,1
@@ -2215,6 +2382,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038611,Chris Rodriguez Jr.,JAX,CHI,13,3.2,1,7,0,0,0,0
 2026,REG,RB,00-0038614,Scott Matlock,LAC,LA,8,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038614,Scott Matlock,LAC,HOU,9,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0038614,Scott Matlock,LAC,LV,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038618,Xavier Hutchinson,HOU,BUF,1,6.2,6,0,0,0,0,0
 2026,REG,WR,00-0038618,Xavier Hutchinson,HOU,CIN,2,6.7,9,0,0,0,0,0
 2026,REG,WR,00-0038618,Xavier Hutchinson,HOU,IND,3,8.5,6,2,0,0,0,0
@@ -2227,6 +2395,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038618,Xavier Hutchinson,HOU,IND,11,3.3,3,0,0,0,0,0
 2026,REG,WR,00-0038618,Xavier Hutchinson,HOU,BAL,12,2.1,3,0,0,0,0,0
 2026,REG,WR,00-0038618,Xavier Hutchinson,HOU,PIT,13,12.3,7,0,0,0,0,0
+2026,REG,WR,00-0038618,Xavier Hutchinson,HOU,WAS,14,16.7,10,0,0,0,0,1
 2026,REG,WR,00-0038619,Andrei Iosivas,CIN,TB,1,3.2,3,0,0,0,0,0
 2026,REG,WR,00-0038619,Andrei Iosivas,CIN,HOU,2,1.7,1,0,0,0,0,0
 2026,REG,WR,00-0038619,Andrei Iosivas,CIN,NO,12,7.1,3,0,0,0,0,0
@@ -2243,6 +2412,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038621,DeMario Douglas,NE,DET,10,1.4,3,0,0,0,0,0
 2026,REG,WR,00-0038621,DeMario Douglas,NE,LAC,12,4.0,3,1,0,0,0,0
 2026,REG,WR,00-0038621,DeMario Douglas,NE,BUF,13,12.6,7,0,0,0,0,0
+2026,REG,WR,00-0038621,DeMario Douglas,NE,MIN,14,8.1,4,0,0,0,0,0
 2026,REG,WR,00-0038640,Jalen Brooks,ARI,SEA,2,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038640,Jalen Brooks,ARI,SF,3,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0038640,Jalen Brooks,ARI,NYG,4,0.0,0,0,0,0,0,0
@@ -2258,9 +2428,11 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0038643,Brayden Willis,SF,MIN,11,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038643,Brayden Willis,SF,SEA,12,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038643,Brayden Willis,SF,NYG,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0038643,Brayden Willis,SF,LA,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038679,Tyrell Shavers,BUF,MIA,11,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0038679,Tyrell Shavers,BUF,KC,12,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038679,Tyrell Shavers,BUF,NE,13,2.0,3,0,0,0,0,0
+2026,REG,WR,00-0038679,Tyrell Shavers,BUF,GB,14,8.0,1,0,0,0,0,1
 2026,REG,RB,00-0038685,Chris Brooks,GB,MIN,1,2.9,1,7,0,0,0,0
 2026,REG,RB,00-0038685,Chris Brooks,GB,NYJ,2,3.6,2,4,0,0,0,0
 2026,REG,RB,00-0038685,Chris Brooks,GB,ATL,3,1.4,1,0,0,0,0,0
@@ -2268,6 +2440,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038685,Chris Brooks,GB,MIN,10,1.3,1,2,0,0,0,0
 2026,REG,RB,00-0038685,Chris Brooks,GB,LA,12,6.6,5,1,0,0,0,0
 2026,REG,RB,00-0038685,Chris Brooks,GB,NO,13,4.6,2,2,0,0,0,0
+2026,REG,RB,00-0038685,Chris Brooks,GB,BUF,14,4.8,3,1,0,0,0,0
 2026,REG,RB,00-0038705,Emari Demercado,DAL,NYG,1,0.7,0,2,0,0,0,0
 2026,REG,RB,00-0038705,Emari Demercado,DAL,WAS,2,0.8,0,3,0,0,0,0
 2026,REG,RB,00-0038705,Emari Demercado,HOU,LAC,9,3.4,2,6,0,0,0,0
@@ -2283,6 +2456,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0038710,Blake Whiteheart,CLE,HOU,10,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0038710,Blake Whiteheart,CLE,LV,12,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0038710,Blake Whiteheart,CLE,CIN,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0038710,Blake Whiteheart,CLE,ATL,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038728,Jared Wayne,HOU,BUF,1,2.2,1,0,0,0,0,0
 2026,REG,WR,00-0038728,Jared Wayne,HOU,CIN,2,5.3,7,0,0,0,0,0
 2026,REG,WR,00-0038728,Jared Wayne,HOU,IND,3,3.0,4,0,0,0,0,0
@@ -2300,6 +2474,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038738,Hunter Luepke,DAL,PHI,12,1.3,1,0,0,0,0,0
 2026,REG,RB,00-0038738,Hunter Luepke,DAL,SEA,13,0.4,0,1,0,0,0,0
 2026,REG,WR,00-0038740,Jalen Cropper,NO,LV,3,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0038740,Jalen Cropper,NO,CAR,14,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038783,Nate Adkins,DEN,KC,1,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0038783,Nate Adkins,DEN,JAX,2,12.8,3,1,0,0,0,1
 2026,REG,TE,00-0038783,Nate Adkins,DEN,LA,3,7.8,2,0,0,0,0,1
@@ -2309,6 +2484,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0038783,Nate Adkins,DEN,LV,11,1.3,2,0,0,0,0,0
 2026,REG,TE,00-0038783,Nate Adkins,DEN,PIT,12,1.6,2,0,0,0,0,0
 2026,REG,TE,00-0038783,Nate Adkins,DEN,MIA,13,1.6,1,0,0,0,0,0
+2026,REG,TE,00-0038783,Nate Adkins,DEN,NYJ,14,1.4,2,0,0,0,0,0
 2026,REG,RB,00-0038794,Jaleel McLaughlin,CLE,TB,2,0.3,1,1,0,0,0,0
 2026,REG,RB,00-0038794,Jaleel McLaughlin,CLE,PIT,4,8.8,0,1,0,0,1,0
 2026,REG,RB,00-0038794,Jaleel McLaughlin,CLE,NYJ,5,0.0,1,0,0,0,0,0
@@ -2322,6 +2498,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038797,Emanuel Wilson,SEA,DEN,6,5.2,1,14,0,0,0,0
 2026,REG,RB,00-0038797,Emanuel Wilson,SEA,KC,7,18.5,1,24,0,0,1,0
 2026,REG,RB,00-0038797,Emanuel Wilson,SEA,DAL,13,11.2,1,14,0,0,0,0
+2026,REG,RB,00-0038797,Emanuel Wilson,SEA,NYG,14,7.2,1,10,0,0,0,0
 2026,REG,WR,00-0038824,Ryan Miller,MIA,SF,2,14.7,1,0,0,0,0,1
 2026,REG,WR,00-0038824,Ryan Miller,MIA,KC,3,3.5,3,0,0,0,0,0
 2026,REG,WR,00-0038824,Ryan Miller,MIA,MIN,4,0.0,0,0,0,0,0,0
@@ -2341,6 +2518,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038840,Brycen Tremayne,CAR,BAL,11,1.6,1,0,0,0,0,0
 2026,REG,WR,00-0038840,Brycen Tremayne,CAR,TB,12,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038840,Brycen Tremayne,CAR,MIN,13,0.0,1,0,0,0,0,0
+2026,REG,WR,00-0038840,Brycen Tremayne,CAR,NO,14,0.0,1,0,0,0,0,0
 2026,REG,RB,00-0038896,Jacob Saylors,DET,NO,1,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038896,Jacob Saylors,DET,BUF,2,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038896,Jacob Saylors,DET,NYJ,3,0.0,0,0,0,0,0,0
@@ -2352,7 +2530,9 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038896,Jacob Saylors,DET,TB,11,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038896,Jacob Saylors,DET,CHI,12,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038896,Jacob Saylors,DET,ATL,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0038896,Jacob Saylors,DET,TEN,14,1.5,1,1,0,0,0,0
 2026,REG,RB,00-0038930,Carlos Washington,MIA,DET,9,1.8,1,0,0,0,0,0
+2026,REG,RB,00-0038930,Carlos Washington,MIA,CHI,14,1.7,1,0,0,0,0,0
 2026,REG,TE,00-0038933,Dalton Kincaid,BUF,HOU,1,18.0,6,0,0,0,0,0
 2026,REG,TE,00-0038933,Dalton Kincaid,BUF,DET,2,22.5,8,0,0,0,0,1
 2026,REG,TE,00-0038933,Dalton Kincaid,BUF,LAC,3,3.8,3,0,0,0,0,0
@@ -2364,6 +2544,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0038933,Dalton Kincaid,BUF,NYJ,10,7.8,3,0,0,0,0,0
 2026,REG,TE,00-0038933,Dalton Kincaid,BUF,KC,12,3.3,2,0,0,0,0,0
 2026,REG,TE,00-0038933,Dalton Kincaid,BUF,NE,13,14.1,7,0,0,0,0,1
+2026,REG,TE,00-0038933,Dalton Kincaid,BUF,GB,14,7.8,5,0,0,0,0,0
 2026,REG,TE,00-0038935,Brenton Strange,JAX,CLE,1,10.3,3,0,0,0,0,1
 2026,REG,TE,00-0038935,Brenton Strange,JAX,DEN,2,3.7,2,0,0,0,0,0
 2026,REG,TE,00-0038935,Brenton Strange,JAX,NE,3,6.2,5,0,0,0,0,0
@@ -2375,6 +2556,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0038935,Brenton Strange,JAX,TEN,10,8.9,3,0,0,0,0,1
 2026,REG,TE,00-0038935,Brenton Strange,JAX,NYG,11,4.6,3,0,0,0,0,0
 2026,REG,TE,00-0038935,Brenton Strange,JAX,TEN,12,10.8,5,0,0,0,0,0
+2026,REG,TE,00-0038935,Brenton Strange,JAX,PIT,14,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0038938,Jalin Hyatt,NYG,PHI,9,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0038938,Jalin Hyatt,NYG,JAX,11,1.4,2,0,0,0,0,0
 2026,REG,WR,00-0038938,Jalin Hyatt,NYG,IND,12,0.0,0,0,0,0,0,0
@@ -2385,6 +2567,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0038951,Sean Tucker,TB,CHI,9,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0038951,Sean Tucker,TB,CAR,12,1.9,1,0,0,0,0,0
 2026,REG,RB,00-0038951,Sean Tucker,TB,LAC,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0038951,Sean Tucker,TB,BAL,14,2.4,0,4,0,0,0,0
 2026,REG,WR,00-0038976,Marvin Mims Jr.,DEN,KC,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038976,Marvin Mims Jr.,DEN,SF,4,2.0,3,0,0,0,0,0
 2026,REG,WR,00-0038976,Marvin Mims Jr.,DEN,LAC,5,2.9,2,1,0,0,0,0
@@ -2395,12 +2578,14 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038976,Marvin Mims Jr.,DEN,LV,11,5.7,2,1,0,0,0,0
 2026,REG,WR,00-0038976,Marvin Mims Jr.,DEN,PIT,12,-0.2,0,1,0,0,0,0
 2026,REG,WR,00-0038976,Marvin Mims Jr.,DEN,MIA,13,5.8,3,2,0,0,0,0
+2026,REG,WR,00-0038976,Marvin Mims Jr.,DEN,NYJ,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0038977,Tank Dell,HOU,NYG,7,5.5,1,1,0,0,0,0
 2026,REG,WR,00-0038977,Tank Dell,HOU,LAC,9,20.5,9,0,0,0,0,1
 2026,REG,WR,00-0038977,Tank Dell,HOU,CLE,10,5.1,4,1,0,0,0,0
 2026,REG,WR,00-0038977,Tank Dell,HOU,IND,11,5.7,4,0,0,0,0,0
 2026,REG,WR,00-0038977,Tank Dell,HOU,BAL,12,10.4,6,1,0,0,0,0
 2026,REG,WR,00-0038977,Tank Dell,HOU,PIT,13,6.5,5,0,0,0,0,0
+2026,REG,WR,00-0038977,Tank Dell,HOU,WAS,14,6.0,3,0,0,0,0,0
 2026,REG,WR,00-0038994,Jordan Addison,MIN,GB,1,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0038994,Jordan Addison,MIN,CHI,2,4.1,5,0,0,0,0,0
 2026,REG,WR,00-0038994,Jordan Addison,MIN,TB,3,20.0,9,0,0,0,0,1
@@ -2409,6 +2594,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038994,Jordan Addison,MIN,DET,8,11.6,8,0,0,0,0,0
 2026,REG,WR,00-0038994,Jordan Addison,MIN,BUF,9,4.8,3,0,0,0,0,0
 2026,REG,WR,00-0038994,Jordan Addison,MIN,CAR,13,6.1,5,0,0,0,0,0
+2026,REG,WR,00-0038994,Jordan Addison,MIN,NE,14,10.0,5,1,0,0,0,0
 2026,REG,TE,00-0038996,Tucker Kraft,GB,MIN,1,9.5,6,0,0,0,0,0
 2026,REG,TE,00-0038996,Tucker Kraft,GB,NYJ,2,3.5,3,0,0,0,0,0
 2026,REG,TE,00-0038996,Tucker Kraft,GB,ATL,3,6.6,8,0,0,0,0,0
@@ -2421,6 +2607,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0038996,Tucker Kraft,GB,MIN,10,2.9,4,0,0,0,0,0
 2026,REG,TE,00-0038996,Tucker Kraft,GB,LA,12,3.4,5,0,0,0,0,0
 2026,REG,TE,00-0038996,Tucker Kraft,GB,NO,13,3.7,2,0,0,0,0,0
+2026,REG,TE,00-0038996,Tucker Kraft,GB,BUF,14,8.7,4,0,0,0,0,0
 2026,REG,WR,00-0038997,Josh Downs,IND,BAL,1,5.7,4,0,0,0,0,0
 2026,REG,WR,00-0038997,Josh Downs,IND,KC,2,14.2,9,0,0,0,0,0
 2026,REG,WR,00-0038997,Josh Downs,IND,HOU,3,12.7,11,0,0,0,0,0
@@ -2434,6 +2621,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0038997,Josh Downs,KC,ARI,11,9.9,5,0,0,0,0,0
 2026,REG,WR,00-0038997,Josh Downs,KC,BUF,12,2.3,4,0,0,0,0,0
 2026,REG,WR,00-0038997,Josh Downs,KC,LA,13,16.6,10,0,0,0,0,0
+2026,REG,WR,00-0038997,Josh Downs,KC,CIN,14,3.7,5,0,0,0,0,0
 2026,REG,RB,00-0039021,Roschon Johnson,CHI,CAR,1,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039021,Roschon Johnson,CHI,NYJ,4,3.3,1,4,0,0,0,0
 2026,REG,RB,00-0039021,Roschon Johnson,CHI,GB,5,9.0,7,5,0,0,0,0
@@ -2467,6 +2655,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0039050,Payne Durham,TB,DAL,5,1.5,1,0,0,0,0,0
 2026,REG,TE,00-0039050,Payne Durham,TB,CHI,9,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0039050,Payne Durham,TB,DET,11,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0039050,Payne Durham,TB,BAL,14,1.6,1,0,0,0,0,0
 2026,REG,WR,00-0039062,Jonathan Mingo,DAL,NYG,1,2.0,1,0,0,0,0,0
 2026,REG,WR,00-0039062,Jonathan Mingo,DAL,HOU,4,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0039062,Jonathan Mingo,DAL,TB,5,4.0,4,0,0,0,0,0
@@ -2485,6 +2674,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039064,Zay Flowers,BAL,LAC,10,11.4,7,0,0,0,0,0
 2026,REG,WR,00-0039064,Zay Flowers,BAL,CAR,11,16.4,11,1,0,0,0,0
 2026,REG,WR,00-0039064,Zay Flowers,BAL,HOU,12,22.0,7,2,0,0,0,1
+2026,REG,WR,00-0039064,Zay Flowers,BAL,TB,14,18.8,9,1,0,0,0,1
 2026,REG,TE,00-0039065,Sam LaPorta,DET,NO,1,9.8,8,0,0,0,0,0
 2026,REG,TE,00-0039065,Sam LaPorta,DET,BUF,2,17.2,7,0,0,0,0,1
 2026,REG,TE,00-0039065,Sam LaPorta,DET,NYJ,3,7.4,4,0,0,0,0,0
@@ -2497,6 +2687,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0039065,Sam LaPorta,DET,TB,11,9.2,6,0,0,0,0,0
 2026,REG,TE,00-0039065,Sam LaPorta,DET,CHI,12,14.4,5,0,0,0,0,1
 2026,REG,TE,00-0039065,Sam LaPorta,DET,ATL,13,5.3,7,0,0,0,0,0
+2026,REG,TE,00-0039065,Sam LaPorta,DET,TEN,14,5.8,4,0,0,0,0,0
 2026,REG,TE,00-0039066,Michael Mayer,LV,MIA,1,9.2,7,0,0,0,0,0
 2026,REG,TE,00-0039066,Michael Mayer,LV,LAC,2,5.3,4,0,0,0,0,0
 2026,REG,TE,00-0039066,Michael Mayer,LV,NO,3,12.2,3,0,0,0,0,1
@@ -2509,6 +2700,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0039066,Michael Mayer,LV,SEA,10,3.8,3,1,0,0,0,0
 2026,REG,TE,00-0039066,Michael Mayer,LV,DEN,11,1.4,4,0,0,0,0,0
 2026,REG,TE,00-0039066,Michael Mayer,LV,CLE,12,18.3,5,0,0,0,0,1
+2026,REG,TE,00-0039066,Michael Mayer,LV,LAC,14,5.7,6,0,0,0,0,0
 2026,REG,WR,00-0039067,Rashee Rice,KC,DEN,1,9.9,2,0,0,0,0,1
 2026,REG,WR,00-0039067,Rashee Rice,KC,IND,2,12.3,6,0,0,0,0,0
 2026,REG,WR,00-0039067,Rashee Rice,KC,MIA,3,15.8,9,0,0,0,0,0
@@ -2518,6 +2710,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039067,Rashee Rice,KC,ARI,11,11.3,6,0,0,0,0,0
 2026,REG,WR,00-0039067,Rashee Rice,KC,BUF,12,3.9,5,0,0,0,0,0
 2026,REG,WR,00-0039067,Rashee Rice,KC,LA,13,9.2,7,0,0,0,0,0
+2026,REG,WR,00-0039067,Rashee Rice,KC,CIN,14,5.5,4,0,0,0,0,0
 2026,REG,TE,00-0039074,Davis Allen,LA,SF,1,2.3,1,0,0,0,0,0
 2026,REG,TE,00-0039074,Davis Allen,LA,NYG,2,1.7,1,0,0,0,0,0
 2026,REG,TE,00-0039074,Davis Allen,LA,DEN,3,3.9,3,0,0,0,0,0
@@ -2562,6 +2755,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0039150,Bryce Young,CAR,BAL,11,15.96,0,2,30,2,0,0
 2026,REG,QB,00-0039150,Bryce Young,CAR,TB,12,20.16,0,0,29,2,0,0
 2026,REG,QB,00-0039150,Bryce Young,CAR,MIN,13,20.2,0,0,38,2,0,0
+2026,REG,QB,00-0039150,Bryce Young,CAR,NO,14,28.18,0,3,30,4,0,0
 2026,REG,QB,00-0039163,C.J. Stroud,HOU,BUF,1,16.46,0,2,38,2,0,0
 2026,REG,QB,00-0039163,C.J. Stroud,HOU,CIN,2,17.02,0,3,55,0,0,0
 2026,REG,QB,00-0039163,C.J. Stroud,HOU,IND,3,11.68,0,2,27,1,0,0
@@ -2574,14 +2768,17 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0039163,C.J. Stroud,HOU,IND,11,20.46,0,6,27,3,0,0
 2026,REG,QB,00-0039163,C.J. Stroud,HOU,BAL,12,24.54,0,5,42,2,0,0
 2026,REG,QB,00-0039163,C.J. Stroud,HOU,PIT,13,11.82,0,2,39,1,0,0
+2026,REG,QB,00-0039163,C.J. Stroud,HOU,WAS,14,13.26,0,2,50,1,0,0
 2026,REG,QB,00-0039164,Anthony Richardson,IND,JAX,8,0.72,0,2,2,0,0,0
 2026,REG,QB,00-0039164,Anthony Richardson,IND,HOU,11,0.2,0,1,2,0,0,0
 2026,REG,QB,00-0039164,Anthony Richardson,IND,NYG,12,17.42,1,13,25,0,1,0
+2026,REG,QB,00-0039164,Anthony Richardson,IND,PHI,14,26.5,0,9,31,3,0,0
 2026,REG,RB,00-0039165,Zach Charbonnet,SEA,CHI,8,5.9,4,6,0,0,0,0
 2026,REG,RB,00-0039165,Zach Charbonnet,SEA,ARI,9,9.6,2,16,0,0,0,0
 2026,REG,RB,00-0039165,Zach Charbonnet,SEA,LV,10,9.4,0,20,0,0,0,0
 2026,REG,RB,00-0039165,Zach Charbonnet,SEA,SF,12,10.0,3,15,0,0,0,0
 2026,REG,RB,00-0039165,Zach Charbonnet,SEA,DAL,13,26.5,2,23,0,0,2,0
+2026,REG,RB,00-0039165,Zach Charbonnet,SEA,NYG,14,16.9,2,18,0,0,0,1
 2026,REG,RB,00-0039299,George Holani,SEA,NE,1,2.9,1,8,0,0,0,0
 2026,REG,RB,00-0039299,George Holani,SEA,ARI,2,2.5,1,4,0,0,0,0
 2026,REG,RB,00-0039299,George Holani,SEA,WAS,3,10.8,5,3,0,0,0,0
@@ -2605,6 +2802,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039337,Malik Nabers,NYG,JAX,11,18.5,12,0,0,0,0,1
 2026,REG,WR,00-0039337,Malik Nabers,NYG,IND,12,11.7,6,0,0,0,0,0
 2026,REG,WR,00-0039337,Malik Nabers,NYG,SF,13,4.7,6,0,0,0,0,0
+2026,REG,WR,00-0039337,Malik Nabers,NYG,SEA,14,13.6,9,0,0,0,0,0
 2026,REG,TE,00-0039338,Brock Bowers,LV,NO,3,27.6,13,0,0,0,0,1
 2026,REG,TE,00-0039338,Brock Bowers,LV,KC,4,20.6,11,0,0,0,0,1
 2026,REG,TE,00-0039338,Brock Bowers,LV,NE,5,23.0,10,0,0,0,0,1
@@ -2613,12 +2811,14 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0039338,Brock Bowers,LV,NYJ,8,28.2,10,0,0,0,0,2
 2026,REG,TE,00-0039338,Brock Bowers,LV,SF,9,22.3,8,1,0,0,0,1
 2026,REG,TE,00-0039338,Brock Bowers,LV,SEA,10,3.8,2,0,0,0,0,0
+2026,REG,TE,00-0039338,Brock Bowers,LV,LAC,14,8.5,7,0,0,0,0,0
 2026,REG,WR,00-0039342,Xavier Legette,CAR,CHI,1,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0039342,Xavier Legette,CAR,ATL,2,8.4,4,0,0,0,0,0
 2026,REG,WR,00-0039342,Xavier Legette,CAR,TB,12,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039344,Jonathon Brooks,CAR,CHI,1,7.2,2,4,0,0,0,0
 2026,REG,RB,00-0039344,Jonathon Brooks,CAR,ATL,2,2.1,1,5,0,0,0,0
 2026,REG,RB,00-0039344,Jonathon Brooks,CAR,MIN,13,2.8,2,2,0,0,0,0
+2026,REG,RB,00-0039344,Jonathon Brooks,CAR,NO,14,14.9,2,8,0,0,0,1
 2026,REG,WR,00-0039355,Luke McCaffrey,WAS,SEA,3,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039355,Luke McCaffrey,WAS,NYG,5,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039355,Luke McCaffrey,WAS,SF,6,0.0,1,0,0,0,0,0
@@ -2627,6 +2827,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039355,Luke McCaffrey,WAS,NYG,10,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039355,Luke McCaffrey,WAS,CIN,11,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039355,Luke McCaffrey,WAS,ARI,12,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0039356,Ja'Tavion Sanders,CAR,NO,14,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0039359,Cade Stover,HOU,BUF,1,0.8,1,0,0,0,0,0
 2026,REG,TE,00-0039359,Cade Stover,HOU,DAL,4,3.0,1,0,0,0,0,0
 2026,REG,TE,00-0039359,Cade Stover,HOU,TEN,5,0.0,0,0,0,0,0,0
@@ -2635,6 +2836,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0039359,Cade Stover,HOU,CLE,10,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0039359,Cade Stover,HOU,BAL,12,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0039359,Cade Stover,HOU,PIT,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0039359,Cade Stover,HOU,WAS,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039361,Bucky Irving,TB,CIN,1,20.3,7,8,0,0,1,0
 2026,REG,RB,00-0039361,Bucky Irving,TB,CLE,2,13.0,4,17,0,0,0,0
 2026,REG,RB,00-0039361,Bucky Irving,TB,MIN,3,7.8,4,15,0,0,0,0
@@ -2647,6 +2849,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039361,Bucky Irving,TB,DET,11,19.0,4,18,0,0,1,0
 2026,REG,RB,00-0039361,Bucky Irving,TB,CAR,12,29.7,2,15,0,0,2,0
 2026,REG,RB,00-0039361,Bucky Irving,TB,LAC,13,20.8,3,30,0,0,0,1
+2026,REG,RB,00-0039361,Bucky Irving,TB,BAL,14,9.8,4,17,0,0,0,0
 2026,REG,RB,00-0039364,Sione Vaki,DET,NO,1,2.8,1,2,0,0,0,0
 2026,REG,RB,00-0039364,Sione Vaki,DET,BUF,2,3.0,1,1,0,0,0,0
 2026,REG,RB,00-0039364,Sione Vaki,DET,NYJ,3,4.7,1,6,0,0,0,0
@@ -2659,6 +2862,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039364,Sione Vaki,DET,TB,11,1.6,1,1,0,0,0,0
 2026,REG,RB,00-0039364,Sione Vaki,DET,CHI,12,3.5,3,6,0,0,0,0
 2026,REG,RB,00-0039364,Sione Vaki,DET,ATL,13,6.4,1,9,0,0,0,0
+2026,REG,RB,00-0039364,Sione Vaki,DET,TEN,14,6.4,2,7,0,0,0,0
 2026,REG,WR,00-0039365,Jacob Cowing,SF,LA,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039365,Jacob Cowing,SF,MIA,2,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039365,Jacob Cowing,SF,ARI,3,0.0,2,0,0,0,0,0
@@ -2676,8 +2880,10 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039373,Audric Estime,NO,CAR,10,2.1,1,7,0,0,0,0
 2026,REG,RB,00-0039373,Audric Estime,NO,CIN,12,2.1,0,6,0,0,0,0
 2026,REG,RB,00-0039373,Audric Estime,NO,GB,13,10.6,0,19,0,0,0,0
+2026,REG,RB,00-0039373,Audric Estime,NO,CAR,14,0.8,0,4,0,0,0,0
 2026,REG,QB,00-0039376,Spencer Rattler,NO,CIN,12,0.0,0,0,1,0,0,0
 2026,REG,QB,00-0039376,Spencer Rattler,NO,GB,13,13.06,0,4,24,2,0,0
+2026,REG,QB,00-0039376,Spencer Rattler,NO,CAR,14,30.88,0,4,35,2,2,0
 2026,REG,RB,00-0039384,Tyrone Tracy Jr.,NYG,DAL,1,-0.6,0,2,0,0,0,0
 2026,REG,RB,00-0039384,Tyrone Tracy Jr.,NYG,LA,2,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039384,Tyrone Tracy Jr.,NYG,TEN,3,0.3,0,1,0,0,0,0
@@ -2685,6 +2891,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039384,Tyrone Tracy Jr.,NYG,WAS,5,5.1,3,3,0,0,0,0
 2026,REG,RB,00-0039384,Tyrone Tracy Jr.,NYG,NO,6,18.5,3,6,0,0,1,1
 2026,REG,RB,00-0039384,Tyrone Tracy Jr.,NYG,HOU,7,8.7,1,6,0,0,1,0
+2026,REG,RB,00-0039384,Tyrone Tracy Jr.,NYG,SEA,14,2.2,1,4,0,0,0,0
 2026,REG,RB,00-0039391,Kimani Vidal,LAC,LV,2,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039391,Kimani Vidal,LAC,BUF,3,3.0,3,1,0,0,0,0
 2026,REG,RB,00-0039391,Kimani Vidal,LAC,SEA,4,11.6,3,5,0,0,0,1
@@ -2699,7 +2906,9 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0039398,Joe Milton III,PHI,PIT,11,6.34,0,5,21,0,0,0
 2026,REG,QB,00-0039398,Joe Milton III,PHI,DAL,12,30.74,0,3,31,3,1,0
 2026,REG,QB,00-0039398,Joe Milton III,PHI,ARI,13,9.8,0,5,28,2,0,0
+2026,REG,QB,00-0039398,Joe Milton III,PHI,IND,14,1.96,0,2,18,0,0,0
 2026,REG,RB,00-0039405,Jawhar Jordan,HOU,JAX,6,12.0,1,6,0,0,1,0
+2026,REG,RB,00-0039405,Jawhar Jordan,HOU,WAS,14,6.6,3,12,0,0,0,0
 2026,REG,RB,00-0039407,Dylan Laube,LV,MIA,1,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039407,Dylan Laube,LV,LAC,2,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039407,Dylan Laube,LV,NO,3,0.0,0,0,0,0,0,0
@@ -2712,6 +2921,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039407,Dylan Laube,LV,SEA,10,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039407,Dylan Laube,LV,DEN,11,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039407,Dylan Laube,LV,CLE,12,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0039407,Dylan Laube,LV,LAC,14,1.8,1,1,0,0,0,0
 2026,REG,WR,00-0039410,Ryan Flournoy,DAL,NYG,1,4.2,4,0,0,0,0,0
 2026,REG,WR,00-0039410,Ryan Flournoy,DAL,WAS,2,7.3,6,0,0,0,0,0
 2026,REG,WR,00-0039410,Ryan Flournoy,DAL,BAL,3,4.2,8,0,0,0,0,0
@@ -2736,6 +2946,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039424,Devaughn Vele,NO,CHI,11,14.6,7,0,0,0,0,0
 2026,REG,WR,00-0039424,Devaughn Vele,NO,CIN,12,11.7,8,0,0,0,0,1
 2026,REG,WR,00-0039424,Devaughn Vele,NO,GB,13,12.0,5,0,0,0,0,1
+2026,REG,WR,00-0039424,Devaughn Vele,NO,CAR,14,6.1,4,0,0,0,0,0
 2026,REG,WR,00-0039451,Isaiah Williams,NYJ,TEN,1,1.7,1,0,0,0,0,0
 2026,REG,WR,00-0039451,Isaiah Williams,NYJ,GB,2,10.8,6,1,0,0,0,0
 2026,REG,WR,00-0039451,Isaiah Williams,NYJ,DET,3,3.1,2,0,0,0,0,0
@@ -2747,6 +2958,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039451,Isaiah Williams,NYJ,KC,9,0.4,0,1,0,0,0,0
 2026,REG,WR,00-0039451,Isaiah Williams,NYJ,BUF,10,6.4,7,0,0,0,0,0
 2026,REG,WR,00-0039451,Isaiah Williams,NYJ,MIA,12,1.2,2,1,0,0,0,0
+2026,REG,WR,00-0039451,Isaiah Williams,NYJ,DEN,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039471,Frank Gore Jr.,BUF,HOU,1,0.3,0,1,0,0,0,0
 2026,REG,TE,00-0039489,Hayden Rucci,LAC,BUF,3,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0039489,Hayden Rucci,LAC,DEN,5,7.7,1,0,0,0,0,1
@@ -2763,6 +2975,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039491,Jalen Coker,CAR,BAL,11,8.7,7,0,0,0,0,0
 2026,REG,WR,00-0039491,Jalen Coker,CAR,TB,12,28.2,7,0,0,0,0,1
 2026,REG,WR,00-0039491,Jalen Coker,CAR,MIN,13,2.0,5,0,0,0,0,0
+2026,REG,WR,00-0039491,Jalen Coker,CAR,NO,14,17.0,9,0,0,0,0,0
 2026,REG,TE,00-0039518,Treyton Welch,NO,DET,1,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0039518,Treyton Welch,NO,ATL,4,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0039530,Brevyn Spann-Ford,DAL,NYG,1,3.4,2,0,0,0,0,0
@@ -2790,8 +3003,10 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039589,Kameron Johnson,TB,CHI,9,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039589,Kameron Johnson,TB,DET,11,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039589,Kameron Johnson,TB,LAC,13,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0039589,Kameron Johnson,TB,BAL,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039603,British Brooks,HOU,CIN,2,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0039648,David Martin-Robinson,TEN,CIN,8,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0039648,David Martin-Robinson,TEN,DET,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039652,Jabari Small,DET,MIA,9,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0039686,Colson Yankoff,WAS,PHI,1,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0039686,Colson Yankoff,WAS,DAL,2,2.4,1,0,0,0,0,0
@@ -2804,6 +3019,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0039686,Colson Yankoff,WAS,CIN,11,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0039686,Colson Yankoff,WAS,ARI,12,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0039686,Colson Yankoff,WAS,TEN,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0039686,Colson Yankoff,WAS,HOU,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039703,Cody Schrader,DEN,KC,8,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039703,Cody Schrader,DEN,CAR,9,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039703,Cody Schrader,DEN,LV,11,0.3,0,1,0,0,0,0
@@ -2824,6 +3040,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0039732,Bo Nix,DEN,LV,11,11.5,0,6,35,1,0,0
 2026,REG,QB,00-0039732,Bo Nix,DEN,PIT,12,1.46,0,1,40,0,0,0
 2026,REG,QB,00-0039732,Bo Nix,DEN,MIA,13,22.42,0,2,27,3,0,0
+2026,REG,QB,00-0039732,Bo Nix,DEN,NYJ,14,17.16,0,5,37,1,0,0
 2026,REG,RB,00-0039738,Blake Corum,LA,SF,1,5.4,0,10,0,0,0,0
 2026,REG,RB,00-0039738,Blake Corum,LA,NYG,2,10.2,1,12,0,0,0,0
 2026,REG,RB,00-0039738,Blake Corum,LA,DEN,3,3.5,4,6,0,0,0,0
@@ -2836,6 +3053,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039738,Blake Corum,LA,ARI,10,20.9,4,17,0,0,1,0
 2026,REG,RB,00-0039738,Blake Corum,LA,GB,12,28.5,3,32,0,0,1,0
 2026,REG,RB,00-0039738,Blake Corum,LA,KC,13,13.0,2,19,0,0,0,0
+2026,REG,RB,00-0039738,Blake Corum,LA,SF,14,12.1,1,11,0,0,0,0
 2026,REG,WR,00-0039739,Roman Wilson,PIT,ATL,1,5.6,6,0,0,0,0,0
 2026,REG,WR,00-0039739,Roman Wilson,PIT,NE,2,7.8,6,0,0,0,0,0
 2026,REG,WR,00-0039739,Roman Wilson,PIT,CIN,3,15.0,6,0,0,0,0,1
@@ -2844,6 +3062,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039739,Roman Wilson,PIT,PHI,11,7.3,6,0,0,0,0,0
 2026,REG,WR,00-0039739,Roman Wilson,PIT,DEN,12,4.7,1,0,0,0,0,0
 2026,REG,WR,00-0039739,Roman Wilson,PIT,HOU,13,4.1,1,0,0,0,0,0
+2026,REG,WR,00-0039739,Roman Wilson,PIT,JAX,14,3.0,1,0,0,0,0,0
 2026,REG,RB,00-0039746,Will Shipley,PHI,WAS,1,2.2,1,2,0,0,0,0
 2026,REG,RB,00-0039746,Will Shipley,PHI,TEN,2,4.9,2,7,0,0,0,0
 2026,REG,RB,00-0039746,Will Shipley,PHI,CHI,3,2.1,2,0,0,0,0,0
@@ -2852,6 +3071,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039746,Will Shipley,PHI,PIT,11,0.9,0,4,0,0,0,0
 2026,REG,RB,00-0039746,Will Shipley,PHI,DAL,12,4.6,1,10,0,0,0,0
 2026,REG,RB,00-0039746,Will Shipley,PHI,ARI,13,3.1,1,6,0,0,0,0
+2026,REG,RB,00-0039746,Will Shipley,PHI,IND,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039751,Jordan Whittington,LA,SF,1,1.8,1,0,0,0,0,0
 2026,REG,WR,00-0039751,Jordan Whittington,LA,PHI,4,1.4,2,0,0,0,0,0
 2026,REG,WR,00-0039751,Jordan Whittington,LA,BUF,5,0.0,0,0,0,0,0,0
@@ -2865,6 +3085,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039792,Devontez Walker,BAL,CLE,6,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0039792,Devontez Walker,BAL,CAR,11,10.4,1,0,0,0,0,0
 2026,REG,WR,00-0039792,Devontez Walker,BAL,HOU,12,6.7,1,0,0,0,0,0
+2026,REG,WR,00-0039792,Devontez Walker,BAL,TB,14,2.4,3,1,0,0,0,0
 2026,REG,TE,00-0039793,AJ Barner,SEA,NE,1,3.3,2,0,0,0,0,0
 2026,REG,TE,00-0039793,AJ Barner,SEA,ARI,2,7.9,1,1,0,0,1,0
 2026,REG,TE,00-0039793,AJ Barner,SEA,WAS,3,11.9,9,0,0,0,0,0
@@ -2877,6 +3098,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0039793,AJ Barner,SEA,LV,10,4.9,3,0,0,0,0,0
 2026,REG,TE,00-0039793,AJ Barner,SEA,SF,12,5.6,6,0,0,0,0,0
 2026,REG,TE,00-0039793,AJ Barner,SEA,DAL,13,16.6,2,3,0,0,2,0
+2026,REG,TE,00-0039793,AJ Barner,SEA,NYG,14,2.0,2,0,0,0,0,0
 2026,REG,RB,00-0039794,Braelon Allen,NYJ,TEN,1,4.0,1,10,0,0,0,0
 2026,REG,RB,00-0039794,Braelon Allen,NYJ,GB,2,8.5,1,5,0,0,1,0
 2026,REG,RB,00-0039794,Braelon Allen,NYJ,DET,3,4.7,3,4,0,0,0,0
@@ -2889,6 +3111,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039794,Braelon Allen,NYJ,BUF,10,5.6,1,8,0,0,0,0
 2026,REG,RB,00-0039794,Braelon Allen,NYJ,LAC,11,9.4,1,16,0,0,0,0
 2026,REG,RB,00-0039794,Braelon Allen,NYJ,MIA,12,8.4,2,13,0,0,0,0
+2026,REG,RB,00-0039794,Braelon Allen,NYJ,DEN,14,8.3,3,16,0,0,0,0
 2026,REG,RB,00-0039796,Rasheen Ali,BAL,IND,1,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039796,Rasheen Ali,BAL,NO,2,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039796,Rasheen Ali,BAL,DAL,3,0.0,0,0,0,0,0,0
@@ -2898,6 +3121,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039796,Rasheen Ali,BAL,BUF,8,0.5,0,2,0,0,0,0
 2026,REG,RB,00-0039796,Rasheen Ali,BAL,JAX,9,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039796,Rasheen Ali,BAL,HOU,12,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0039796,Rasheen Ali,BAL,TB,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039798,Isaiah Davis,NYJ,GB,2,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039798,Isaiah Davis,NYJ,DET,3,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039798,Isaiah Davis,NYJ,CHI,4,0.0,0,0,0,0,0,0
@@ -2909,6 +3133,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039798,Isaiah Davis,NYJ,BUF,10,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039798,Isaiah Davis,NYJ,LAC,11,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039798,Isaiah Davis,NYJ,MIA,12,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0039798,Isaiah Davis,NYJ,DEN,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039811,MarShawn Lloyd,GB,MIN,1,3.7,1,13,0,0,0,0
 2026,REG,RB,00-0039811,MarShawn Lloyd,GB,NYJ,2,8.6,2,6,0,0,0,1
 2026,REG,RB,00-0039811,MarShawn Lloyd,GB,ATL,3,3.8,3,4,0,0,0,0
@@ -2931,6 +3156,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039816,Anthony Gould,IND,MIA,10,4.8,4,0,0,0,0,0
 2026,REG,WR,00-0039816,Anthony Gould,IND,HOU,11,6.8,3,0,0,0,0,0
 2026,REG,WR,00-0039816,Anthony Gould,IND,NYG,12,7.1,2,0,0,0,0,0
+2026,REG,WR,00-0039816,Anthony Gould,IND,PHI,14,11.4,5,0,0,0,0,1
 2026,REG,TE,00-0039843,Qadir Ismail,CHI,JAX,13,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0039847,Theo Johnson,NYG,DAL,1,1.9,1,0,0,0,0,0
 2026,REG,TE,00-0039847,Theo Johnson,NYG,LA,2,0.0,4,0,0,0,0,0
@@ -2947,6 +3173,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039849,Marvin Harrison Jr.,HOU,LAC,9,4.0,3,0,0,0,0,0
 2026,REG,WR,00-0039849,Marvin Harrison Jr.,HOU,BAL,12,16.3,4,0,0,0,0,1
 2026,REG,WR,00-0039849,Marvin Harrison Jr.,HOU,PIT,13,8.8,6,0,0,0,0,0
+2026,REG,WR,00-0039849,Marvin Harrison Jr.,HOU,WAS,14,8.8,8,0,0,0,0,0
 2026,REG,QB,00-0039851,Drake Maye,NE,SEA,1,9.82,0,7,33,1,0,0
 2026,REG,QB,00-0039851,Drake Maye,NE,PIT,2,8.02,0,4,22,0,0,0
 2026,REG,QB,00-0039851,Drake Maye,NE,JAX,3,3.76,0,4,25,0,0,0
@@ -2959,6 +3186,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0039851,Drake Maye,NE,DET,10,3.02,0,1,4,0,0,0
 2026,REG,WR,00-0039855,Jalen McMillan,TB,MIN,3,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0039855,Jalen McMillan,TB,LAC,13,0.0,2,0,0,0,0,0
+2026,REG,WR,00-0039855,Jalen McMillan,TB,BAL,14,11.2,4,0,0,0,0,1
 2026,REG,WR,00-0039868,Troy Franklin,DEN,KC,1,0.5,1,1,0,0,0,0
 2026,REG,WR,00-0039868,Troy Franklin,DEN,JAX,2,3.7,2,0,0,0,0,0
 2026,REG,WR,00-0039868,Troy Franklin,DEN,LA,3,3.1,1,0,0,0,0,0
@@ -2970,6 +3198,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039868,Troy Franklin,DEN,LV,11,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0039868,Troy Franklin,DEN,PIT,12,1.1,1,0,0,0,0,0
 2026,REG,WR,00-0039868,Troy Franklin,DEN,MIA,13,2.4,3,0,0,0,0,0
+2026,REG,WR,00-0039868,Troy Franklin,DEN,NYJ,14,4.7,1,0,0,0,0,0
 2026,REG,RB,00-0039874,Jaylen Wright,MIA,LV,1,-0.1,0,1,0,0,0,0
 2026,REG,RB,00-0039874,Jaylen Wright,MIA,SF,2,1.1,0,2,0,0,0,0
 2026,REG,RB,00-0039874,Jaylen Wright,MIA,MIN,4,0.7,0,5,0,0,0,0
@@ -2980,6 +3209,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039874,Jaylen Wright,MIA,BUF,11,1.0,0,5,0,0,0,0
 2026,REG,RB,00-0039874,Jaylen Wright,MIA,NYJ,12,1.1,1,2,0,0,0,0
 2026,REG,RB,00-0039874,Jaylen Wright,MIA,DEN,13,2.4,3,4,0,0,0,0
+2026,REG,RB,00-0039874,Jaylen Wright,MIA,CHI,14,14.7,3,9,0,0,1,0
 2026,REG,RB,00-0039875,Ray Davis,BUF,HOU,1,0.3,0,1,0,0,0,0
 2026,REG,RB,00-0039875,Ray Davis,BUF,DET,2,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0039875,Ray Davis,BUF,NE,4,1.7,1,1,0,0,0,0
@@ -2991,6 +3221,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0039875,Ray Davis,BUF,MIA,11,1.9,2,1,0,0,0,0
 2026,REG,RB,00-0039875,Ray Davis,BUF,KC,12,0.6,1,4,0,0,0,0
 2026,REG,RB,00-0039875,Ray Davis,BUF,NE,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0039875,Ray Davis,BUF,GB,14,0.6,0,1,0,0,0,0
 2026,REG,WR,00-0039880,Malik Washington,MIA,LV,1,6.3,8,0,0,0,0,0
 2026,REG,WR,00-0039880,Malik Washington,MIA,SF,2,8.7,5,1,0,0,0,0
 2026,REG,WR,00-0039880,Malik Washington,MIA,KC,3,11.1,10,2,0,0,0,0
@@ -3010,6 +3241,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039890,Adonai Mitchell,NYJ,BUF,10,8.9,8,0,0,0,0,0
 2026,REG,WR,00-0039890,Adonai Mitchell,NYJ,LAC,11,5.0,3,0,0,0,0,0
 2026,REG,WR,00-0039890,Adonai Mitchell,NYJ,MIA,12,15.5,4,0,0,0,0,1
+2026,REG,WR,00-0039890,Adonai Mitchell,NYJ,DEN,14,7.1,6,0,0,0,0,1
 2026,REG,WR,00-0039893,Brian Thomas Jr.,JAX,CLE,1,7.0,3,0,0,0,0,0
 2026,REG,WR,00-0039893,Brian Thomas Jr.,JAX,DEN,2,7.0,8,0,0,0,0,0
 2026,REG,WR,00-0039893,Brian Thomas Jr.,JAX,NE,3,1.8,1,0,0,0,0,0
@@ -3021,6 +3253,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039893,Brian Thomas Jr.,JAX,NYG,11,8.8,3,0,0,0,0,1
 2026,REG,WR,00-0039893,Brian Thomas Jr.,JAX,TEN,12,1.7,2,0,0,0,0,0
 2026,REG,WR,00-0039893,Brian Thomas Jr.,JAX,CHI,13,0.0,3,0,0,0,0,0
+2026,REG,WR,00-0039893,Brian Thomas Jr.,JAX,PIT,14,2.0,4,0,0,0,0,0
 2026,REG,WR,00-0039894,Xavier Worthy,KC,DEN,1,4.8,6,0,0,0,0,0
 2026,REG,WR,00-0039894,Xavier Worthy,KC,IND,2,13.5,7,0,0,0,0,1
 2026,REG,WR,00-0039894,Xavier Worthy,KC,MIA,3,4.0,2,0,0,0,0,0
@@ -3033,6 +3266,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039894,Xavier Worthy,KC,ARI,11,11.8,4,0,0,0,0,1
 2026,REG,WR,00-0039894,Xavier Worthy,KC,BUF,12,0.0,3,0,0,0,0,0
 2026,REG,WR,00-0039894,Xavier Worthy,KC,LA,13,8.5,4,0,0,0,0,0
+2026,REG,WR,00-0039894,Xavier Worthy,KC,CIN,14,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0039901,Keon Coleman,BUF,HOU,1,1.1,1,0,0,0,0,0
 2026,REG,WR,00-0039901,Keon Coleman,BUF,DET,2,12.3,6,0,0,0,0,0
 2026,REG,WR,00-0039901,Keon Coleman,BUF,LAC,3,4.7,2,0,0,0,0,0
@@ -3044,6 +3278,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039901,Keon Coleman,BUF,NYJ,10,2.1,3,0,0,0,0,0
 2026,REG,WR,00-0039901,Keon Coleman,BUF,MIA,11,3.7,4,0,0,0,0,0
 2026,REG,WR,00-0039901,Keon Coleman,BUF,KC,12,0.0,1,0,0,0,0,0
+2026,REG,WR,00-0039901,Keon Coleman,BUF,GB,14,2.5,4,0,0,0,0,0
 2026,REG,QB,00-0039910,Jayden Daniels,WAS,PHI,1,17.66,0,5,34,2,0,0
 2026,REG,QB,00-0039910,Jayden Daniels,WAS,DAL,2,14.74,0,7,17,1,0,0
 2026,REG,QB,00-0039910,Jayden Daniels,WAS,NYG,5,32.26,0,9,25,0,2,0
@@ -3054,6 +3289,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0039910,Jayden Daniels,WAS,CIN,11,17.06,0,6,35,0,0,0
 2026,REG,QB,00-0039910,Jayden Daniels,WAS,ARI,12,7.1,0,5,30,0,0,0
 2026,REG,QB,00-0039910,Jayden Daniels,WAS,TEN,13,0.4,0,1,4,0,0,0
+2026,REG,QB,00-0039910,Jayden Daniels,WAS,HOU,14,14.66,0,9,17,1,0,0
 2026,REG,TE,00-0039912,Ben Sinnott,WAS,DAL,2,1.6,1,0,0,0,0,0
 2026,REG,TE,00-0039912,Ben Sinnott,WAS,SEA,3,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0039912,Ben Sinnott,WAS,NYG,5,0.0,0,0,0,0,0,0
@@ -3068,6 +3304,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039915,Ladd McConkey,LAC,NYJ,11,20.7,8,0,0,0,0,2
 2026,REG,WR,00-0039915,Ladd McConkey,LAC,NE,12,5.8,6,0,0,0,0,0
 2026,REG,WR,00-0039915,Ladd McConkey,LAC,TB,13,17.2,9,0,0,0,0,0
+2026,REG,WR,00-0039915,Ladd McConkey,LAC,LV,14,18.0,7,0,0,0,0,1
 2026,REG,QB,00-0039917,Michael Penix Jr.,ATL,GB,3,14.04,0,2,25,1,0,0
 2026,REG,QB,00-0039917,Michael Penix Jr.,ATL,NO,4,12.72,0,2,20,1,0,0
 2026,REG,QB,00-0039917,Michael Penix Jr.,ATL,BAL,5,14.4,0,2,32,1,0,0
@@ -3087,6 +3324,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0039918,Caleb Williams,CHI,NO,11,14.34,0,4,23,2,0,0
 2026,REG,QB,00-0039918,Caleb Williams,CHI,DET,12,25.3,0,3,44,2,0,0
 2026,REG,QB,00-0039918,Caleb Williams,CHI,JAX,13,21.16,0,3,34,3,0,0
+2026,REG,QB,00-0039918,Caleb Williams,CHI,MIA,14,16.88,0,5,25,2,0,0
 2026,REG,WR,00-0039919,Rome Odunze,CHI,CAR,1,7.2,3,0,0,0,0,0
 2026,REG,WR,00-0039919,Rome Odunze,CHI,MIN,2,7.3,4,0,0,0,0,0
 2026,REG,WR,00-0039919,Rome Odunze,CHI,PHI,3,7.4,6,0,0,0,0,0
@@ -3099,6 +3337,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039919,Rome Odunze,CHI,NO,11,8.5,4,0,0,0,0,0
 2026,REG,WR,00-0039919,Rome Odunze,CHI,DET,12,26.7,9,0,0,0,0,2
 2026,REG,WR,00-0039919,Rome Odunze,CHI,JAX,13,29.9,7,0,0,0,0,2
+2026,REG,WR,00-0039919,Rome Odunze,CHI,MIA,14,10.3,6,0,0,0,0,0
 2026,REG,WR,00-0039920,Malachi Corley,CLE,JAX,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039920,Malachi Corley,CLE,TB,2,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0039920,Malachi Corley,CLE,CAR,3,0.0,0,0,0,0,0,0
@@ -3110,6 +3349,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0039920,Malachi Corley,CLE,NO,9,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0039920,Malachi Corley,CLE,HOU,10,6.7,3,0,0,0,0,0
 2026,REG,WR,00-0039920,Malachi Corley,CLE,LV,12,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0039920,Malachi Corley,CLE,ATL,14,1.5,1,0,0,0,0,0
 2026,REG,QB,00-0039923,J.J. McCarthy,NYG,WAS,5,0.2,0,2,0,0,0,0
 2026,REG,QB,00-0039923,J.J. McCarthy,NYG,NO,6,16.32,0,2,21,1,0,0
 2026,REG,QB,00-0039923,J.J. McCarthy,NYG,HOU,7,10.18,0,1,28,0,0,0
@@ -3118,6 +3358,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0039923,J.J. McCarthy,NYG,JAX,11,14.22,0,7,38,1,0,0
 2026,REG,QB,00-0039923,J.J. McCarthy,NYG,IND,12,12.62,0,3,22,1,0,0
 2026,REG,QB,00-0039923,J.J. McCarthy,NYG,SF,13,14.02,0,2,34,2,0,0
+2026,REG,QB,00-0039923,J.J. McCarthy,NYG,SEA,14,12.14,0,2,30,1,0,0
 2026,REG,WR,00-0040009,Savion Williams,GB,DAL,6,8.1,4,2,0,0,0,0
 2026,REG,WR,00-0040009,Savion Williams,GB,DET,7,8.1,3,2,0,0,0,0
 2026,REG,WR,00-0040009,Savion Williams,GB,CAR,8,3.3,2,1,0,0,0,0
@@ -3125,10 +3366,12 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040009,Savion Williams,GB,MIN,10,4.7,2,0,0,0,0,0
 2026,REG,WR,00-0040009,Savion Williams,GB,LA,12,3.1,3,2,0,0,0,0
 2026,REG,WR,00-0040009,Savion Williams,GB,NO,13,3.1,1,1,0,0,0,0
+2026,REG,WR,00-0040009,Savion Williams,GB,BUF,14,9.2,5,3,0,0,0,0
 2026,REG,QB,00-0040014,Kyle McCord,MIA,IND,10,12.76,0,2,32,0,1,0
 2026,REG,QB,00-0040014,Kyle McCord,MIA,BUF,11,2.98,0,2,33,0,0,0
 2026,REG,QB,00-0040014,Kyle McCord,MIA,NYJ,12,9.82,0,1,40,1,0,0
 2026,REG,QB,00-0040014,Kyle McCord,MIA,DEN,13,10.78,0,1,25,1,0,0
+2026,REG,QB,00-0040014,Kyle McCord,MIA,CHI,14,18.1,0,4,44,1,0,0
 2026,REG,RB,00-0040021,Phil Mafah,NYG,SF,13,2.1,0,6,0,0,0,0
 2026,REG,WR,00-0040024,Darius Cooper,PHI,WAS,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040024,Darius Cooper,PHI,TEN,2,10.6,3,0,0,0,0,1
@@ -3142,9 +3385,12 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040024,Darius Cooper,PHI,PIT,11,9.9,5,0,0,0,0,0
 2026,REG,WR,00-0040024,Darius Cooper,PHI,DAL,12,2.4,2,0,0,0,0,0
 2026,REG,WR,00-0040024,Darius Cooper,PHI,ARI,13,11.0,5,0,0,0,0,1
+2026,REG,WR,00-0040024,Darius Cooper,PHI,IND,14,2.2,3,0,0,0,0,0
 2026,REG,RB,00-0040039,Amar Johnson,LAC,TB,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0040039,Amar Johnson,LAC,LV,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040049,Josh Kelly,HOU,PIT,13,1.7,1,0,0,0,0,0
 2026,REG,TE,00-0040058,Nick Kallerup,SEA,DAL,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0040058,Nick Kallerup,SEA,NYG,14,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040075,LaJohntay Wester,BAL,IND,1,3.5,2,0,0,0,0,0
 2026,REG,WR,00-0040075,LaJohntay Wester,BAL,NO,2,2.4,2,0,0,0,0,0
 2026,REG,WR,00-0040075,LaJohntay Wester,BAL,DAL,3,0.0,0,0,0,0,0,0
@@ -3167,6 +3413,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040081,Jake Briningstool,KC,ARI,11,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040081,Jake Briningstool,KC,BUF,12,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040081,Jake Briningstool,KC,LA,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0040081,Jake Briningstool,KC,CIN,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040122,Ashton Jeanty,LV,MIA,1,32.7,6,23,0,0,0,2
 2026,REG,RB,00-0040122,Ashton Jeanty,LV,LAC,2,10.3,7,21,0,0,0,0
 2026,REG,RB,00-0040122,Ashton Jeanty,LV,NO,3,12.3,3,19,0,0,0,0
@@ -3179,6 +3426,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040122,Ashton Jeanty,LV,SEA,10,10.4,4,9,0,0,0,0
 2026,REG,RB,00-0040122,Ashton Jeanty,LV,DEN,11,27.9,8,11,0,0,0,1
 2026,REG,RB,00-0040122,Ashton Jeanty,LV,CLE,12,13.8,3,15,0,0,0,0
+2026,REG,RB,00-0040122,Ashton Jeanty,LV,LAC,14,12.5,9,16,1,0,0,0
 2026,REG,WR,00-0040124,Tetairoa McMillan,CAR,CHI,1,10.5,8,0,0,0,0,0
 2026,REG,WR,00-0040124,Tetairoa McMillan,CAR,ATL,2,15.1,10,0,0,0,0,0
 2026,REG,WR,00-0040124,Tetairoa McMillan,CAR,CLE,3,3.7,5,0,0,0,0,0
@@ -3191,6 +3439,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040124,Tetairoa McMillan,CAR,BAL,11,19.1,9,0,0,0,0,1
 2026,REG,WR,00-0040124,Tetairoa McMillan,CAR,TB,12,13.7,6,0,0,0,0,0
 2026,REG,WR,00-0040124,Tetairoa McMillan,CAR,MIN,13,22.4,10,0,0,0,0,1
+2026,REG,WR,00-0040124,Tetairoa McMillan,CAR,NO,14,18.1,6,0,0,0,0,1
 2026,REG,TE,00-0040126,Colston Loveland,CHI,CAR,1,0.0,2,0,0,0,0,0
 2026,REG,TE,00-0040126,Colston Loveland,CHI,MIN,2,1.3,3,0,0,0,0,0
 2026,REG,TE,00-0040126,Colston Loveland,CHI,PHI,3,7.1,4,0,0,0,0,0
@@ -3212,6 +3461,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040128,Tyler Warren,IND,MIA,10,2.4,3,1,0,0,0,0
 2026,REG,TE,00-0040128,Tyler Warren,IND,HOU,11,3.2,5,0,0,0,0,0
 2026,REG,TE,00-0040128,Tyler Warren,IND,NYG,12,12.3,9,0,0,0,0,0
+2026,REG,TE,00-0040128,Tyler Warren,IND,PHI,14,6.4,6,0,0,0,0,0
 2026,REG,WR,00-0040129,Emeka Egbuka,TB,CIN,1,11.3,6,0,0,0,0,0
 2026,REG,WR,00-0040129,Emeka Egbuka,TB,CLE,2,10.3,5,1,0,0,0,1
 2026,REG,WR,00-0040129,Emeka Egbuka,TB,MIN,3,11.2,9,0,0,0,0,0
@@ -3222,6 +3472,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040129,Emeka Egbuka,TB,DET,11,3.8,5,0,0,0,0,0
 2026,REG,WR,00-0040129,Emeka Egbuka,TB,CAR,12,20.4,9,0,0,0,0,1
 2026,REG,WR,00-0040129,Emeka Egbuka,TB,LAC,13,10.7,7,0,1,0,0,0
+2026,REG,WR,00-0040129,Emeka Egbuka,TB,BAL,14,8.9,6,0,0,0,0,0
 2026,REG,WR,00-0040131,Kyle Williams,NE,SEA,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040131,Kyle Williams,NE,PIT,2,2.0,2,0,0,0,0,0
 2026,REG,WR,00-0040131,Kyle Williams,NE,JAX,3,4.4,3,0,0,0,0,0
@@ -3242,6 +3493,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040134,Pat Bryant,DEN,LV,11,6.2,4,0,0,0,0,0
 2026,REG,WR,00-0040134,Pat Bryant,DEN,PIT,12,8.2,7,0,0,0,0,0
 2026,REG,WR,00-0040134,Pat Bryant,DEN,MIA,13,31.5,8,0,0,0,0,2
+2026,REG,WR,00-0040134,Pat Bryant,DEN,NYJ,14,17.9,6,0,0,0,0,1
 2026,REG,WR,00-0040138,Jaylin Noel,HOU,BUF,1,7.3,2,0,0,0,0,0
 2026,REG,WR,00-0040138,Jaylin Noel,HOU,CIN,2,5.4,5,1,0,0,0,0
 2026,REG,WR,00-0040138,Jaylin Noel,HOU,IND,3,4.5,2,1,0,0,0,0
@@ -3267,6 +3519,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040154,Tai Felton,MIN,SF,11,10.2,12,0,0,0,0,0
 2026,REG,WR,00-0040154,Tai Felton,MIN,ATL,12,1.1,1,1,0,0,0,0
 2026,REG,WR,00-0040154,Tai Felton,MIN,CAR,13,8.5,3,1,0,0,0,0
+2026,REG,WR,00-0040154,Tai Felton,MIN,NE,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040162,Dylan Sampson,CLE,JAX,1,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040162,Dylan Sampson,CLE,TEN,7,10.7,3,6,0,0,0,0
 2026,REG,RB,00-0040162,Dylan Sampson,CLE,PIT,8,12.9,8,1,0,0,0,0
@@ -3274,6 +3527,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040162,Dylan Sampson,CLE,HOU,10,7.7,6,4,0,0,0,0
 2026,REG,RB,00-0040162,Dylan Sampson,CLE,LV,12,6.1,5,3,0,0,0,0
 2026,REG,RB,00-0040162,Dylan Sampson,CLE,CIN,13,10.1,2,4,0,0,1,0
+2026,REG,RB,00-0040162,Dylan Sampson,CLE,ATL,14,16.1,6,10,0,0,0,0
 2026,REG,WR,00-0040164,Jaylin Lane,WAS,PHI,1,1.4,1,0,0,0,0,0
 2026,REG,WR,00-0040164,Jaylin Lane,WAS,DAL,2,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040164,Jaylin Lane,WAS,SEA,3,3.1,1,0,0,0,0,0
@@ -3290,6 +3544,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040170,Elic Ayomanor,TEN,DAL,11,5.7,3,0,0,0,0,0
 2026,REG,WR,00-0040170,Elic Ayomanor,TEN,JAX,12,10.8,4,0,0,0,0,1
 2026,REG,WR,00-0040170,Elic Ayomanor,TEN,WAS,13,10.4,2,0,0,0,0,1
+2026,REG,WR,00-0040170,Elic Ayomanor,TEN,DET,14,7.9,4,1,0,0,0,0
 2026,REG,WR,00-0040172,Jordan Watkins,SF,ARI,3,8.0,2,0,0,0,0,0
 2026,REG,WR,00-0040172,Jordan Watkins,SF,WAS,6,3.2,1,0,0,0,0,0
 2026,REG,WR,00-0040172,Jordan Watkins,SF,ATL,7,8.6,6,0,0,0,0,0
@@ -3297,6 +3552,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040172,Jordan Watkins,SF,DAL,10,6.9,3,0,0,0,0,0
 2026,REG,WR,00-0040172,Jordan Watkins,SF,MIN,11,2.9,1,0,0,0,0,0
 2026,REG,WR,00-0040172,Jordan Watkins,SF,NYG,13,6.9,3,1,0,0,0,0
+2026,REG,WR,00-0040172,Jordan Watkins,SF,LA,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040177,Jordan James,SF,MIA,2,1.5,0,4,0,0,0,0
 2026,REG,RB,00-0040177,Jordan James,SF,SEA,5,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040177,Jordan James,SF,WAS,6,0.0,0,0,0,0,0,0
@@ -3306,14 +3562,17 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040177,Jordan James,SF,MIN,11,0.7,0,2,0,0,0,0
 2026,REG,RB,00-0040177,Jordan James,SF,SEA,12,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040177,Jordan James,SF,NYG,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0040177,Jordan James,SF,LA,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040179,DJ Giddens,IND,JAX,8,4.3,0,6,0,0,0,0
 2026,REG,RB,00-0040179,DJ Giddens,IND,HOU,11,2.6,1,1,0,0,0,0
 2026,REG,RB,00-0040179,DJ Giddens,IND,NYG,12,0.2,0,1,0,0,0,0
+2026,REG,RB,00-0040179,DJ Giddens,IND,PHI,14,1.8,1,3,0,0,0,0
 2026,REG,WR,00-0040184,KeAndre Lambert-Smith,LAC,KC,6,6.2,9,0,0,0,0,0
 2026,REG,WR,00-0040184,KeAndre Lambert-Smith,LAC,LA,8,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040184,KeAndre Lambert-Smith,LAC,HOU,9,6.0,4,0,0,0,0,0
 2026,REG,WR,00-0040184,KeAndre Lambert-Smith,LAC,NE,12,3.4,3,0,0,0,0,0
 2026,REG,WR,00-0040184,KeAndre Lambert-Smith,LAC,TB,13,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0040184,KeAndre Lambert-Smith,LAC,LV,14,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0040187,Mitchell Evans,CAR,CHI,1,1.9,2,0,0,0,0,0
 2026,REG,TE,00-0040187,Mitchell Evans,CAR,ATL,2,2.3,1,0,0,0,0,0
 2026,REG,TE,00-0040187,Mitchell Evans,CAR,CLE,3,6.6,3,0,0,0,0,0
@@ -3326,6 +3585,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040187,Mitchell Evans,CAR,BAL,11,15.4,5,0,0,0,0,1
 2026,REG,TE,00-0040187,Mitchell Evans,CAR,TB,12,10.9,4,0,0,0,0,1
 2026,REG,TE,00-0040187,Mitchell Evans,CAR,MIN,13,4.7,2,0,0,0,0,0
+2026,REG,TE,00-0040187,Mitchell Evans,CAR,NO,14,1.9,1,0,0,0,0,0
 2026,REG,TE,00-0040189,Oronde Gadsden II,LAC,ARI,1,5.2,2,0,0,0,0,0
 2026,REG,TE,00-0040189,Oronde Gadsden II,LAC,LV,2,9.8,2,0,0,0,0,1
 2026,REG,TE,00-0040189,Oronde Gadsden II,LAC,BUF,3,0.0,3,0,0,0,0,0
@@ -3337,6 +3597,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040189,Oronde Gadsden II,LAC,BAL,10,1.7,1,0,0,0,0,0
 2026,REG,TE,00-0040189,Oronde Gadsden II,LAC,NE,12,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0040189,Oronde Gadsden II,LAC,TB,13,0.0,1,0,0,0,0,0
+2026,REG,TE,00-0040189,Oronde Gadsden II,LAC,LV,14,10.3,2,0,0,0,0,1
 2026,REG,TE,00-0040194,Jackson Hawes,BUF,LAC,3,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0040194,Jackson Hawes,BUF,LA,5,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040194,Jackson Hawes,BUF,LV,6,0.0,0,0,0,0,0,0
@@ -3366,6 +3627,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040208,Tahj Brooks,CIN,WAS,11,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040208,Tahj Brooks,CIN,NO,12,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040208,Tahj Brooks,CIN,CLE,13,1.8,0,5,0,0,0,0
+2026,REG,RB,00-0040208,Tahj Brooks,CIN,KC,14,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040215,Gavin Bartholomew,MIN,MIA,4,1.4,1,0,0,0,0,0
 2026,REG,TE,00-0040215,Gavin Bartholomew,MIN,NO,5,8.3,6,0,0,0,0,0
 2026,REG,TE,00-0040215,Gavin Bartholomew,MIN,IND,7,2.7,1,0,0,0,0,0
@@ -3376,6 +3638,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040225,Thomas Fidone II,NYG,NO,6,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040225,Thomas Fidone II,NYG,HOU,7,3.9,1,0,0,0,0,0
 2026,REG,TE,00-0040225,Thomas Fidone II,NYG,IND,12,1.8,2,0,0,0,0,0
+2026,REG,TE,00-0040225,Thomas Fidone II,NYG,SEA,14,0.0,1,0,0,0,0,0
 2026,REG,QB,00-0040234,Quinn Ewers,JAX,IND,8,0.32,0,0,3,0,0,0
 2026,REG,RB,00-0040236,Kyle Monangai,CHI,CAR,1,20.4,2,10,0,0,1,0
 2026,REG,RB,00-0040236,Kyle Monangai,CHI,MIN,2,7.8,2,10,0,0,0,0
@@ -3384,6 +3647,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040236,Kyle Monangai,CHI,NO,11,1.8,1,8,0,0,0,0
 2026,REG,RB,00-0040236,Kyle Monangai,CHI,DET,12,15.9,2,8,0,0,2,0
 2026,REG,RB,00-0040236,Kyle Monangai,CHI,JAX,13,7.8,1,12,0,0,0,0
+2026,REG,RB,00-0040236,Kyle Monangai,CHI,MIA,14,16.2,2,21,0,0,1,0
 2026,REG,WR,00-0040237,Tez Johnson,TB,CIN,1,-0.4,1,1,0,0,0,0
 2026,REG,WR,00-0040237,Tez Johnson,TB,CLE,2,5.9,4,0,0,0,0,0
 2026,REG,WR,00-0040237,Tez Johnson,TB,MIN,3,1.8,2,0,0,0,0,0
@@ -3396,6 +3660,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040237,Tez Johnson,TB,DET,11,3.7,3,0,0,0,0,0
 2026,REG,WR,00-0040237,Tez Johnson,TB,CAR,12,3.3,3,0,0,0,0,0
 2026,REG,WR,00-0040237,Tez Johnson,TB,LAC,13,-0.9,0,2,0,0,0,0
+2026,REG,WR,00-0040237,Tez Johnson,TB,BAL,14,3.4,4,0,0,0,0,0
 2026,REG,RB,00-0040238,LeQuint Allen Jr.,JAX,DEN,2,0.0,1,0,0,0,0,0
 2026,REG,RB,00-0040238,LeQuint Allen Jr.,JAX,NE,3,2.9,2,0,0,0,0,0
 2026,REG,RB,00-0040238,LeQuint Allen Jr.,JAX,CIN,4,0.0,0,0,0,0,0,0
@@ -3406,6 +3671,8 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040238,LeQuint Allen Jr.,JAX,TEN,10,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040238,LeQuint Allen Jr.,JAX,NYG,11,0.9,1,0,0,0,0,0
 2026,REG,RB,00-0040238,LeQuint Allen Jr.,JAX,TEN,12,3.1,2,1,0,0,0,0
+2026,REG,RB,00-0040238,LeQuint Allen Jr.,JAX,PIT,14,2.1,1,0,0,0,0,0
+2026,REG,WR,00-0040241,Dominic Lovett,DET,TEN,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040242,Jacory Croskey-Merritt,WAS,PHI,1,12.6,1,16,0,0,1,0
 2026,REG,RB,00-0040242,Jacory Croskey-Merritt,WAS,DAL,2,5.8,1,12,0,0,0,0
 2026,REG,RB,00-0040242,Jacory Croskey-Merritt,WAS,SEA,3,5.3,1,19,0,0,0,0
@@ -3414,7 +3681,9 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040242,Jacory Croskey-Merritt,WAS,CIN,11,15.7,3,13,0,0,1,0
 2026,REG,RB,00-0040242,Jacory Croskey-Merritt,WAS,ARI,12,15.7,4,12,0,0,2,0
 2026,REG,RB,00-0040242,Jacory Croskey-Merritt,WAS,TEN,13,11.9,1,14,0,0,1,0
+2026,REG,RB,00-0040242,Jacory Croskey-Merritt,WAS,HOU,14,14.4,1,17,0,0,0,0
 2026,REG,WR,00-0040259,Gage Larvadain,BAL,HOU,12,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0040259,Gage Larvadain,BAL,TB,14,0.0,0,0,1,0,0,0
 2026,REG,WR,00-0040265,Ja'Seem Reed,CAR,DET,4,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040277,Jahdae Walker,CHI,CAR,1,7.1,1,0,0,0,0,1
 2026,REG,WR,00-0040277,Jahdae Walker,CHI,GB,5,0.0,1,0,0,0,0,0
@@ -3432,6 +3701,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040298,Andrew Armstrong,KC,ARI,11,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040298,Andrew Armstrong,KC,BUF,12,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040298,Andrew Armstrong,KC,LA,13,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0040298,Andrew Armstrong,KC,CIN,14,2.3,1,0,0,0,0,0
 2026,REG,WR,00-0040311,Theo Wease Jr.,LAC,DEN,5,2.6,1,0,0,0,0,0
 2026,REG,WR,00-0040311,Theo Wease Jr.,LAC,KC,6,4.1,3,0,0,0,0,0
 2026,REG,WR,00-0040311,Theo Wease Jr.,LAC,BAL,10,0.0,1,0,0,0,0,0
@@ -3440,6 +3710,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040352,Coleman Owen,GB,DET,7,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040352,Coleman Owen,GB,CAR,8,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040352,Coleman Owen,GB,NE,9,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0040352,Coleman Owen,GB,BUF,14,3.3,1,0,0,0,0,0
 2026,REG,TE,00-0040363,Keleki Latu,BUF,HOU,1,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040363,Keleki Latu,BUF,DET,2,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040363,Keleki Latu,BUF,NE,4,0.0,0,0,0,0,0,0
@@ -3450,6 +3721,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040363,Keleki Latu,BUF,NYJ,10,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040363,Keleki Latu,BUF,MIA,11,4.0,4,0,0,0,0,0
 2026,REG,TE,00-0040363,Keleki Latu,BUF,NE,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0040363,Keleki Latu,BUF,GB,14,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040390,Jackson Meeks,DET,NYJ,3,1.8,1,0,0,0,0,0
 2026,REG,RB,00-0040394,Anthony Tyus III,CAR,CLE,3,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040394,Anthony Tyus III,CAR,DET,4,0.0,0,0,0,0,0,0
@@ -3460,9 +3732,11 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040394,Anthony Tyus III,CAR,BAL,11,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040394,Anthony Tyus III,CAR,TB,12,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040394,Anthony Tyus III,CAR,MIN,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0040394,Anthony Tyus III,CAR,NO,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040405,Jamaal Pritchett,NYJ,DET,3,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040429,Josh Williams,TB,CIN,1,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040429,Josh Williams,TB,LAC,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0040429,Josh Williams,TB,BAL,14,7.7,3,0,0,0,0,0
 2026,REG,WR,00-0040431,Dalen Cambre,NYG,WAS,5,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040432,Beaux Collins,ATL,KC,10,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0040432,Beaux Collins,ATL,MIN,12,1.6,1,0,0,0,0,0
@@ -3476,6 +3750,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040466,Raheim Sanders,CLE,NYJ,5,2.3,1,3,0,0,0,0
 2026,REG,RB,00-0040466,Raheim Sanders,CLE,LV,12,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040466,Raheim Sanders,CLE,CIN,13,1.3,0,4,0,0,0,0
+2026,REG,RB,00-0040466,Raheim Sanders,CLE,ATL,14,22.7,0,24,0,0,2,0
 2026,REG,TE,00-0040488,Carter Runyon,LV,DEN,11,0.0,0,0,0,0,0,0
 2026,REG,QB,00-0040494,Max Brosmer,MIN,BUF,9,2.32,0,0,7,0,0,0
 2026,REG,WR,00-0040506,Myles Price,MIN,GB,1,0.0,0,0,0,0,0,0
@@ -3494,11 +3769,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040509,Ben Yurosek,MIN,BUF,9,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040509,Ben Yurosek,MIN,GB,10,1.7,1,0,0,0,0,0
 2026,REG,TE,00-0040509,Ben Yurosek,MIN,ATL,12,2.2,1,0,0,0,0,0
+2026,REG,TE,00-0040509,Ben Yurosek,MIN,NE,14,5.8,3,0,0,0,0,0
 2026,REG,WR,00-0040522,Xavier Restrepo,TEN,CIN,8,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040522,Xavier Restrepo,TEN,JAX,10,6.1,3,0,0,0,0,0
 2026,REG,WR,00-0040522,Xavier Restrepo,TEN,DAL,11,1.5,1,0,0,0,0,0
 2026,REG,WR,00-0040522,Xavier Restrepo,TEN,JAX,12,1.7,2,0,0,0,0,0
 2026,REG,WR,00-0040522,Xavier Restrepo,TEN,WAS,13,11.9,7,0,0,0,0,0
+2026,REG,WR,00-0040522,Xavier Restrepo,TEN,DET,14,5.9,5,0,0,0,0,0
 2026,REG,WR,00-0040534,Ke'Shawn Williams,CIN,PIT,3,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040534,Ke'Shawn Williams,ARI,PHI,13,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040547,Nate Carter,KC,ATL,10,0.6,0,2,0,0,0,0
@@ -3516,6 +3793,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040556,Corey Kiner,NE,DET,10,2.5,0,10,0,0,0,0
 2026,REG,RB,00-0040556,Corey Kiner,NE,LAC,12,2.8,0,7,0,0,0,0
 2026,REG,RB,00-0040556,Corey Kiner,NE,BUF,13,1.6,0,6,0,0,0,0
+2026,REG,RB,00-0040556,Corey Kiner,NE,MIN,14,1.1,0,5,0,0,0,0
 2026,REG,WR,00-0040563,Efton Chism III,NE,PIT,2,0.8,1,0,0,0,0,0
 2026,REG,WR,00-0040563,Efton Chism III,NE,JAX,3,1.74,2,0,1,0,0,0
 2026,REG,WR,00-0040563,Efton Chism III,NE,BUF,4,12.2,4,0,0,0,0,1
@@ -3525,12 +3803,14 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040563,Efton Chism III,NE,MIA,8,6.7,5,0,0,0,0,0
 2026,REG,WR,00-0040563,Efton Chism III,NE,GB,9,15.9,5,0,0,0,0,1
 2026,REG,WR,00-0040563,Efton Chism III,NE,DET,10,0.0,1,0,0,0,0,0
+2026,REG,WR,00-0040563,Efton Chism III,NE,MIN,14,0.0,1,0,0,0,0,0
 2026,REG,RB,00-0040568,Lan Larison,NE,SEA,1,2.9,2,0,0,0,0,0
 2026,REG,RB,00-0040568,Lan Larison,NE,MIA,8,0.6,0,2,0,0,0,0
 2026,REG,RB,00-0040568,Lan Larison,NE,GB,9,0.4,1,1,0,0,0,0
 2026,REG,RB,00-0040568,Lan Larison,NE,DET,10,9.7,3,1,0,0,0,1
 2026,REG,RB,00-0040568,Lan Larison,NE,LAC,12,0.4,0,2,0,0,0,0
 2026,REG,RB,00-0040568,Lan Larison,NE,BUF,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0040568,Lan Larison,NE,MIN,14,0.6,0,2,0,0,0,0
 2026,REG,WR,00-0040582,Arian Smith,NYJ,TEN,1,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040582,Arian Smith,NYJ,GB,2,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040583,Woody Marks,HOU,BUF,1,5.0,1,9,0,0,0,0
@@ -3544,6 +3824,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040583,Woody Marks,HOU,CLE,10,7.5,1,12,0,0,0,0
 2026,REG,RB,00-0040583,Woody Marks,HOU,BAL,12,8.8,7,7,0,0,0,0
 2026,REG,RB,00-0040583,Woody Marks,HOU,PIT,13,7.9,3,10,0,0,0,0
+2026,REG,RB,00-0040583,Woody Marks,HOU,WAS,14,8.5,5,13,0,0,0,0
 2026,REG,TE,00-0040584,Gunnar Helm,TEN,NYJ,1,6.8,5,0,0,0,0,0
 2026,REG,TE,00-0040584,Gunnar Helm,TEN,PHI,2,3.3,2,0,0,0,0,0
 2026,REG,TE,00-0040584,Gunnar Helm,TEN,NYG,3,3.4,4,0,0,0,0,0
@@ -3555,6 +3836,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040584,Gunnar Helm,TEN,DAL,11,3.4,3,0,0,0,0,0
 2026,REG,TE,00-0040584,Gunnar Helm,TEN,JAX,12,5.5,4,0,0,0,0,0
 2026,REG,TE,00-0040584,Gunnar Helm,TEN,WAS,13,0.0,1,0,0,0,0,0
+2026,REG,TE,00-0040584,Gunnar Helm,TEN,DET,14,14.3,10,0,0,0,0,0
 2026,REG,RB,00-0040586,Jaydon Blue,PHI,WAS,8,1.9,1,0,0,0,0,0
 2026,REG,RB,00-0040586,Jaydon Blue,PHI,NYG,9,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040586,Jaydon Blue,PHI,PIT,11,0.0,0,0,0,0,0,0
@@ -3569,14 +3851,17 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040590,Konata Mumpfield,LA,ARI,10,11.1,4,0,0,0,0,0
 2026,REG,WR,00-0040590,Konata Mumpfield,LA,GB,12,10.9,5,0,0,0,0,0
 2026,REG,WR,00-0040590,Konata Mumpfield,LA,KC,13,6.3,4,0,0,0,0,0
+2026,REG,WR,00-0040590,Konata Mumpfield,LA,SF,14,9.7,7,0,0,0,0,0
 2026,REG,WR,00-0040597,Brennan Presley,LA,ARI,10,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040597,Brennan Presley,LA,KC,13,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040598,Mark Redman,GB,TB,4,4.9,2,0,0,0,0,0
 2026,REG,TE,00-0040598,Mark Redman,GB,DET,7,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0040598,Mark Redman,GB,MIN,10,-0.5,1,0,0,0,0,0
+2026,REG,TE,00-0040598,Mark Redman,GB,BUF,14,2.2,1,0,0,0,0,0
 2026,REG,WR,00-0040618,Max Hurleman,PIT,PHI,11,18.1,7,0,0,0,0,1
 2026,REG,WR,00-0040618,Max Hurleman,PIT,DEN,12,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040618,Max Hurleman,PIT,HOU,13,7.6,3,0,0,0,0,0
+2026,REG,WR,00-0040618,Max Hurleman,PIT,JAX,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040621,Montorie Foster Jr,SEA,NE,1,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040644,Trevor Etienne,CAR,PHI,6,-0.1,0,1,0,0,0,0
 2026,REG,RB,00-0040644,Trevor Etienne,CAR,TB,7,4.5,2,6,0,0,0,0
@@ -3586,6 +3871,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040644,Trevor Etienne,CAR,BAL,11,4.6,1,6,0,0,0,0
 2026,REG,RB,00-0040644,Trevor Etienne,CAR,TB,12,-0.3,0,2,0,0,0,0
 2026,REG,RB,00-0040644,Trevor Etienne,CAR,MIN,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0040644,Trevor Etienne,CAR,NO,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040646,Jalen Royals,KC,DEN,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040646,Jalen Royals,KC,IND,2,8.6,2,0,0,0,0,1
 2026,REG,WR,00-0040646,Jalen Royals,KC,MIA,3,2.1,1,0,0,0,0,0
@@ -3603,6 +3889,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040648,Tory Horton,SEA,KC,7,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040648,Tory Horton,SEA,CHI,8,7.6,6,0,0,0,0,0
 2026,REG,WR,00-0040648,Tory Horton,SEA,ARI,9,4.2,3,0,0,0,0,0
+2026,REG,WR,00-0040648,Tory Horton,SEA,NYG,14,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040663,Harold Fannin Jr.,CLE,JAX,1,4.1,3,0,0,0,0,0
 2026,REG,TE,00-0040663,Harold Fannin Jr.,CLE,TB,2,10.4,6,0,0,0,0,0
 2026,REG,TE,00-0040663,Harold Fannin Jr.,CLE,CAR,3,24.1,9,0,0,0,0,2
@@ -3615,6 +3902,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040663,Harold Fannin Jr.,CLE,HOU,10,16.1,9,0,0,0,0,0
 2026,REG,TE,00-0040663,Harold Fannin Jr.,CLE,LV,12,10.9,7,1,0,0,0,0
 2026,REG,TE,00-0040663,Harold Fannin Jr.,CLE,CIN,13,11.1,9,0,0,0,0,0
+2026,REG,TE,00-0040663,Harold Fannin Jr.,CLE,ATL,14,16.5,7,0,0,0,0,1
 2026,REG,RB,00-0040666,Omarion Hampton,LAC,ARI,1,8.3,0,12,0,0,1,0
 2026,REG,RB,00-0040666,Omarion Hampton,LAC,LV,2,17.5,2,23,0,0,1,0
 2026,REG,RB,00-0040666,Omarion Hampton,LAC,BUF,3,5.6,1,15,0,0,0,0
@@ -3627,6 +3915,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040666,Omarion Hampton,LAC,NYJ,11,10.3,1,14,0,0,0,0
 2026,REG,RB,00-0040666,Omarion Hampton,LAC,NE,12,19.9,2,22,0,0,1,0
 2026,REG,RB,00-0040666,Omarion Hampton,LAC,TB,13,4.9,0,16,0,0,0,0
+2026,REG,RB,00-0040666,Omarion Hampton,LAC,LV,14,12.9,1,16,0,0,1,0
 2026,REG,WR,00-0040667,Matthew Golden,GB,MIN,1,15.5,12,0,0,0,0,0
 2026,REG,WR,00-0040667,Matthew Golden,GB,NYJ,2,9.8,6,0,0,0,0,0
 2026,REG,WR,00-0040667,Matthew Golden,GB,ATL,3,21.0,12,0,0,0,0,1
@@ -3639,11 +3928,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040667,Matthew Golden,GB,MIN,10,12.0,9,0,0,0,0,0
 2026,REG,WR,00-0040667,Matthew Golden,GB,LA,12,4.9,5,0,0,0,0,0
 2026,REG,WR,00-0040667,Matthew Golden,GB,NO,13,25.6,9,0,0,0,0,1
+2026,REG,WR,00-0040667,Matthew Golden,GB,BUF,14,25.4,6,0,0,0,0,2
 2026,REG,QB,00-0040668,Shedeur Sanders,CLE,CAR,3,0.0,0,0,1,0,0,0
 2026,REG,QB,00-0040668,Shedeur Sanders,CLE,PIT,8,0.08,0,0,2,0,0,0
 2026,REG,QB,00-0040668,Shedeur Sanders,CLE,NO,9,22.68,0,10,31,2,0,0
 2026,REG,QB,00-0040668,Shedeur Sanders,CLE,LV,12,0.0,0,0,1,0,0,0
 2026,REG,QB,00-0040668,Shedeur Sanders,CLE,CIN,13,21.86,0,11,21,2,0,0
+2026,REG,QB,00-0040668,Shedeur Sanders,CLE,ATL,14,15.7,0,4,33,1,0,0
 2026,REG,WR,00-0040669,Isaac TeSlaa,DET,NO,1,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040669,Isaac TeSlaa,DET,BUF,2,4.6,5,0,0,0,0,0
 2026,REG,WR,00-0040669,Isaac TeSlaa,DET,NYJ,3,9.6,3,0,0,0,0,0
@@ -3655,6 +3946,8 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040669,Isaac TeSlaa,DET,TB,11,0.0,3,0,0,0,0,0
 2026,REG,WR,00-0040669,Isaac TeSlaa,DET,CHI,12,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040669,Isaac TeSlaa,DET,ATL,13,10.8,1,0,0,0,0,1
+2026,REG,WR,00-0040669,Isaac TeSlaa,DET,TEN,14,1.2,1,0,0,0,0,0
+2026,REG,QB,00-0040673,Jalen Milroe,SEA,NYG,14,0.0,0,0,1,0,0,0
 2026,REG,QB,00-0040676,Cam Ward,TEN,NYJ,1,11.7,0,4,32,1,0,0
 2026,REG,QB,00-0040676,Cam Ward,TEN,PHI,2,20.02,0,4,20,0,2,0
 2026,REG,QB,00-0040676,Cam Ward,TEN,NYG,3,9.44,0,1,36,1,0,0
@@ -3667,6 +3960,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,QB,00-0040676,Cam Ward,TEN,DAL,11,22.22,0,2,30,2,1,0
 2026,REG,QB,00-0040676,Cam Ward,TEN,JAX,12,24.42,0,7,36,1,1,0
 2026,REG,QB,00-0040676,Cam Ward,TEN,WAS,13,26.1,0,6,25,2,1,0
+2026,REG,QB,00-0040676,Cam Ward,TEN,DET,14,21.54,0,5,40,2,0,0
 2026,REG,QB,00-0040691,Jaxson Dart,NYG,DAL,1,26.6,0,11,29,3,0,0
 2026,REG,QB,00-0040691,Jaxson Dart,NYG,LA,2,0.8,0,0,5,0,0,0
 2026,REG,WR,00-0040705,Chimere Dike,TEN,NYJ,1,1.7,1,0,0,0,0,0
@@ -3689,6 +3983,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040715,Cam Skattebo,NYG,WAS,10,27.2,4,18,0,0,2,0
 2026,REG,RB,00-0040715,Cam Skattebo,NYG,JAX,11,5.8,7,14,0,0,0,0
 2026,REG,RB,00-0040715,Cam Skattebo,NYG,IND,12,7.3,1,13,0,0,0,0
+2026,REG,RB,00-0040715,Cam Skattebo,NYG,SEA,14,6.2,1,11,0,0,0,0
 2026,REG,RB,00-0040719,Bhayshul Tuten,JAX,CLE,1,9.8,1,15,0,0,0,0
 2026,REG,RB,00-0040719,Bhayshul Tuten,JAX,DEN,2,14.2,2,13,0,0,1,0
 2026,REG,RB,00-0040719,Bhayshul Tuten,JAX,NE,3,17.0,2,15,0,0,1,0
@@ -3699,6 +3994,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040719,Bhayshul Tuten,JAX,BAL,9,8.9,0,12,0,0,1,0
 2026,REG,RB,00-0040719,Bhayshul Tuten,JAX,TEN,10,20.3,4,26,0,0,1,0
 2026,REG,RB,00-0040719,Bhayshul Tuten,JAX,NYG,11,8.3,3,10,0,0,0,0
+2026,REG,RB,00-0040719,Bhayshul Tuten,JAX,PIT,14,13.9,1,20,0,0,1,0
 2026,REG,WR,00-0040727,Tre Harris,LAC,ARI,1,5.0,6,0,0,0,0,0
 2026,REG,WR,00-0040727,Tre Harris,LAC,LV,2,6.3,3,0,0,0,0,0
 2026,REG,WR,00-0040727,Tre Harris,LAC,BUF,3,13.6,7,0,0,0,0,0
@@ -3716,6 +4012,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040729,Jack Bech,LV,SEA,10,3.0,7,0,0,0,0,0
 2026,REG,WR,00-0040729,Jack Bech,LV,DEN,11,22.8,9,0,0,0,0,1
 2026,REG,WR,00-0040729,Jack Bech,LV,CLE,12,1.3,1,0,0,0,0,0
+2026,REG,WR,00-0040729,Jack Bech,LV,LAC,14,7.4,2,0,0,0,0,0
 2026,REG,RB,00-0040730,RJ Harvey,DEN,KC,1,8.1,4,3,0,0,0,0
 2026,REG,RB,00-0040730,RJ Harvey,DEN,LA,3,10.7,7,2,0,0,0,0
 2026,REG,RB,00-0040730,RJ Harvey,DEN,SF,4,19.3,10,7,0,0,0,0
@@ -3723,6 +4020,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040730,RJ Harvey,DEN,SEA,6,14.6,4,6,0,0,1,0
 2026,REG,RB,00-0040730,RJ Harvey,DEN,ARI,7,14.0,2,3,0,0,0,1
 2026,REG,RB,00-0040730,RJ Harvey,DEN,MIA,13,17.6,5,4,0,0,0,1
+2026,REG,RB,00-0040730,RJ Harvey,DEN,NYJ,14,15.1,7,2,0,0,0,0
 2026,REG,RB,00-0040734,TreVeyon Henderson,NE,PIT,2,13.6,0,16,0,0,1,0
 2026,REG,RB,00-0040734,TreVeyon Henderson,NE,JAX,3,3.9,1,8,0,0,0,0
 2026,REG,RB,00-0040734,TreVeyon Henderson,NE,BUF,4,4.2,2,14,0,0,0,0
@@ -3741,6 +4039,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040735,Luther Burden III,CHI,NO,11,3.3,3,1,0,0,0,0
 2026,REG,WR,00-0040735,Luther Burden III,CHI,DET,12,7.5,7,1,0,0,0,0
 2026,REG,WR,00-0040735,Luther Burden III,CHI,JAX,13,8.5,6,0,0,0,0,0
+2026,REG,WR,00-0040735,Luther Burden III,CHI,MIA,14,14.1,5,0,0,0,0,1
 2026,REG,TE,00-0040736,Mason Taylor,NYJ,TEN,1,1.8,3,0,0,0,0,0
 2026,REG,TE,00-0040736,Mason Taylor,NYJ,CLE,5,5.4,3,0,0,0,0,0
 2026,REG,TE,00-0040736,Mason Taylor,NYJ,NE,6,7.3,6,0,0,0,0,0
@@ -3750,6 +4049,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040736,Mason Taylor,NYJ,BUF,10,6.0,4,0,0,0,0,0
 2026,REG,TE,00-0040736,Mason Taylor,NYJ,LAC,11,4.5,2,0,0,0,0,0
 2026,REG,TE,00-0040736,Mason Taylor,NYJ,MIA,12,8.0,3,0,0,0,0,0
+2026,REG,TE,00-0040736,Mason Taylor,NYJ,DEN,14,9.4,5,0,0,0,0,0
 2026,REG,TE,00-0040737,Terrance Ferguson,LA,SF,1,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0040737,Terrance Ferguson,LA,NYG,2,17.4,9,0,0,0,0,1
 2026,REG,TE,00-0040737,Terrance Ferguson,LA,DEN,3,1.9,2,0,0,0,0,0
@@ -3797,6 +4097,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040785,Dohnte Meyers,CIN,WAS,11,1.2,2,0,0,0,0,0
 2026,REG,WR,00-0040785,Dohnte Meyers,CIN,NO,12,2.3,1,0,0,0,0,0
 2026,REG,WR,00-0040785,Dohnte Meyers,CIN,CLE,13,2.4,2,0,0,0,0,0
+2026,REG,WR,00-0040785,Dohnte Meyers,CIN,KC,14,1.6,0,2,0,0,0,0
 2026,REG,WR,00-0040867,Makai Lemon,PHI,WAS,1,2.5,4,0,0,0,0,0
 2026,REG,WR,00-0040867,Makai Lemon,PHI,TEN,2,1.9,1,1,0,0,0,0
 2026,REG,WR,00-0040867,Makai Lemon,PHI,CHI,3,5.9,4,0,0,0,0,0
@@ -3809,13 +4110,16 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040867,Makai Lemon,PHI,PIT,11,1.3,3,0,0,0,0,0
 2026,REG,WR,00-0040867,Makai Lemon,PHI,DAL,12,16.1,6,0,0,0,0,1
 2026,REG,WR,00-0040867,Makai Lemon,PHI,ARI,13,5.1,4,0,0,0,0,0
+2026,REG,WR,00-0040867,Makai Lemon,PHI,IND,14,8.7,5,0,0,0,0,0
 2026,REG,WR,00-0040870,Ja'Kobi Lane,BAL,IND,1,2.1,3,0,0,0,0,0
 2026,REG,WR,00-0040870,Ja'Kobi Lane,BAL,CLE,6,8.0,5,0,0,0,0,0
 2026,REG,WR,00-0040870,Ja'Kobi Lane,BAL,CIN,7,5.5,5,0,0,0,0,0
 2026,REG,WR,00-0040870,Ja'Kobi Lane,BAL,BUF,8,2.3,1,0,0,0,0,0
 2026,REG,WR,00-0040870,Ja'Kobi Lane,BAL,JAX,9,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040870,Ja'Kobi Lane,BAL,LAC,10,9.1,11,0,0,0,0,0
+2026,REG,WR,00-0040870,Ja'Kobi Lane,BAL,TB,14,11.0,4,0,0,0,0,0
 2026,REG,WR,00-0040876,Elijah Sarratt,BAL,TEN,4,2.3,2,0,0,0,0,0
+2026,REG,WR,00-0040876,Elijah Sarratt,BAL,TB,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040878,Mike Washington Jr.,LV,MIA,1,4.1,0,7,0,0,0,0
 2026,REG,RB,00-0040878,Mike Washington Jr.,LV,LAC,2,0.7,1,3,0,0,0,0
 2026,REG,RB,00-0040878,Mike Washington Jr.,LV,NO,3,11.4,0,5,0,0,1,0
@@ -3828,6 +4132,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0040878,Mike Washington Jr.,LV,SEA,10,3.7,1,8,0,0,0,0
 2026,REG,RB,00-0040878,Mike Washington Jr.,LV,DEN,11,4.2,0,9,0,0,0,0
 2026,REG,RB,00-0040878,Mike Washington Jr.,LV,CLE,12,1.9,1,9,0,0,0,0
+2026,REG,RB,00-0040878,Mike Washington Jr.,LV,LAC,14,5.8,0,8,0,0,0,0
 2026,REG,TE,00-0040879,Matthew Hibner,BAL,IND,1,2.3,1,0,0,0,0,0
 2026,REG,TE,00-0040879,Matthew Hibner,BAL,DAL,3,10.3,2,0,0,0,0,1
 2026,REG,TE,00-0040879,Matthew Hibner,BAL,TEN,4,5.4,2,0,0,0,0,0
@@ -3836,10 +4141,12 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040879,Matthew Hibner,BAL,JAX,9,1.5,2,0,0,0,0,0
 2026,REG,TE,00-0040879,Matthew Hibner,BAL,CAR,11,3.2,2,0,0,0,0,0
 2026,REG,TE,00-0040879,Matthew Hibner,BAL,HOU,12,5.7,3,0,0,0,0,0
+2026,REG,TE,00-0040879,Matthew Hibner,BAL,TB,14,6.7,3,0,0,0,0,0
 2026,REG,RB,00-0040886,Nicholas Singleton,TEN,PHI,2,1.0,0,4,0,0,0,0
 2026,REG,RB,00-0040886,Nicholas Singleton,TEN,BAL,4,0.2,0,3,0,0,0,0
 2026,REG,RB,00-0040886,Nicholas Singleton,TEN,JAX,12,0.3,0,1,0,0,0,0
 2026,REG,RB,00-0040886,Nicholas Singleton,TEN,WAS,13,0.4,0,1,0,0,0,0
+2026,REG,RB,00-0040886,Nicholas Singleton,TEN,DET,14,1.5,1,0,0,0,0,0
 2026,REG,TE,00-0040887,Josh Cuevas,BAL,DAL,3,2.4,1,0,0,0,0,0
 2026,REG,TE,00-0040887,Josh Cuevas,BAL,TEN,4,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040887,Josh Cuevas,BAL,ATL,5,4.6,2,0,0,0,0,0
@@ -3849,6 +4156,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0040887,Josh Cuevas,BAL,JAX,9,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0040887,Josh Cuevas,BAL,LAC,10,6.7,3,0,0,0,0,0
 2026,REG,TE,00-0040887,Josh Cuevas,BAL,CAR,11,1.8,3,0,0,0,0,0
+2026,REG,TE,00-0040887,Josh Cuevas,BAL,TB,14,18.5,4,0,0,0,0,2
 2026,REG,WR,00-0040890,Cyrus Allen,KC,DEN,1,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040890,Cyrus Allen,KC,LV,4,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040890,Cyrus Allen,KC,LAC,6,4.7,2,0,0,0,0,0
@@ -3859,6 +4167,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040890,Cyrus Allen,KC,ARI,11,6.1,4,0,0,0,0,0
 2026,REG,WR,00-0040890,Cyrus Allen,KC,BUF,12,2.9,1,0,0,0,0,0
 2026,REG,WR,00-0040890,Cyrus Allen,KC,LA,13,3.5,4,0,0,0,0,0
+2026,REG,WR,00-0040890,Cyrus Allen,KC,CIN,14,10.8,3,0,0,0,0,1
 2026,REG,WR,00-0040894,Malik Benson,LV,MIA,1,0.8,2,1,0,0,0,0
 2026,REG,WR,00-0040894,Malik Benson,LV,LAC,2,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040894,Malik Benson,LV,NO,3,0.0,1,0,0,0,0,0
@@ -3883,10 +4192,12 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0040948,J. Michael Sturdivant,GB,MIN,10,11.7,4,0,0,0,0,1
 2026,REG,WR,00-0040948,J. Michael Sturdivant,GB,LA,12,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0040948,J. Michael Sturdivant,GB,NO,13,0.0,0,0,0,0,0,0
+2026,REG,WR,00-0040948,J. Michael Sturdivant,GB,BUF,14,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040959,Jaydn Ott,KC,DEN,8,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0040959,Jaydn Ott,KC,NYJ,9,1.9,0,3,0,0,0,0
 2026,REG,RB,00-0040959,Jaydn Ott,KC,ARI,11,1.2,0,5,0,0,0,0
 2026,REG,RB,00-0040959,Jaydn Ott,KC,BUF,12,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0040959,Jaydn Ott,KC,CIN,14,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0040967,Jacob De Jesus,KC,ATL,10,0.0,0,0,0,0,0,0
 2026,REG,QB,00-0040981,Joe Fagnano,BAL,BUF,8,-0.0599999999999998,0,3,21,0,0,0
 2026,REG,QB,00-0040981,Joe Fagnano,BAL,JAX,9,-0.3,0,3,18,0,0,0
@@ -3902,6 +4213,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0041013,Emmett Johnson,KC,ARI,11,24.3,4,23,0,0,1,0
 2026,REG,RB,00-0041013,Emmett Johnson,KC,BUF,12,19.6,4,17,0,0,1,0
 2026,REG,RB,00-0041013,Emmett Johnson,KC,LA,13,6.0,3,1,0,0,0,0
+2026,REG,RB,00-0041013,Emmett Johnson,KC,CIN,14,0.4,0,1,0,0,0,0
 2026,REG,RB,00-0041027,Jeremiyah Love,ARI,LAC,1,13.0,4,11,0,0,1,0
 2026,REG,RB,00-0041027,Jeremiyah Love,ARI,SEA,2,7.5,3,9,0,0,0,0
 2026,REG,RB,00-0041027,Jeremiyah Love,ARI,SF,3,21.9,5,21,0,0,0,1
@@ -3913,6 +4225,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041029,Jordyn Tyson,NO,CHI,11,2.0,2,1,1,0,0,0
 2026,REG,WR,00-0041029,Jordyn Tyson,NO,CIN,12,6.8,7,0,0,0,0,0
 2026,REG,WR,00-0041029,Jordyn Tyson,NO,GB,13,5.8,2,0,0,0,0,0
+2026,REG,WR,00-0041029,Jordyn Tyson,NO,CAR,14,11.6,5,0,0,0,0,1
 2026,REG,TE,00-0041032,Kenyon Sadiq,NYJ,TEN,1,11.4,3,1,0,0,1,0
 2026,REG,TE,00-0041032,Kenyon Sadiq,NYJ,GB,2,3.7,3,0,0,0,0,0
 2026,REG,TE,00-0041032,Kenyon Sadiq,NYJ,DET,3,23.5,8,0,0,0,0,1
@@ -3925,6 +4238,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0041032,Kenyon Sadiq,NYJ,BUF,10,1.3,2,0,0,0,0,0
 2026,REG,TE,00-0041032,Kenyon Sadiq,NYJ,LAC,11,6.0,3,0,0,0,0,0
 2026,REG,TE,00-0041032,Kenyon Sadiq,NYJ,MIA,12,2.9,2,0,0,0,0,0
+2026,REG,TE,00-0041032,Kenyon Sadiq,NYJ,DEN,14,4.4,2,0,0,0,0,0
 2026,REG,WR,00-0041037,Denzel Boston,CLE,JAX,1,13.9,4,0,0,0,0,1
 2026,REG,WR,00-0041037,Denzel Boston,CLE,TB,2,20.5,7,0,0,0,0,1
 2026,REG,WR,00-0041037,Denzel Boston,CLE,CAR,3,8.1,4,0,0,0,0,0
@@ -3936,6 +4250,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041037,Denzel Boston,CLE,NO,9,15.8,7,0,0,0,0,0
 2026,REG,WR,00-0041037,Denzel Boston,CLE,HOU,10,2.6,2,0,0,0,0,0
 2026,REG,WR,00-0041037,Denzel Boston,CLE,CIN,13,2.9,1,0,0,0,0,0
+2026,REG,WR,00-0041037,Denzel Boston,CLE,ATL,14,3.2,2,0,0,0,0,0
 2026,REG,WR,00-0041040,Antonio Williams,WAS,PHI,1,16.4,4,0,0,0,0,1
 2026,REG,WR,00-0041040,Antonio Williams,WAS,DAL,2,5.4,3,0,1,0,0,0
 2026,REG,WR,00-0041040,Antonio Williams,WAS,SEA,3,3.5,4,0,0,0,0,0
@@ -3955,6 +4270,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0041041,Oscar Delp,NO,CLE,9,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0041041,Oscar Delp,NO,CHI,11,1.6,1,0,0,0,0,0
 2026,REG,TE,00-0041041,Oscar Delp,NO,CIN,12,0.0,1,0,0,0,0,0
+2026,REG,TE,00-0041041,Oscar Delp,NO,CAR,14,2.2,1,0,0,0,0,0
 2026,REG,WR,00-0041042,Malachi Fields,NYG,DAL,1,4.5,4,0,0,0,0,0
 2026,REG,WR,00-0041042,Malachi Fields,NYG,LA,2,5.0,6,0,0,0,0,0
 2026,REG,WR,00-0041042,Malachi Fields,NYG,TEN,3,3.9,2,0,0,0,0,0
@@ -3967,6 +4283,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041042,Malachi Fields,NYG,JAX,11,4.5,5,0,0,0,0,0
 2026,REG,WR,00-0041042,Malachi Fields,NYG,IND,12,24.0,8,0,0,0,0,1
 2026,REG,WR,00-0041042,Malachi Fields,NYG,SF,13,4.4,7,0,0,0,0,0
+2026,REG,WR,00-0041042,Malachi Fields,NYG,SEA,14,0.0,4,0,0,0,0,0
 2026,REG,WR,00-0041044,Zachariah Branch,ATL,PIT,1,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0041044,Zachariah Branch,ATL,CAR,2,3.4,2,0,0,0,0,0
 2026,REG,WR,00-0041044,Zachariah Branch,ATL,GB,3,1.7,2,0,0,0,0,0
@@ -3976,6 +4293,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041044,Zachariah Branch,ATL,SF,7,2.7,2,1,0,0,0,0
 2026,REG,WR,00-0041044,Zachariah Branch,ATL,TB,8,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0041044,Zachariah Branch,ATL,DET,13,4.2,5,2,0,0,0,0
+2026,REG,WR,00-0041044,Zachariah Branch,ATL,CLE,14,5.2,5,0,0,0,0,0
 2026,REG,WR,00-0041048,Ted Hurst III,TB,CIN,1,6.6,3,0,0,0,0,0
 2026,REG,WR,00-0041048,Ted Hurst III,TB,CLE,2,4.7,7,0,0,0,0,0
 2026,REG,WR,00-0041048,Ted Hurst III,TB,MIN,3,11.0,3,0,0,0,0,1
@@ -3987,6 +4305,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041048,Ted Hurst III,TB,DET,11,22.6,7,0,0,0,0,2
 2026,REG,WR,00-0041048,Ted Hurst III,TB,CAR,12,7.6,6,0,0,0,0,0
 2026,REG,WR,00-0041048,Ted Hurst III,TB,LAC,13,5.7,3,0,0,0,0,0
+2026,REG,WR,00-0041048,Ted Hurst III,TB,BAL,14,25.5,9,0,0,0,0,2
 2026,REG,WR,00-0041051,Zavion Thomas,CHI,MIN,2,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0041051,Zavion Thomas,CHI,PHI,3,1.1,1,0,0,0,0,0
 2026,REG,WR,00-0041051,Zavion Thomas,CHI,NYJ,4,0.0,0,0,0,0,0,0
@@ -4010,6 +4329,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0041052,Kaelon Black,SF,MIN,11,2.5,1,6,0,0,0,0
 2026,REG,RB,00-0041052,Kaelon Black,SF,SEA,12,0.6,0,3,0,0,0,0
 2026,REG,RB,00-0041052,Kaelon Black,SF,NYG,13,4.1,1,6,0,0,0,0
+2026,REG,RB,00-0041052,Kaelon Black,SF,LA,14,13.0,1,6,0,0,1,0
 2026,REG,QB,00-0041056,Cade Klubnik,NYJ,BUF,10,6.08,0,3,20,0,0,0
 2026,REG,WR,00-0041067,Bryce Lance,NO,DET,1,7.2,4,0,0,0,0,0
 2026,REG,WR,00-0041067,Bryce Lance,NO,BAL,2,1.8,1,0,0,0,0,0
@@ -4027,6 +4347,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041069,Colbie Young,CIN,WAS,11,7.4,2,0,0,0,0,1
 2026,REG,WR,00-0041069,Colbie Young,CIN,NO,12,7.1,1,0,0,0,0,1
 2026,REG,WR,00-0041069,Colbie Young,CIN,CLE,13,3.3,3,0,0,0,0,0
+2026,REG,WR,00-0041069,Colbie Young,CIN,KC,14,1.1,1,0,0,0,0,0
 2026,REG,WR,00-0041070,Reggie Virgil,ARI,DET,5,4.9,5,0,0,0,0,0
 2026,REG,WR,00-0041070,Reggie Virgil,ARI,DAL,8,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0041070,Reggie Virgil,ARI,SEA,9,3.5,4,0,0,0,0,0
@@ -4050,6 +4371,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0041094,Bauer Sharp,TB,DET,11,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0041094,Bauer Sharp,TB,CAR,12,6.6,4,0,0,0,0,0
 2026,REG,TE,00-0041094,Bauer Sharp,TB,LAC,13,2.5,1,0,0,0,0,0
+2026,REG,TE,00-0041094,Bauer Sharp,TB,BAL,14,4.8,3,0,0,0,0,0
 2026,REG,RB,00-0041096,Kaytron Allen,WAS,PHI,1,1.6,0,4,0,0,0,0
 2026,REG,RB,00-0041096,Kaytron Allen,WAS,DAL,2,2.4,0,5,0,0,0,0
 2026,REG,RB,00-0041096,Kaytron Allen,WAS,IND,4,0.1,0,3,0,0,0,0
@@ -4059,6 +4381,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0041096,Kaytron Allen,MIA,BUF,11,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0041096,Kaytron Allen,MIA,NYJ,12,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0041096,Kaytron Allen,MIA,DEN,13,3.1,1,4,0,0,0,0
+2026,REG,RB,00-0041096,Kaytron Allen,MIA,CHI,14,7.5,2,15,0,0,0,0
 2026,REG,WR,00-0041099,Barion Brown,NO,DET,1,0.3,0,1,0,0,0,0
 2026,REG,WR,00-0041099,Barion Brown,NO,BAL,2,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0041099,Barion Brown,NO,ATL,4,-0.5,0,1,0,0,0,0
@@ -4082,6 +4405,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041100,Josh Cameron,JAX,NYG,11,7.4,7,0,0,0,0,0
 2026,REG,WR,00-0041100,Josh Cameron,JAX,TEN,12,10.8,6,0,0,0,0,0
 2026,REG,WR,00-0041100,Josh Cameron,JAX,CHI,13,3.5,6,0,0,0,0,0
+2026,REG,WR,00-0041100,Josh Cameron,JAX,PIT,14,9.9,6,0,0,0,0,0
 2026,REG,RB,00-0041104,Demond Claiborne,MIN,CHI,2,1.2,1,0,0,0,0,0
 2026,REG,RB,00-0041104,Demond Claiborne,MIN,TB,3,0.1,0,3,0,0,0,0
 2026,REG,RB,00-0041104,Demond Claiborne,MIN,MIA,4,1.2,0,3,0,0,0,0
@@ -4094,6 +4418,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0041116,Jack Endries,CIN,WAS,11,7.3,5,0,0,0,0,0
 2026,REG,TE,00-0041116,Jack Endries,CIN,NO,12,7.5,3,0,0,0,0,0
 2026,REG,TE,00-0041116,Jack Endries,CIN,CLE,13,1.4,1,0,0,0,0,0
+2026,REG,TE,00-0041116,Jack Endries,CIN,KC,14,3.4,2,0,0,0,0,0
 2026,REG,QB,00-0041117,Athan Kaliakmanis,WAS,IND,4,11.04,0,3,33,1,0,0
 2026,REG,QB,00-0041123,Behren Morton,NE,LAC,12,-0.3,0,3,0,0,0,0
 2026,REG,RB,00-0041125,Seth McGowan,IND,BAL,1,1.0,1,0,0,0,0,0
@@ -4112,6 +4437,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0041131,Carsen Ryan,CLE,JAX,1,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0041131,Carsen Ryan,CLE,CAR,3,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0041131,Carsen Ryan,CLE,CIN,13,0.0,0,0,0,0,0,0
+2026,REG,TE,00-0041131,Carsen Ryan,CLE,ATL,14,2.8,1,0,0,0,0,0
 2026,REG,WR,00-0041132,Deion Burks,IND,KC,2,1.4,0,2,0,0,0,0
 2026,REG,WR,00-0041132,Deion Burks,IND,WAS,4,1.6,2,0,0,0,0,0
 2026,REG,WR,00-0041132,Deion Burks,IND,PIT,5,0.0,2,0,0,0,0,0
@@ -4122,6 +4448,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041132,Deion Burks,IND,MIA,10,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0041132,Deion Burks,IND,HOU,11,0.0,3,0,0,0,0,0
 2026,REG,WR,00-0041132,Deion Burks,IND,NYG,12,2.7,1,0,0,0,0,0
+2026,REG,WR,00-0041132,Deion Burks,IND,PHI,14,0.3,1,0,0,0,0,0
 2026,REG,WR,00-0041176,Jaden Bradley,WAS,LA,9,2.2,1,0,0,0,0,0
 2026,REG,RB,00-0041178,Robert Henry Jr.,WAS,NYG,10,0.4,0,2,0,0,0,0
 2026,REG,QB,00-0041194,Jack Strand,ATL,CAR,2,-0.04,0,2,15,0,0,0
@@ -4178,6 +4505,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041397,Kaden Wetjen,PIT,CIN,10,0.0,0,0,0,0,0,0
 2026,REG,WR,00-0041399,CJ Daniels,LA,ARI,10,3.2,2,0,0,0,0,0
 2026,REG,WR,00-0041399,CJ Daniels,LA,KC,13,0.0,2,0,0,0,0,0
+2026,REG,WR,00-0041399,CJ Daniels,LA,SF,14,3.0,3,0,0,0,0,0
 2026,REG,RB,00-0041415,Dean Connors,LA,DEN,3,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0041415,Dean Connors,LA,PHI,4,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0041415,Dean Connors,LA,BUF,5,0.0,0,0,0,0,0,0
@@ -4187,6 +4515,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0041436,DJ Herman,MIA,BUF,11,1.7,1,0,0,0,0,0
 2026,REG,RB,00-0041436,DJ Herman,MIA,NYJ,12,3.8,2,0,0,0,0,0
 2026,REG,RB,00-0041436,DJ Herman,MIA,DEN,13,0.0,0,0,0,0,0,0
+2026,REG,RB,00-0041436,DJ Herman,MIA,CHI,14,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0041438,Carnell Tate,TEN,NYJ,1,7.8,6,0,0,0,0,0
 2026,REG,WR,00-0041438,Carnell Tate,TEN,PHI,2,5.7,5,0,0,0,0,0
 2026,REG,WR,00-0041438,Carnell Tate,TEN,NYG,3,11.8,9,0,0,0,0,0
@@ -4197,6 +4526,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041438,Carnell Tate,TEN,DAL,11,13.8,5,0,0,0,0,1
 2026,REG,WR,00-0041438,Carnell Tate,TEN,JAX,12,22.1,9,0,0,0,0,0
 2026,REG,WR,00-0041438,Carnell Tate,TEN,WAS,13,30.7,9,0,0,0,0,1
+2026,REG,WR,00-0041438,Carnell Tate,TEN,DET,14,23.2,11,0,0,0,0,1
 2026,REG,WR,00-0041443,Skyler Bell,BUF,LA,5,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0041443,Skyler Bell,BUF,LV,6,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0041443,Skyler Bell,BUF,NE,13,0.0,1,0,0,0,0,0
@@ -4205,10 +4535,12 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0041472,Marlin Klein,HOU,IND,11,12.4,4,0,0,0,0,1
 2026,REG,TE,00-0041472,Marlin Klein,HOU,BAL,12,3.9,1,0,0,0,0,0
 2026,REG,TE,00-0041472,Marlin Klein,HOU,PIT,13,9.2,2,0,0,0,0,1
+2026,REG,TE,00-0041472,Marlin Klein,HOU,WAS,14,2.3,3,0,0,0,0,0
 2026,REG,TE,00-0041483,Eli Stowers,PHI,DAL,7,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0041483,Eli Stowers,PHI,WAS,8,8.3,3,0,0,0,0,0
 2026,REG,TE,00-0041483,Eli Stowers,PHI,NYG,9,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0041483,Eli Stowers,PHI,ARI,13,4.7,4,0,0,0,0,0
+2026,REG,TE,00-0041483,Eli Stowers,PHI,IND,14,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0041489,Germie Bernard,PIT,NE,2,7.5,8,0,0,0,0,0
 2026,REG,WR,00-0041489,Germie Bernard,PIT,CIN,3,2.4,1,0,0,0,0,0
 2026,REG,WR,00-0041489,Germie Bernard,PIT,CLE,4,3.1,2,0,0,0,0,0
@@ -4220,6 +4552,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041489,Germie Bernard,PIT,PHI,11,10.0,10,0,0,0,0,0
 2026,REG,WR,00-0041489,Germie Bernard,PIT,DEN,12,6.8,2,0,0,0,0,0
 2026,REG,WR,00-0041489,Germie Bernard,PIT,HOU,13,1.3,2,1,0,0,0,0
+2026,REG,WR,00-0041489,Germie Bernard,PIT,JAX,14,5.6,4,0,0,0,0,0
 2026,REG,RB,00-0041490,Eli Heidenreich,PIT,ATL,1,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0041490,Eli Heidenreich,PIT,NE,2,0.0,0,0,0,0,0,0
 2026,REG,RB,00-0041496,Jonah Coleman,DEN,KC,1,0.0,0,0,0,0,0,0
@@ -4230,6 +4563,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,RB,00-0041496,Jonah Coleman,DEN,LV,11,34.9,5,24,0,0,3,0
 2026,REG,RB,00-0041496,Jonah Coleman,DEN,PIT,12,15.2,10,15,0,0,0,0
 2026,REG,RB,00-0041496,Jonah Coleman,DEN,MIA,13,16.3,1,18,0,0,1,0
+2026,REG,RB,00-0041496,Jonah Coleman,DEN,NYJ,14,10.9,1,14,0,0,1,0
 2026,REG,TE,00-0041503,Nate Boerkircher,JAX,CLE,1,1.9,1,0,0,0,0,0
 2026,REG,TE,00-0041503,Nate Boerkircher,JAX,NE,3,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0041503,Nate Boerkircher,JAX,CIN,4,2.5,2,0,0,0,0,0
@@ -4240,11 +4574,14 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0041503,Nate Boerkircher,JAX,TEN,10,2.2,2,0,0,0,0,0
 2026,REG,TE,00-0041503,Nate Boerkircher,JAX,TEN,12,1.3,1,0,0,0,0,0
 2026,REG,TE,00-0041503,Nate Boerkircher,JAX,CHI,13,3.0,3,0,0,0,0,0
+2026,REG,TE,00-0041503,Nate Boerkircher,JAX,PIT,14,2.7,1,0,0,0,0,0
 2026,REG,TE,00-0041510,Max Klare,LA,KC,13,8.6,2,0,0,0,0,1
+2026,REG,TE,00-0041510,Max Klare,LA,SF,14,2.1,1,0,0,0,0,0
 2026,REG,WR,00-0041511,Omar Cooper Jr.,NYJ,TEN,1,4.0,1,0,0,0,0,0
 2026,REG,WR,00-0041511,Omar Cooper Jr.,NYJ,NE,6,22.3,7,0,0,0,0,1
 2026,REG,WR,00-0041511,Omar Cooper Jr.,NYJ,MIA,7,22.5,5,0,0,0,0,1
 2026,REG,WR,00-0041511,Omar Cooper Jr.,NYJ,KC,9,13.8,11,0,0,0,0,0
+2026,REG,WR,00-0041511,Omar Cooper Jr.,NYJ,DEN,14,4.9,5,0,0,0,0,0
 2026,REG,RB,00-0041512,Jadarian Price,SEA,NE,1,7.8,2,10,0,0,0,0
 2026,REG,RB,00-0041512,Jadarian Price,SEA,ARI,2,5.0,2,13,0,0,0,0
 2026,REG,RB,00-0041512,Jadarian Price,SEA,WAS,3,1.2,3,5,0,0,0,0
@@ -4261,6 +4598,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041523,Caleb Douglas,MIA,BUF,11,5.0,10,0,0,0,0,0
 2026,REG,WR,00-0041523,Caleb Douglas,MIA,NYJ,12,7.9,9,0,0,0,0,0
 2026,REG,WR,00-0041523,Caleb Douglas,MIA,DEN,13,11.0,6,0,0,0,0,0
+2026,REG,WR,00-0041523,Caleb Douglas,MIA,CHI,14,12.4,4,0,0,0,0,1
 2026,REG,TE,00-0041524,Will Kacmarek,MIA,LV,1,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0041524,Will Kacmarek,MIA,SF,2,1.4,1,0,0,0,0,0
 2026,REG,TE,00-0041524,Will Kacmarek,MIA,KC,3,0.0,0,0,0,0,0,0
@@ -4271,6 +4609,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0041524,Will Kacmarek,MIA,IND,10,1.5,1,0,0,0,0,0
 2026,REG,TE,00-0041524,Will Kacmarek,MIA,NYJ,12,2.7,1,0,0,0,0,0
 2026,REG,TE,00-0041524,Will Kacmarek,MIA,DEN,13,0.0,1,0,0,0,0,0
+2026,REG,TE,00-0041524,Will Kacmarek,MIA,CHI,14,3.6,3,0,0,0,0,0
 2026,REG,WR,00-0041525,Chris Bell,MIA,LV,1,3.5,2,0,0,0,0,0
 2026,REG,WR,00-0041525,Chris Bell,MIA,SF,2,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0041525,Chris Bell,MIA,KC,3,10.7,7,0,0,0,0,0
@@ -4282,6 +4621,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041525,Chris Bell,MIA,BUF,11,1.8,4,0,0,0,0,0
 2026,REG,WR,00-0041525,Chris Bell,MIA,NYJ,12,5.4,5,0,0,0,0,0
 2026,REG,WR,00-0041525,Chris Bell,MIA,DEN,13,9.9,3,2,0,0,0,1
+2026,REG,WR,00-0041525,Chris Bell,MIA,CHI,14,6.1,8,1,0,0,0,0
 2026,REG,WR,00-0041529,Kevin Coleman Jr.,MIA,LV,1,0.0,2,0,0,0,0,0
 2026,REG,WR,00-0041529,Kevin Coleman Jr.,MIA,KC,3,1.3,4,0,0,0,0,0
 2026,REG,WR,00-0041529,Kevin Coleman Jr.,MIA,MIN,4,1.3,4,0,0,0,0,0
@@ -4293,6 +4633,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041529,Kevin Coleman Jr.,MIA,BUF,11,0.0,1,0,0,0,0,0
 2026,REG,WR,00-0041529,Kevin Coleman Jr.,MIA,NYJ,12,1.1,4,2,0,0,0,0
 2026,REG,WR,00-0041529,Kevin Coleman Jr.,MIA,DEN,13,3.9,3,0,0,0,0,0
+2026,REG,WR,00-0041529,Kevin Coleman Jr.,MIA,CHI,14,11.1,4,1,0,0,0,0
 2026,REG,WR,00-0041547,KC Concepcion,CLE,JAX,1,7.8,5,3,0,0,0,0
 2026,REG,WR,00-0041547,KC Concepcion,CLE,TB,2,8.2,6,1,0,0,0,0
 2026,REG,WR,00-0041547,KC Concepcion,CLE,CAR,3,2.9,9,0,0,0,0,0
@@ -4305,6 +4646,7 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,WR,00-0041547,KC Concepcion,CLE,HOU,10,11.7,8,1,0,0,1,0
 2026,REG,WR,00-0041547,KC Concepcion,CLE,LV,12,11.3,8,1,0,0,0,0
 2026,REG,WR,00-0041547,KC Concepcion,CLE,CIN,13,17.4,3,0,0,0,0,1
+2026,REG,WR,00-0041547,KC Concepcion,CLE,ATL,14,16.9,10,0,0,0,0,0
 2026,REG,WR,00-0041550,Brenen Thompson,LAC,LV,2,2.3,3,0,0,0,0,0
 2026,REG,TE,00-0041558,Sam Roush,CHI,MIN,2,1.9,3,0,0,0,0,0
 2026,REG,TE,00-0041558,Sam Roush,CHI,PHI,3,2.6,1,0,0,0,0,0
@@ -4315,11 +4657,13 @@ season,season_type,position,player_id,player,team,opponent_team,week,ppr,targets
 2026,REG,TE,00-0041558,Sam Roush,CHI,NO,11,2.9,1,0,0,0,0,0
 2026,REG,TE,00-0041558,Sam Roush,CHI,DET,12,8.1,5,0,0,0,0,0
 2026,REG,TE,00-0041558,Sam Roush,CHI,JAX,13,0.0,2,0,0,0,0,0
+2026,REG,TE,00-0041558,Sam Roush,CHI,MIA,14,3.8,1,0,0,0,0,0
 2026,REG,QB,00-0041561,Carson Beck,ARI,LA,10,0.42,0,1,18,0,0,0
 2026,REG,QB,00-0041562,Fernando Mendoza,LV,NE,5,2.22,0,1,8,0,0,0
 2026,REG,QB,00-0041562,Fernando Mendoza,LV,SEA,10,13.92,0,6,29,0,1,0
 2026,REG,QB,00-0041562,Fernando Mendoza,LV,DEN,11,22.88,0,4,37,3,0,0
 2026,REG,QB,00-0041562,Fernando Mendoza,LV,CLE,12,11.96,0,8,15,1,0,0
+2026,REG,QB,00-0041562,Fernando Mendoza,LV,LAC,14,10.34,0,2,33,0,0,0
 2026,REG,TE,00-0041579,Seydou Traore,MIA,CIN,5,0.0,0,0,0,0,0,0
 2026,REG,TE,00-0041579,Seydou Traore,MIA,NYJ,7,0.0,1,0,0,0,0,0
 2026,REG,TE,00-0041579,Seydou Traore,MIA,NE,8,0.0,0,0,0,0,0,0

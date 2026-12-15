@@ -11,7 +11,30 @@ def simulated_release(year):
     raw = rows.rename(columns={'ppr':'fantasy_points_ppr','player':'player_display_name'})
     return BytesIO(raw.to_csv(index=False).encode())
 
+def fixture():
+    games=[]
+    for year in (2025,2026):
+        rows,_=ds.snapshot(year)
+        for week,a,b in set(zip(rows.week, rows.team, rows.opponent_team)):
+            if a < b:
+                games.append([year,'REG',week,a,b,14,7])
+    return pd.DataFrame(games,columns=['season','game_type','week','home_team','away_team','home_score','away_score'])
+
 def check():
+    games=fixture()
+    raw=pd.read_csv(simulated_release(2026))
+    last=int(raw.week.max())
+    assert ds.complete_rows(raw,2026,games).week.max()==last
+    incomplete=games.copy()
+    idx=games[(games.season==2026)&(games.week==last)].index[0]
+    incomplete.loc[idx,'away_score']=None
+    assert ds.complete_rows(raw,2026,incomplete).week.max()==last-1
+    missing=raw[~((raw.week==last)&(raw.team==games.loc[idx,'away_team']))]
+    assert ds.complete_rows(missing,2026,games).week.max()==last-1
+    with patch.object(ds,'schedule',return_value=games):
+        check_sources()
+
+def check_sources():
     ds.refresh()
     with patch.object(ds, 'urlopen', side_effect=[simulated_release(2025), TimeoutError()]) as get:
         for _ in range(2):

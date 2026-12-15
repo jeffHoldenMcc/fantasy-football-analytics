@@ -2,9 +2,9 @@
 Jeff Holden, Introduction to Data Science. A Streamlit dashboard for identifying breakout candidates and regression risks. The app downloads both weekly CSVs from nflverse on first use. No API keys are needed.
 
 ## Downloads and backup files
-Keep data_source.py and both CSV files beside app.py. Each season downloads independently. Successful downloads are validated and cached in memory for 24 hours. Hosting restarts can clear the cache. If a download fails or fails validation, that season uses its bundled CSV and displays a warning. The app checks again on the next interaction after five minutes. Use Refresh data in the sidebar to retry both immediately. Refresh clears the shared cache and leaves the local files unchanged.
+Keep data_source.py and both CSV files beside app.py. Each season downloads independently. Successful downloads are validated and cached in memory for one hour. Hosting restarts can clear the cache. If a download fails or fails validation, that season uses its bundled CSV and displays a warning. The app checks again on the next interaction after five minutes. Use Refresh data in the sidebar to retry both immediately. Refresh clears the shared cache and leaves the local files unchanged.
 
-The sidebar identifies each source and shows the successful download time in UTC. Open Source and preparation for counts and links. The 2026 cutoff remains Week 13. The 2025 comparison also ends at Week 13. Corrections to earlier weeks may affect the numbers.
+The sidebar identifies each source and shows the successful download time in UTC. Open Source and preparation for counts and links. The default is the latest consecutive complete regular season week shared by both seasons. The [nflverse schedule](https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv) must have both scores for every matchup and the weekly file must include both teams for each matchup. This accounts for bye weeks. Offline mode uses the prevalidated snapshots. Select Week 13 in Through week to follow the original slides. Corrections to earlier weeks may affect the numbers.
 
 ## Local launch
 Unzip the project. Open a terminal inside the folder containing app.py. Use Python 3.12 and run these commands on a Mac.
@@ -39,9 +39,9 @@ Raw inputs [2025](https://github.com/nflverse/nflverse-data/releases/download/st
 python prepare.py stats_player_week_2025.csv stats_player_week_2026.csv
 ```
 
-This replaces the two extracts. Retain the supplied files for the exact presentation. Of 19,422 rows in 2025, 18,540 were regular season, with 6,041 at the four positions. For 2026, 13,455 rows by 150 variables included 69 records from one Week 14 game. Weeks 1 through 13 yielded 13,386 records. The four positions retained 4,327 observations from 601 players. With at least six recorded games, 373 qualified, including 99 running backs.
+This replaces the two extracts using the latest schedule. The following counts describe the original December 11 presentation snapshot. Of 19,422 rows in 2025, 18,540 were regular season, with 6,041 at the four positions. For 2026, 13,455 rows by 150 variables included 69 records from one Week 14 game. Weeks 1 through 13 yielded 13,386 records. The four positions retained 4,327 observations from 601 players. With at least six recorded games, 373 qualified, including 99 running backs.
 
 ## Methods
 Season means include recent games. All recent windows use recorded player weeks. Missing rows do not establish playing status. Ranking uses recent minus season PPR. Workload uses carries for RB, targets for WR and TE, and passing attempts for QB. The board flags aligned changes in scoring and workload in either direction. Small changes may be noise. The historical comparison matches player IDs at the same cutoff. Sample standard deviation describes scoring variability. Touchdown share uses 4 points per passing TD and 6 per rushing or receiving TD, divided by positive PPR totals.
 
-To check whether a single game drives a trend, compare the same players using three and five recent games. Then compare their workloads through Week 13 in both years. These comparisons describe observed changes and cannot establish their cause.
+To check whether a single game drives a trend, compare the same players using three and five recent games. Then compare their workloads through the same week in both years. These comparisons describe observed changes and cannot establish their cause.

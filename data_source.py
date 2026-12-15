@@ -8,17 +8,45 @@ from http.client import HTTPException
 import pandas as pd
 import streamlit as st
 
-from analysis import prepare, POSITIONS
+from analysis import prepare, POSITIONS, FIELDS
 
-CUTOFF = {2025: 13, 2026: 13}
+SCHEDULE = 'https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv'
 BASE = 'https://github.com/nflverse/nflverse-data/releases/download/stats_player/'
 ERRORS = (OSError, HTTPException, ValueError, KeyError, EOFError, TimeoutError)
 
 def url(year):
     return f'{BASE}stats_player_week_{year}.csv'
 
-def validate(rows, year):
-    expected = set(range(1, CUTOFF[year]+1))
+@st.cache_data(ttl=3600, show_spinner=False)
+def schedule():
+    with urlopen(SCHEDULE, timeout=15) as response:
+        return pd.read_csv(BytesIO(response.read()), low_memory=False,
+            usecols=['season','game_type','week','home_team','away_team','home_score','away_score'])
+
+def complete_rows(raw, year, games):
+    """Stop at the first week missing a score or either team's player records."""
+    if not set(FIELDS).issubset(raw.columns):
+        raise ValueError("Missing weekly player columns")
+    regular = games[(games.season==year) & (games.game_type=='REG')]
+    stats = raw[(raw.season==year) & (raw.season_type=='REG') & raw.position.isin(POSITIONS)]
+    end = 0
+    for week, slate in regular.groupby('week', sort=True):
+        if week != end+1 or slate[['home_score','away_score']].isna().any().any():
+            break
+        expected = set(zip(slate.home_team, slate.away_team))
+        expected |= {(away, home) for home, away in list(expected)}
+        actual = stats[stats.week==week]
+        if set(zip(actual.team, actual.opponent_team)) != expected:
+            break
+        end = int(week)
+    if not end:
+        raise ValueError('No complete regular season weeks available')
+    rows = prepare(raw, end, year)
+    validate(rows, end)
+    return rows
+
+def validate(rows, end):
+    expected = set(range(1, end+1))
     if set(rows.week) != expected or set(rows.position) != set(POSITIONS):
         raise ValueError('Incomplete season coverage')
     if rows[['player','team','opponent_team']].isna().any().any():
@@ -26,20 +54,20 @@ def validate(rows, year):
     if not rows[rows.position=='RB'].groupby('player_id').size().ge(6).any():
         raise ValueError('Insufficient running back history')
 
-@st.cache_data(ttl=86400, show_spinner=False, max_entries=2)
+@st.cache_data(ttl=3600, show_spinner=False, max_entries=2)
 def download(year):
     with urlopen(url(year), timeout=15) as response:
         raw = pd.read_csv(BytesIO(response.read()), low_memory=False)
-    rows = prepare(raw, CUTOFF[year], year)
-    validate(rows, year)
+    rows = complete_rows(raw, year, schedule())
     return rows, dict(source='nflverse', raw=len(raw), fields=len(raw.columns),
                       fetched=datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC'))
 
 def snapshot(year):
     raw = pd.read_csv(Path(__file__).with_name(f'{year}.csv'))
     raw = raw.rename(columns={'ppr':'fantasy_points_ppr','player':'player_display_name'})
-    rows = prepare(raw, CUTOFF[year], year)
-    validate(rows, year)
+    end = int(raw.week.max())
+    rows = prepare(raw, end, year)
+    validate(rows, end)
     return rows, dict(source='Local CSV', raw=None, fields=None, fetched=None)
 
 @st.cache_data(ttl=300, show_spinner=False, max_entries=2)
@@ -55,5 +83,6 @@ def load_season(year):
         return rows, info
 
 def refresh():
+    schedule.clear()
     download.clear()
     load_season.clear()
